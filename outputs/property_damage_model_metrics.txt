@@ -1,0 +1,16 @@
+Property-damage prediction model
+Test AUC: 0.7042
+Train n=31,230  Test n=10,411
+Positive class = low_vehicle_damage (no/minor damage)
+
+Features: ['HOUR', 'is_night', 'VSPD_LIM', 'high_speed_road', 'is_urban', 'no_crosswalk', 'large_vehicle', 'AGE', 'SEX', 'TRAV_SP', 'WEATHER', 'driver_distracted', 'TYP_INT']
+
+              precision    recall  f1-score   support
+
+ high_damage       0.84      0.64      0.73      7728
+  low_damage       0.38      0.64      0.48      2683
+
+    accuracy                           0.64     10411
+   macro avg       0.61      0.64      0.60     10411
+weighted avg       0.72      0.64      0.66     10411
+

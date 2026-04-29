@@ -1,0 +1,6 @@
+pattern,fatality_rate_when_TRUE,fatality_rate_when_FALSE,lift,n_TRUE,n_FALSE
+Night (dark conditions),0.9568,0.9024,1.06,32964,10606
+High-speed road (VSPD_LIM >= 45 mph),0.9446,0.9404,1.004,21828,20304
+No crosswalk at location,0.9434,0.9382,1.006,36168,7788
+Struck by SUV/pickup/van/large truck,0.9373,0.94,0.997,21404,18261
+Urban setting,0.9454,0.9357,1.01,36418,7401

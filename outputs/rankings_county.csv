@@ -1,0 +1,2372 @@
+STATE, STATENAME           , COUNTY, COUNTYNAME                  , ped_fatalities
+6.0  , California          , 37.0  , LOS ANGELES (37)            , 1683
+4.0  , Arizona             , 13.0  , MARICOPA (13)               , 935
+48.0 , Texas               , 201.0 , HARRIS (201)                , 862
+17.0 , Illinois            , 31.0  , COOK (31)                   , 590
+6.0  , California          , 71.0  , SAN BERNARDINO (71)         , 563
+12.0 , Florida             , 86.0  , MIAMI-DADE (86)             , 562
+6.0  , California          , 73.0  , SAN DIEGO (73)              , 549
+48.0 , Texas               , 113.0 , DALLAS (113)                , 500
+6.0  , California          , 65.0  , RIVERSIDE (65)              , 463
+6.0  , California          , 59.0  , ORANGE (59)                 , 435
+12.0 , Florida             , 11.0  , BROWARD (11)                , 424
+48.0 , Texas               , 29.0  , BEXAR (29)                  , 406
+6.0  , California          , 67.0  , SACRAMENTO (67)             , 384
+32.0 , Nevada              , 3.0   , CLARK (3)                   , 367
+47.0 , Tennessee           , 157.0 , SHELBY (157)                , 342
+12.0 , Florida             , 57.0  , HILLSBOROUGH (57)           , 341
+12.0 , Florida             , 95.0  , ORANGE (95)                 , 335
+26.0 , Michigan            , 163.0 , WAYNE (163)                 , 303
+48.0 , Texas               , 439.0 , TARRANT (439)               , 300
+     ,                     ,       ,                             , 286
+12.0 , Florida             , 99.0  , PALM BEACH (99)             , 285
+42.0 , Pennsylvania        , 101.0 , PHILADELPHIA (101)          , 274
+4.0  , Arizona             , 19.0  , PIMA (19)                   , 264
+48.0 , Texas               , 453.0 , TRAVIS (453)                , 261
+12.0 , Florida             , 31.0  , DUVAL (31)                  , 253
+36.0 , New York            , 103.0 , SUFFOLK (103)               , 247
+6.0  , California          , 85.0  , SANTA CLARA (85)            , 247
+35.0 , New Mexico          , 1.0   , BERNALILLO (1)              , 247
+6.0  , California          , 29.0  , KERN (29)                   , 241
+13.0 , Georgia             , 89.0  , DEKALB (89)                 , 239
+13.0 , Georgia             , 121.0 , FULTON (121)                , 238
+6.0  , California          , 19.0  , FRESNO (19)                 , 236
+12.0 , Florida             , 103.0 , PINELLAS (103)              , 236
+53.0 , Washington          , 33.0  , KING (33)                   , 235
+47.0 , Tennessee           , 37.0  , DAVIDSON (37)               , 214
+24.0 , Maryland            , 33.0  , PRINCE GEORGE`S (33)        , 205
+36.0 , New York            , 47.0  , KINGS (47)                  , 204
+36.0 , New York            , 81.0  , QUEENS (81)                 , 192
+18.0 , Indiana             , 97.0  , MARION (97)                 , 191
+6.0  , California          , 1.0   , ALAMEDA (1)                 , 182
+37.0 , North Carolina      , 119.0 , MECKLENBURG (119)           , 178
+21.0 , Kentucky            , 111.0 , JEFFERSON (111)             , 177
+39.0 , Ohio                , 49.0  , FRANKLIN (49)               , 167
+41.0 , Oregon              , 51.0  , MULTNOMAH (51)              , 158
+6.0  , California          , 77.0  , SAN JOAQUIN (77)            , 153
+40.0 , Oklahoma            , 109.0 , OKLAHOMA (109)              , 152
+36.0 , New York            , 59.0  , NASSAU (59)                 , 150
+12.0 , Florida             , 127.0 , VOLUSIA (127)               , 148
+12.0 , Florida             , 71.0  , LEE (71)                    , 147
+12.0 , Florida             , 105.0 , POLK (105)                  , 147
+48.0 , Texas               , 141.0 , EL PASO (141)               , 143
+5.0  , Arkansas            , 119.0 , PULASKI (119)               , 141
+12.0 , Florida             , 101.0 , PASCO (101)                 , 137
+24.0 , Maryland            , 5.0   , BALTIMORE (5)               , 134
+12.0 , Florida             , 9.0   , BREVARD (9)                 , 130
+6.0  , California          , 99.0  , STANISLAUS (99)             , 125
+22.0 , Louisiana           , 33.0  , EAST BATON ROUGE (33)       , 125
+34.0 , New Jersey          , 13.0  , ESSEX (13)                  , 124
+45.0 , South Carolina      , 19.0  , CHARLESTON (19)             , 120
+9.0  , Connecticut         , 9.0   , NEW HAVEN (9)               , 120
+1.0  , Alabama             , 73.0  , JEFFERSON (73)              , 119
+37.0 , North Carolina      , 183.0 , WAKE (183)                  , 118
+8.0  , Colorado            , 31.0  , DENVER (31)                 , 115
+34.0 , New Jersey          , 7.0   , CAMDEN (7)                  , 115
+55.0 , Wisconsin           , 79.0  , MILWAUKEE (79)              , 115
+29.0 , Missouri            , 95.0  , JACKSON (95)                , 115
+13.0 , Georgia             , 63.0  , CLAYTON (63)                , 114
+40.0 , Oklahoma            , 143.0 , TULSA (143)                 , 114
+6.0  , California          , 13.0  , CONTRA COSTA (13)           , 114
+22.0 , Louisiana           , 71.0  , ORLEANS (71)                , 112
+49.0 , Utah                , 35.0  , SALT LAKE (35)              , 112
+36.0 , New York            , 61.0  , NEW YORK (61)               , 110
+12.0 , Florida             , 33.0  , ESCAMBIA (33)               , 109
+9.0  , Connecticut         , 3.0   , HARTFORD (3)                , 109
+15.0 , Hawaii              , 3.0   , HONOLULU (3)                , 108
+39.0 , Ohio                , 35.0  , CUYAHOGA (35)               , 107
+45.0 , South Carolina      , 51.0  , HORRY (51)                  , 106
+10.0 , Delaware            , 3.0   , NEW CASTLE (3)              , 105
+51.0 , Virginia            , 59.0  , FAIRFAX (59)                , 102
+36.0 , New York            , 5.0   , BRONX (5)                   , 100
+13.0 , Georgia             , 67.0  , COBB (67)                   , 99
+29.0 , Missouri            , 510.0 , ST. LOUIS (CITY) (510)      , 98
+12.0 , Florida             , 83.0  , MARION (83)                 , 98
+34.0 , New Jersey          , 3.0   , BERGEN (3)                  , 97
+6.0  , California          , 75.0  , SAN FRANCISCO (75)          , 97
+12.0 , Florida             , 81.0  , MANATEE (81)                , 96
+45.0 , South Carolina      , 45.0  , GREENVILLE (45)             , 93
+1.0  , Alabama             , 97.0  , MOBILE (97)                 , 92
+45.0 , South Carolina      , 79.0  , RICHLAND (79)               , 92
+26.0 , Michigan            , 125.0 , OAKLAND (125)               , 92
+53.0 , Washington          , 53.0  , PIERCE (53)                 , 91
+6.0  , California          , 107.0 , TULARE (107)                , 88
+48.0 , Texas               , 215.0 , HIDALGO (215)               , 88
+8.0  , Colorado            , 1.0   , ADAMS (1)                   , 88
+34.0 , New Jersey          , 23.0  , MIDDLESEX (23)              , 86
+24.0 , Maryland            , 31.0  , MONTGOMERY (31)             , 86
+28.0 , Mississippi         , 49.0  , HINDS (49)                  , 85
+39.0 , Ohio                , 61.0  , HAMILTON (61)               , 84
+42.0 , Pennsylvania        , 3.0   , ALLEGHENY (3)               , 83
+32.0 , Nevada              , 31.0  , WASHOE (31)                 , 82
+13.0 , Georgia             , 135.0 , GWINNETT (135)              , 80
+53.0 , Washington          , 61.0  , SNOHOMISH (61)              , 79
+37.0 , North Carolina      , 81.0  , GUILFORD (81)               , 78
+34.0 , New Jersey          , 39.0  , UNION (39)                  , 77
+36.0 , New York            , 55.0  , MONROE (55)                 , 77
+27.0 , Minnesota           , 53.0  , HENNEPIN (53)               , 76
+6.0  , California          , 95.0  , SOLANO (95)                 , 76
+13.0 , Georgia             , 21.0  , BIBB (21)                   , 75
+9.0  , Connecticut         , 1.0   , FAIRFIELD (1)               , 74
+37.0 , North Carolina      , 51.0  , CUMBERLAND (51)             , 74
+26.0 , Michigan            , 49.0  , GENESEE (49)                , 74
+25.0 , Massachusetts       , 17.0  , MIDDLESEX (17)              , 74
+6.0  , California          , 47.0  , MERCED (47)                 , 74
+6.0  , California          , 111.0 , VENTURA (111)               , 74
+26.0 , Michigan            , 99.0  , MACOMB (99)                 , 74
+12.0 , Florida             , 97.0  , OSCEOLA (97)                , 73
+8.0  , Colorado            , 41.0  , EL PASO (41)                , 72
+29.0 , Missouri            , 189.0 , ST LOUIS (189)              , 72
+12.0 , Florida             , 115.0 , SARASOTA (115)              , 71
+8.0  , Colorado            , 5.0   , ARAPAHOE (5)                , 70
+34.0 , New Jersey          , 1.0   , ATLANTIC (1)                , 70
+24.0 , Maryland            , 3.0   , ANNE ARUNDEL (3)            , 69
+48.0 , Texas               , 303.0 , LUBBOCK (303)               , 68
+53.0 , Washington          , 63.0  , SPOKANE (63)                , 68
+11.0 , District of Columbia, 1.0   , DISTRICT OF COLUMBIA (1)    , 67
+48.0 , Texas               , 245.0 , JEFFERSON (245)             , 66
+45.0 , South Carolina      , 83.0  , SPARTANBURG (83)            , 66
+48.0 , Texas               , 355.0 , NUECES (355)                , 65
+6.0  , California          , 81.0  , SAN MATEO (81)              , 64
+42.0 , Pennsylvania        , 91.0  , MONTGOMERY (91)             , 64
+12.0 , Florida             , 1.0   , ALACHUA (1)                 , 63
+26.0 , Michigan            , 81.0  , KENT (81)                   , 63
+48.0 , Texas               , 339.0 , MONTGOMERY (339)            , 62
+24.0 , Maryland            , 510.0 , BALTIMORE (CITY) (510)      , 62
+13.0 , Georgia             , 51.0  , CHATHAM (51)                , 62
+39.0 , Ohio                , 113.0 , MONTGOMERY (113)            , 61
+12.0 , Florida             , 117.0 , SEMINOLE (117)              , 61
+47.0 , Tennessee           , 93.0  , KNOX (93)                   , 61
+12.0 , Florida             , 69.0  , LAKE (69)                   , 60
+34.0 , New Jersey          , 25.0  , MONMOUTH (25)               , 59
+42.0 , Pennsylvania        , 17.0  , BUCKS (17)                  , 59
+34.0 , New Jersey          , 5.0   , BURLINGTON (5)              , 58
+25.0 , Massachusetts       , 25.0  , SUFFOLK (25)                , 58
+1.0  , Alabama             , 101.0 , MONTGOMERY (101)            , 57
+34.0 , New Jersey          , 21.0  , MERCER (21)                 , 57
+8.0  , Colorado            , 59.0  , JEFFERSON (59)              , 57
+12.0 , Florida             , 73.0  , LEON (73)                   , 57
+29.0 , Missouri            , 189.0 , ST. LOUIS (189)             , 57
+36.0 , New York            , 119.0 , WESTCHESTER (119)           , 56
+22.0 , Louisiana           , 51.0  , JEFFERSON (51)              , 56
+41.0 , Oregon              , 47.0  , MARION (47)                 , 56
+51.0 , Virginia            , 87.0  , HENRICO (87)                , 55
+22.0 , Louisiana           , 17.0  , CADDO (17)                  , 55
+25.0 , Massachusetts       , 13.0  , HAMPDEN (13)                , 55
+20.0 , Kansas              , 173.0 , SEDGWICK (173)              , 55
+21.0 , Kentucky            , 67.0  , FAYETTE (67)                , 55
+48.0 , Texas               , 121.0 , DENTON (121)                , 54
+34.0 , New Jersey          , 17.0  , HUDSON (17)                 , 54
+22.0 , Louisiana           , 73.0  , OUACHITA (73)               , 53
+48.0 , Texas               , 27.0  , BELL (27)                   , 53
+45.0 , South Carolina      , 63.0  , LEXINGTON (63)              , 53
+48.0 , Texas               , 61.0  , CAMERON (61)                , 53
+36.0 , New York            , 29.0  , ERIE (29)                   , 53
+18.0 , Indiana             , 89.0  , LAKE (89)                   , 52
+37.0 , North Carolina      , 155.0 , ROBESON (155)               , 52
+25.0 , Massachusetts       , 21.0  , NORFOLK (21)                , 52
+17.0 , Illinois            , 43.0  , DUPAGE (43)                 , 52
+48.0 , Texas               , 167.0 , GALVESTON (167)             , 51
+34.0 , New Jersey          , 31.0  , PASSAIC (31)                , 50
+47.0 , Tennessee           , 65.0  , HAMILTON (65)               , 50
+6.0  , California          , 53.0  , MONTEREY (53)               , 49
+25.0 , Massachusetts       , 27.0  , WORCESTER (27)              , 49
+6.0  , California          , 97.0  , SONOMA (97)                 , 49
+1.0  , Alabama             , 89.0  , MADISON (89)                , 49
+35.0 , New Mexico          , 31.0  , MCKINLEY (31)               , 48
+41.0 , Oregon              , 67.0  , WASHINGTON (67)             , 48
+48.0 , Texas               , 423.0 , SMITH (423)                 , 48
+17.0 , Illinois            , 97.0  , LAKE (97)                   , 47
+4.0  , Arizona             , 5.0   , COCONINO (5)                , 47
+45.0 , South Carolina      , 41.0  , FLORENCE (41)               , 47
+24.0 , Maryland            , 510.0 , BALTIMORE (510)             , 47
+35.0 , New Mexico          , 45.0  , SAN JUAN (45)               , 46
+6.0  , California          , 7.0   , BUTTE (7)                   , 46
+4.0  , Arizona             , 21.0  , PINAL (21)                  , 45
+34.0 , New Jersey          , 29.0  , OCEAN (29)                  , 45
+2.0  , Alaska              , 20.0  , ANCHORAGE (20)              , 45
+13.0 , Georgia             , 245.0 , RICHMOND (245)              , 45
+17.0 , Illinois            , 163.0 , ST. CLAIR (163)             , 45
+36.0 , New York            , 67.0  , ONONDAGA (67)               , 44
+28.0 , Mississippi         , 47.0  , HARRISON (47)               , 44
+12.0 , Florida             , 5.0   , BAY (5)                     , 43
+13.0 , Georgia             , 215.0 , MUSCOGEE (215)              , 43
+45.0 , South Carolina      , 15.0  , BERKELEY (15)               , 43
+44.0 , Rhode Island        , 7.0   , PROVIDENCE (7)              , 43
+48.0 , Texas               , 309.0 , MCLENNAN (309)              , 43
+22.0 , Louisiana           , 79.0  , RAPIDES (79)                , 43
+41.0 , Oregon              , 5.0   , CLACKAMAS (5)               , 43
+22.0 , Louisiana           , 55.0  , LAFAYETTE (55)              , 42
+34.0 , New Jersey          , 15.0  , GLOUCESTER (15)             , 42
+48.0 , Texas               , 85.0  , COLLIN (85)                 , 42
+37.0 , North Carolina      , 21.0  , BUNCOMBE (21)               , 41
+22.0 , Louisiana           , 19.0  , CALCASIEU (19)              , 41
+5.0  , Arkansas            , 143.0 , WASHINGTON (143)            , 41
+17.0 , Illinois            , 201.0 , WINNEBAGO (201)             , 41
+25.0 , Massachusetts       , 9.0   , ESSEX (9)                   , 41
+25.0 , Massachusetts       , 5.0   , BRISTOL (5)                 , 41
+17.0 , Illinois            , 197.0 , WILL (197)                  , 40
+6.0  , California          , 83.0  , SANTA BARBARA (83)          , 40
+27.0 , Minnesota           , 123.0 , RAMSEY (123)                , 40
+6.0  , California          , 87.0  , SANTA CRUZ (87)             , 40
+31.0 , Nebraska            , 55.0  , DOUGLAS (55)                , 40
+37.0 , North Carolina      , 63.0  , DURHAM (63)                 , 39
+37.0 , North Carolina      , 67.0  , FORSYTH (67)                , 39
+41.0 , Oregon              , 39.0  , LANE (39)                   , 39
+6.0  , California          , 89.0  , SHASTA (89)                 , 39
+39.0 , Ohio                , 153.0 , SUMMIT (153)                , 39
+53.0 , Washington          , 11.0  , CLARK (11)                  , 39
+51.0 , Virginia            , 41.0  , CHESTERFIELD (41)           , 39
+29.0 , Missouri            , 77.0  , GREENE (77)                 , 38
+51.0 , Virginia            , 153.0 , PRINCE WILLIAM (153)        , 38
+39.0 , Ohio                , 95.0  , LUCAS (95)                  , 37
+42.0 , Pennsylvania        , 45.0  , DELAWARE (45)               , 37
+45.0 , South Carolina      , 7.0   , ANDERSON (7)                , 37
+4.0  , Arizona             , 17.0  , NAVAJO (17)                 , 37
+12.0 , Florida             , 91.0  , OKALOOSA (91)               , 36
+48.0 , Texas               , 135.0 , ECTOR (135)                 , 36
+48.0 , Texas               , 491.0 , WILLIAMSON (491)            , 36
+48.0 , Texas               , 183.0 , GREGG (183)                 , 36
+35.0 , New Mexico          , 13.0  , DONA ANA (13)               , 35
+8.0  , Colorado            , 101.0 , PUEBLO (101)                , 35
+42.0 , Pennsylvania        , 71.0  , LANCASTER (71)              , 35
+34.0 , New Jersey          , 35.0  , SOMERSET (35)               , 35
+42.0 , Pennsylvania        , 79.0  , LUZERNE (79)                , 34
+4.0  , Arizona             , 15.0  , MOHAVE (15)                 , 34
+16.0 , Idaho               , 1.0   , ADA (1)                     , 34
+24.0 , Maryland            , 27.0  , HOWARD (27)                 , 34
+10.0 , Delaware            , 5.0   , SUSSEX (5)                  , 34
+53.0 , Washington          , 77.0  , YAKIMA (77)                 , 34
+12.0 , Florida             , 53.0  , HERNANDO (53)               , 33
+6.0  , California          , 25.0  , IMPERIAL (25)               , 33
+12.0 , Florida             , 19.0  , CLAY (19)                   , 33
+28.0 , Mississippi         , 59.0  , JACKSON (59)                , 33
+37.0 , North Carolina      , 129.0 , NEW HANOVER (129)           , 32
+48.0 , Texas               , 375.0 , POTTER (375)                , 32
+19.0 , Iowa                , 153.0 , POLK (153)                  , 32
+6.0  , California          , 113.0 , YOLO (113)                  , 32
+36.0 , New York            , 1.0   , ALBANY (1)                  , 32
+6.0  , California          , 23.0  , HUMBOLDT (23)               , 32
+45.0 , South Carolina      , 3.0   , AIKEN (3)                   , 31
+54.0 , West Virginia       , 39.0  , KANAWHA (39)                , 31
+6.0  , California          , 79.0  , SAN LUIS OBISPO (79)        , 31
+25.0 , Massachusetts       , 23.0  , PLYMOUTH (23)               , 31
+42.0 , Pennsylvania        , 11.0  , BERKS (11)                  , 31
+42.0 , Pennsylvania        , 43.0  , DAUPHIN (43)                , 31
+6.0  , California          , 39.0  , MADERA (39)                 , 31
+34.0 , New Jersey          , 27.0  , MORRIS (27)                 , 31
+48.0 , Texas               , 157.0 , FORT BEND (157)             , 31
+13.0 , Georgia             , 151.0 , HENRY (151)                 , 30
+45.0 , South Carolina      , 75.0  , ORANGEBURG (75)             , 30
+12.0 , Florida             , 17.0  , CITRUS (17)                 , 29
+35.0 , New Mexico          , 49.0  , SANTA FE (49)               , 29
+12.0 , Florida             , 111.0 , ST LUCIE (111)              , 29
+36.0 , New York            , 85.0  , RICHMOND (85)               , 29
+48.0 , Texas               , 329.0 , MIDLAND (329)               , 29
+47.0 , Tennessee           , 125.0 , MONTGOMERY (125)            , 29
+22.0 , Louisiana           , 103.0 , ST. TAMMANY (103)           , 29
+45.0 , South Carolina      , 91.0  , YORK (91)                   , 28
+18.0 , Indiana             , 3.0   , ALLEN (3)                   , 28
+10.0 , Delaware            , 1.0   , KENT (1)                    , 28
+42.0 , Pennsylvania        , 77.0  , LEHIGH (77)                 , 28
+55.0 , Wisconsin           , 25.0  , DANE (25)                   , 28
+15.0 , Hawaii              , 9.0   , MAUI (9)                    , 28
+36.0 , New York            , 87.0  , ROCKLAND (87)               , 28
+13.0 , Georgia             , 313.0 , WHITFIELD (313)             , 28
+15.0 , Hawaii              , 1.0   , HAWAII (1)                  , 28
+36.0 , New York            , 27.0  , DUTCHESS (27)               , 27
+37.0 , North Carolina      , 25.0  , CABARRUS (25)               , 27
+37.0 , North Carolina      , 57.0  , DAVIDSON (57)               , 27
+37.0 , North Carolina      , 151.0 , RANDOLPH (151)              , 27
+22.0 , Louisiana           , 105.0 , TANGIPAHOA (105)            , 27
+53.0 , Washington          , 67.0  , THURSTON (67)               , 27
+48.0 , Texas               , 181.0 , GRAYSON (181)               , 27
+48.0 , Texas               , 209.0 , HAYS (209)                  , 27
+20.0 , Kansas              , 209.0 , WYANDOTTE (209)             , 27
+48.0 , Texas               , 479.0 , WEBB (479)                  , 27
+45.0 , South Carolina      , 13.0  , BEAUFORT (13)               , 27
+6.0  , California          , 31.0  , KINGS (31)                  , 27
+12.0 , Florida             , 21.0  , COLLIER (21)                , 27
+40.0 , Oklahoma            , 27.0  , CLEVELAND (27)              , 26
+13.0 , Georgia             , 59.0  , CLARKE (59)                 , 26
+28.0 , Mississippi         , 33.0  , DE SOTO (33)                , 26
+49.0 , Utah                , 49.0  , UTAH (49)                   , 26
+1.0  , Alabama             , 125.0 , TUSCALOOSA (125)            , 26
+37.0 , North Carolina      , 147.0 , PITT (147)                  , 26
+37.0 , North Carolina      , 133.0 , ONSLOW (133)                , 26
+6.0  , California          , 61.0  , PLACER (61)                 , 26
+42.0 , Pennsylvania        , 133.0 , YORK (133)                  , 26
+37.0 , North Carolina      , 101.0 , JOHNSTON (101)              , 26
+34.0 , New Jersey          , 11.0  , CUMBERLAND (11)             , 26
+48.0 , Texas               , 361.0 , ORANGE (361)                , 25
+27.0 , Minnesota           , 3.0   , ANOKA (3)                   , 25
+17.0 , Illinois            , 89.0  , KANE (89)                   , 25
+4.0  , Arizona             , 27.0  , YUMA (27)                   , 25
+12.0 , Florida             , 15.0  , CHARLOTTE (15)              , 25
+17.0 , Illinois            , 119.0 , MADISON (119)               , 24
+1.0  , Alabama             , 15.0  , CALHOUN (15)                , 24
+42.0 , Pennsylvania        , 69.0  , LACKAWANNA (69)             , 24
+26.0 , Michigan            , 77.0  , KALAMAZOO (77)              , 24
+13.0 , Georgia             , 139.0 , HALL (139)                  , 24
+42.0 , Pennsylvania        , 49.0  , ERIE (49)                   , 24
+37.0 , North Carolina      , 85.0  , HARNETT (85)                , 24
+39.0 , Ohio                , 17.0  , BUTLER (17)                 , 24
+53.0 , Washington          , 73.0  , WHATCOM (73)                , 24
+12.0 , Florida             , 109.0 , ST JOHNS (109)              , 24
+12.0 , Florida             , 107.0 , PUTNAM (107)                , 24
+4.0  , Arizona             , 25.0  , YAVAPAI (25)                , 23
+22.0 , Louisiana           , 5.0   , ASCENSION (5)               , 23
+26.0 , Michigan            , 21.0  , BERRIEN (21)                , 23
+51.0 , Virginia            , 710.0 , NORFOLK (CITY) (710)        , 23
+41.0 , Oregon              , 29.0  , JACKSON (29)                , 23
+36.0 , New York            , 91.0  , SARATOGA (91)               , 23
+37.0 , North Carolina      , 35.0  , CATAWBA (35)                , 23
+29.0 , Missouri            , 183.0 , ST. CHARLES (183)           , 23
+49.0 , Utah                , 57.0  , WEBER (57)                  , 23
+24.0 , Maryland            , 17.0  , CHARLES (17)                , 23
+13.0 , Georgia             , 255.0 , SPALDING (255)              , 22
+51.0 , Virginia            , 760.0 , RICHMOND (CITY) (760)       , 22
+48.0 , Texas               , 39.0  , BRAZORIA (39)               , 22
+28.0 , Mississippi         , 151.0 , WASHINGTON (151)            , 22
+29.0 , Missouri            , 19.0  , BOONE (19)                  , 22
+48.0 , Texas               , 231.0 , HUNT (231)                  , 22
+37.0 , North Carolina      , 159.0 , ROWAN (159)                 , 22
+48.0 , Texas               , 139.0 , ELLIS (139)                 , 22
+37.0 , North Carolina      , 71.0  , GASTON (71)                 , 21
+39.0 , Ohio                , 99.0  , MAHONING (99)               , 21
+1.0  , Alabama             , 3.0   , BALDWIN (3)                 , 21
+48.0 , Texas               , 347.0 , NACOGDOCHES (347)           , 21
+47.0 , Tennessee           , 149.0 , RUTHERFORD (149)            , 21
+47.0 , Tennessee           , 163.0 , SULLIVAN (163)              , 21
+22.0 , Louisiana           , 63.0  , LIVINGSTON (63)             , 21
+22.0 , Louisiana           , 97.0  , ST. LANDRY (97)             , 21
+48.0 , Texas               , 21.0  , BASTROP (21)                , 21
+37.0 , North Carolina      , 1.0   , ALAMANCE (1)                , 21
+41.0 , Oregon              , 43.0  , LINN (43)                   , 20
+26.0 , Michigan            , 65.0  , INGHAM (65)                 , 20
+12.0 , Florida             , 131.0 , WALTON (131)                , 20
+24.0 , Maryland            , 21.0  , FREDERICK (21)              , 20
+24.0 , Maryland            , 25.0  , HARFORD (25)                , 20
+24.0 , Maryland            , 43.0  , WASHINGTON (43)             , 20
+12.0 , Florida             , 111.0 , ST. LUCIE (111)             , 20
+20.0 , Kansas              , 91.0  , JOHNSON (91)                , 20
+45.0 , South Carolina      , 35.0  , DORCHESTER (35)             , 20
+36.0 , New York            , 65.0  , ONEIDA (65)                 , 20
+48.0 , Texas               , 251.0 , JOHNSON (251)               , 20
+13.0 , Georgia             , 97.0  , DOUGLAS (97)                , 20
+36.0 , New York            , 63.0  , NIAGARA (63)                , 20
+53.0 , Washington          , 35.0  , KITSAP (35)                 , 20
+6.0  , California          , 33.0  , LAKE (33)                   , 20
+16.0 , Idaho               , 27.0  , CANYON (27)                 , 20
+37.0 , North Carolina      , 61.0  , DUPLIN (61)                 , 19
+51.0 , Virginia            , 810.0 , VIRGINIA BEACH (CITY) (810) , 19
+12.0 , Florida             , 61.0  , INDIAN RIVER (61)           , 19
+42.0 , Pennsylvania        , 29.0  , CHESTER (29)                , 19
+37.0 , North Carolina      , 135.0 , ORANGE (135)                , 19
+45.0 , South Carolina      , 85.0  , SUMTER (85)                 , 19
+8.0  , Colorado            , 123.0 , WELD (123)                  , 19
+4.0  , Arizona             , 1.0   , APACHE (1)                  , 19
+28.0 , Mississippi         , 35.0  , FORREST (35)                , 19
+39.0 , Ohio                , 151.0 , STARK (151)                 , 19
+36.0 , New York            , 71.0  , ORANGE (71)                 , 18
+17.0 , Illinois            , 143.0 , PEORIA (143)                , 18
+8.0  , Colorado            , 13.0  , BOULDER (13)                , 18
+18.0 , Indiana             , 5.0   , BARTHOLOMEW (5)             , 18
+12.0 , Florida             , 87.0  , MONROE (87)                 , 18
+34.0 , New Jersey          , 9.0   , CAPE MAY (9)                , 18
+8.0  , Colorado            , 69.0  , LARIMER (69)                , 18
+51.0 , Virginia            , 177.0 , SPOTSYLVANIA (177)          , 18
+53.0 , Washington          , 57.0  , SKAGIT (57)                 , 18
+22.0 , Louisiana           , 109.0 , TERREBONNE (109)            , 18
+13.0 , Georgia             , 15.0  , BARTOW (15)                 , 18
+4.0  , Arizona             , 7.0   , GILA (7)                    , 18
+5.0  , Arkansas            , 7.0   , BENTON (7)                  , 18
+41.0 , Oregon              , 17.0  , DESCHUTES (17)              , 18
+13.0 , Georgia             , 95.0  , DOUGHERTY (95)              , 17
+23.0 , Maine               , 5.0   , CUMBERLAND (5)              , 17
+12.0 , Florida             , 119.0 , SUMTER (119)                , 17
+39.0 , Ohio                , 23.0  , CLARK (23)                  , 17
+13.0 , Georgia             , 77.0  , COWETA (77)                 , 17
+6.0  , California          , 55.0  , NAPA (55)                   , 17
+48.0 , Texas               , 441.0 , TAYLOR (441)                , 17
+41.0 , Oregon              , 19.0  , DOUGLAS (19)                , 17
+13.0 , Georgia             , 185.0 , LOWNDES (185)               , 17
+29.0 , Missouri            , 47.0  , CLAY (47)                   , 17
+6.0  , California          , 41.0  , MARIN (41)                  , 17
+13.0 , Georgia             , 153.0 , HOUSTON (153)               , 17
+28.0 , Mississippi         , 75.0  , LAUDERDALE (75)             , 17
+19.0 , Iowa                , 163.0 , SCOTT (163)                 , 17
+13.0 , Georgia             , 127.0 , GLYNN (127)                 , 17
+51.0 , Virginia            , 760.0 , RICHMOND (760)              , 17
+26.0 , Michigan            , 25.0  , CALHOUN (25)                , 16
+12.0 , Florida             , 23.0  , COLUMBIA (23)               , 16
+45.0 , South Carolina      , 57.0  , LANCASTER (57)              , 16
+1.0  , Alabama             , 83.0  , LIMESTONE (83)              , 16
+22.0 , Louisiana           , 69.0  , NATCHITOCHES (69)           , 16
+45.0 , South Carolina      , 47.0  , GREENWOOD (47)              , 16
+48.0 , Texas               , 373.0 , POLK (373)                  , 16
+48.0 , Texas               , 367.0 , PARKER (367)                , 16
+48.0 , Texas               , 291.0 , LIBERTY (291)               , 16
+55.0 , Wisconsin           , 101.0 , RACINE (101)                , 16
+45.0 , South Carolina      , 31.0  , DARLINGTON (31)             , 16
+48.0 , Texas               , 41.0  , BRAZOS (41)                 , 16
+48.0 , Texas               , 187.0 , GUADALUPE (187)             , 16
+42.0 , Pennsylvania        , 129.0 , WESTMORELAND (129)          , 16
+6.0  , California          , 17.0  , EL DORADO (17)              , 16
+26.0 , Michigan            , 115.0 , MONROE (115)                , 16
+18.0 , Indiana             , 95.0  , MADISON (95)                , 16
+37.0 , North Carolina      , 191.0 , WAYNE (191)                 , 16
+18.0 , Indiana             , 39.0  , ELKHART (39)                , 16
+26.0 , Michigan            , 161.0 , WASHTENAW (161)             , 16
+37.0 , North Carolina      , 97.0  , IREDELL (97)                , 16
+37.0 , North Carolina      , 45.0  , CLEVELAND (45)              , 16
+12.0 , Florida             , 113.0 , SANTA ROSA (113)            , 16
+42.0 , Pennsylvania        , 41.0  , CUMBERLAND (41)             , 16
+6.0  , California          , 115.0 , YUBA (115)                  , 15
+27.0 , Minnesota           , 37.0  , DAKOTA (37)                 , 15
+49.0 , Utah                , 11.0  , DAVIS (11)                  , 15
+24.0 , Maryland            , 13.0  , CARROLL (13)                , 15
+28.0 , Mississippi         , 81.0  , LEE (81)                    , 15
+22.0 , Louisiana           , 1.0   , ACADIA (1)                  , 15
+26.0 , Michigan            , 17.0  , BAY (17)                    , 15
+54.0 , West Virginia       , 11.0  , CABELL (11)                 , 15
+37.0 , North Carolina      , 19.0  , BRUNSWICK (19)              , 15
+12.0 , Florida             , 109.0 , ST. JOHNS (109)             , 15
+33.0 , New Hampshire       , 13.0  , MERRIMACK (13)              , 15
+37.0 , North Carolina      , 195.0 , WILSON (195)                , 15
+26.0 , Michigan            , 145.0 , SAGINAW (145)               , 15
+8.0  , Colorado            , 35.0  , DOUGLAS (35)                , 15
+20.0 , Kansas              , 177.0 , SHAWNEE (177)               , 15
+51.0 , Virginia            , 710.0 , NORFOLK (710)               , 15
+41.0 , Oregon              , 59.0  , UMATILLA (59)               , 15
+1.0  , Alabama             , 121.0 , TALLADEGA (121)             , 15
+51.0 , Virginia            , 700.0 , NEWPORT NEWS (CITY) (700)   , 15
+24.0 , Maryland            , 15.0  , CECIL (15)                  , 15
+12.0 , Florida             , 55.0  , HIGHLANDS (55)              , 15
+6.0  , California          , 101.0 , SUTTER (101)                , 15
+36.0 , New York            , 7.0   , BROOME (7)                  , 15
+29.0 , Missouri            , 99.0  , JEFFERSON (99)              , 15
+1.0  , Alabama             , 47.0  , DALLAS (47)                 , 15
+40.0 , Oklahoma            , 31.0  , COMANCHE (31)               , 15
+30.0 , Montana             , 63.0  , MISSOULA (63)               , 15
+22.0 , Louisiana           , 57.0  , LAFOURCHE (57)              , 15
+55.0 , Wisconsin           , 9.0   , BROWN (9)                   , 14
+13.0 , Georgia             , 223.0 , PAULDING (223)              , 14
+9.0  , Connecticut         , 11.0  , NEW LONDON (11)             , 14
+55.0 , Wisconsin           , 59.0  , KENOSHA (59)                , 14
+5.0  , Arkansas            , 131.0 , SEBASTIAN (131)             , 14
+48.0 , Texas               , 471.0 , WALKER (471)                , 14
+12.0 , Florida             , 63.0  , JACKSON (63)                , 14
+5.0  , Arkansas            , 69.0  , JEFFERSON (69)              , 14
+41.0 , Oregon              , 35.0  , KLAMATH (35)                , 14
+48.0 , Texas               , 37.0  , BOWIE (37)                  , 14
+48.0 , Texas               , 257.0 , KAUFMAN (257)               , 14
+1.0  , Alabama             , 103.0 , MORGAN (103)                , 14
+30.0 , Montana             , 111.0 , YELLOWSTONE (111)           , 14
+22.0 , Louisiana           , 99.0  , ST. MARTIN (99)             , 14
+12.0 , Florida             , 121.0 , SUWANNEE (121)              , 14
+39.0 , Ohio                , 155.0 , TRUMBULL (155)              , 14
+22.0 , Louisiana           , 15.0  , BOSSIER (15)                , 14
+35.0 , New Mexico          , 25.0  , LEA (25)                    , 14
+13.0 , Georgia             , 57.0  , CHEROKEE (57)               , 14
+37.0 , North Carolina      , 49.0  , CRAVEN (49)                 , 14
+5.0  , Arkansas            , 35.0  , CRITTENDEN (35)             , 14
+45.0 , South Carolina      , 59.0  , LAURENS (59)                , 13
+37.0 , North Carolina      , 157.0 , ROCKINGHAM (157)            , 13
+1.0  , Alabama             , 113.0 , RUSSELL (113)               , 13
+18.0 , Indiana             , 163.0 , VANDERBURGH (163)           , 13
+6.0  , California          , 45.0  , MENDOCINO (45)              , 13
+8.0  , Colorado            , 77.0  , MESA (77)                   , 13
+37.0 , North Carolina      , 141.0 , PENDER (141)                , 13
+17.0 , Illinois            , 113.0 , MCLEAN (113)                , 13
+33.0 , New Hampshire       , 11.0  , HILLSBOROUGH (11)           , 13
+45.0 , South Carolina      , 53.0  , JASPER (53)                 , 13
+17.0 , Illinois            , 161.0 , ROCK ISLAND (161)           , 13
+29.0 , Missouri            , 165.0 , PLATTE (165)                , 13
+42.0 , Pennsylvania        , 95.0  , NORTHAMPTON (95)            , 13
+46.0 , South Dakota        , 103.0 , PENNINGTON (103)            , 13
+35.0 , New Mexico          , 43.0  , SANDOVAL (43)               , 13
+26.0 , Michigan            , 75.0  , JACKSON (75)                , 13
+39.0 , Ohio                , 3.0   , ALLEN (3)                   , 13
+48.0 , Texas               , 71.0  , CHAMBERS (71)               , 13
+13.0 , Georgia             , 45.0  , CARROLL (45)                , 13
+22.0 , Louisiana           , 45.0  , IBERIA (45)                 , 13
+36.0 , New York            , 105.0 , SULLIVAN (105)              , 13
+4.0  , Arizona             , 3.0   , COCHISE (3)                 , 13
+13.0 , Georgia             , 115.0 , FLOYD (115)                 , 13
+13.0 , Georgia             , 117.0 , FORSYTH (117)               , 13
+22.0 , Louisiana           , 121.0 , WEST BATON ROUGE (121)      , 13
+1.0  , Alabama             , 117.0 , SHELBY (117)                , 13
+39.0 , Ohio                , 133.0 , PORTAGE (133)               , 12
+24.0 , Maryland            , 47.0  , WORCESTER (47)              , 12
+37.0 , North Carolina      , 127.0 , NASH (127)                  , 12
+40.0 , Oklahoma            , 37.0  , CREEK (37)                  , 12
+6.0  , California          , 103.0 , TEHAMA (103)                , 12
+23.0 , Maine               , 19.0  , PENOBSCOT (19)              , 12
+42.0 , Pennsylvania        , 125.0 , WASHINGTON (125)            , 12
+30.0 , Montana             , 29.0  , FLATHEAD (29)               , 12
+48.0 , Texas               , 5.0   , ANGELINA (5)                , 12
+45.0 , South Carolina      , 23.0  , CHESTER (23)                , 12
+5.0  , Arkansas            , 91.0  , MILLER (91)                 , 12
+12.0 , Florida             , 51.0  , HENDRY (51)                 , 12
+45.0 , South Carolina      , 77.0  , PICKENS (77)                , 12
+48.0 , Texas               , 409.0 , SAN PATRICIO (409)          , 12
+28.0 , Mississippi         , 109.0 , PEARL RIVER (109)           , 12
+45.0 , South Carolina      , 73.0  , OCONEE (73)                 , 12
+18.0 , Indiana             , 157.0 , TIPPECANOE (157)            , 12
+47.0 , Tennessee           , 113.0 , MADISON (113)               , 12
+45.0 , South Carolina      , 33.0  , DILLON (33)                 , 12
+18.0 , Indiana             , 141.0 , ST JOSEPH (141)             , 12
+47.0 , Tennessee           , 165.0 , SUMNER (165)                , 12
+56.0 , Wyoming             , 21.0  , LARAMIE (21)                , 12
+21.0 , Kentucky            , 93.0  , HARDIN (93)                 , 12
+26.0 , Michigan            , 159.0 , VAN BUREN (159)             , 12
+29.0 , Missouri            , 23.0  , BUTLER (23)                 , 12
+36.0 , New York            , 93.0  , SCHENECTADY (93)            , 12
+13.0 , Georgia             , 247.0 , ROCKDALE (247)              , 12
+33.0 , New Hampshire       , 15.0  , ROCKINGHAM (15)             , 12
+37.0 , North Carolina      , 83.0  , HALIFAX (83)                , 12
+42.0 , Pennsylvania        , 55.0  , FRANKLIN (55)               , 12
+12.0 , Florida             , 35.0  , FLAGLER (35)                , 12
+35.0 , New Mexico          , 61.0  , VALENCIA (61)               , 12
+21.0 , Kentucky            , 151.0 , MADISON (151)               , 11
+37.0 , North Carolina      , 47.0  , COLUMBUS (47)               , 11
+12.0 , Florida             , 85.0  , MARTIN (85)                 , 11
+12.0 , Florida             , 27.0  , DE SOTO (27)                , 11
+17.0 , Illinois            , 91.0  , KANKAKEE (91)               , 11
+18.0 , Indiana             , 71.0  , JACKSON (71)                , 11
+48.0 , Texas               , 73.0  , CHEROKEE (73)               , 11
+45.0 , South Carolina      , 29.0  , COLLETON (29)               , 11
+18.0 , Indiana             , 167.0 , VIGO (167)                  , 11
+51.0 , Virginia            , 13.0  , ARLINGTON (13)              , 11
+51.0 , Virginia            , 700.0 , NEWPORT NEWS (700)          , 11
+51.0 , Virginia            , 179.0 , STAFFORD (179)              , 11
+18.0 , Indiana             , 141.0 , ST. JOSEPH (141)            , 11
+37.0 , North Carolina      , 161.0 , RUTHERFORD (161)            , 11
+48.0 , Texas               , 249.0 , JIM WELLS (249)             , 11
+45.0 , South Carolina      , 89.0  , WILLIAMSBURG (89)           , 11
+51.0 , Virginia            , 810.0 , VIRGINIA BEACH (810)        , 11
+36.0 , New York            , 111.0 , ULSTER (111)                , 11
+48.0 , Texas               , 203.0 , HARRISON (203)              , 11
+5.0  , Arkansas            , 51.0  , GARLAND (51)                , 11
+48.0 , Texas               , 213.0 , HENDERSON (213)             , 11
+45.0 , South Carolina      , 67.0  , MARION (67)                 , 11
+47.0 , Tennessee           , 189.0 , WILSON (189)                , 11
+50.0 , Vermont             , 7.0   , CHITTENDEN (7)              , 11
+36.0 , New York            , 109.0 , TOMPKINS (109)              , 11
+36.0 , New York            , 75.0  , OSWEGO (75)                 , 11
+49.0 , Utah                , 53.0  , WASHINGTON (53)             , 11
+18.0 , Indiana             , 127.0 , PORTER (127)                , 11
+40.0 , Oklahoma            , 17.0  , CANADIAN (17)               , 11
+45.0 , South Carolina      , 55.0  , KERSHAW (55)                , 11
+1.0  , Alabama             , 81.0  , LEE (81)                    , 11
+55.0 , Wisconsin           , 105.0 , ROCK (105)                  , 11
+45.0 , South Carolina      , 21.0  , CHEROKEE (21)               , 11
+37.0 , North Carolina      , 179.0 , UNION (179)                 , 11
+37.0 , North Carolina      , 165.0 , SCOTLAND (165)              , 11
+17.0 , Illinois            , 19.0  , CHAMPAIGN (19)              , 11
+55.0 , Wisconsin           , 133.0 , WAUKESHA (133)              , 11
+13.0 , Georgia             , 225.0 , PEACH (225)                 , 11
+1.0  , Alabama             , 69.0  , HOUSTON (69)                , 11
+23.0 , Maine               , 11.0  , KENNEBEC (11)               , 11
+40.0 , Oklahoma            , 125.0 , POTTAWATOMIE (125)          , 11
+53.0 , Washington          , 45.0  , MASON (45)                  , 11
+17.0 , Illinois            , 167.0 , SANGAMON (167)              , 11
+48.0 , Texas               , 91.0  , COMAL (91)                  , 11
+12.0 , Florida             , 49.0  , HARDEE (49)                 , 11
+54.0 , West Virginia       , 3.0   , BERKELEY (3)                , 11
+42.0 , Pennsylvania        , 107.0 , SCHUYLKILL (107)            , 11
+39.0 , Ohio                , 165.0 , WARREN (165)                , 11
+31.0 , Nebraska            , 109.0 , LANCASTER (109)             , 11
+48.0 , Texas               , 467.0 , VAN ZANDT (467)             , 11
+1.0  , Alabama             , 95.0  , MARSHALL (95)               , 11
+46.0 , South Dakota        , 99.0  , MINNEHAHA (99)              , 11
+36.0 , New York            , 45.0  , JEFFERSON (45)              , 11
+22.0 , Louisiana           , 53.0  , JEFFERSON DAVIS (53)        , 11
+42.0 , Pennsylvania        , 75.0  , LEBANON (75)                , 11
+25.0 , Massachusetts       , 1.0   , BARNSTABLE (1)              , 11
+51.0 , Virginia            , 550.0 , CHESAPEAKE (550)            , 11
+36.0 , New York            , 83.0  , RENSSELAER (83)             , 11
+22.0 , Louisiana           , 95.0  , ST. JOHN THE BAPTIST (95)   , 11
+37.0 , North Carolina      , 107.0 , LENOIR (107)                , 11
+21.0 , Kentucky            , 15.0  , BOONE (15)                  , 10
+40.0 , Oklahoma            , 119.0 , PAYNE (119)                 , 10
+48.0 , Texas               , 323.0 , MAVERICK (323)              , 10
+29.0 , Missouri            , 97.0  , JASPER (97)                 , 10
+12.0 , Florida             , 93.0  , OKEECHOBEE (93)             , 10
+28.0 , Mississippi         , 67.0  , JONES (67)                  , 10
+34.0 , New Jersey          , 41.0  , WARREN (41)                 , 10
+5.0  , Arkansas            , 145.0 , WHITE (145)                 , 10
+28.0 , Mississippi         , 11.0  , BOLIVAR (11)                , 10
+13.0 , Georgia             , 129.0 , GORDON (129)                , 10
+28.0 , Mississippi         , 89.0  , MADISON (89)                , 10
+16.0 , Idaho               , 19.0  , BONNEVILLE (19)             , 10
+37.0 , North Carolina      , 89.0  , HENDERSON (89)              , 10
+39.0 , Ohio                , 141.0 , ROSS (141)                  , 10
+35.0 , New Mexico          , 5.0   , CHAVES (5)                  , 10
+12.0 , Florida             , 7.0   , BRADFORD (7)                , 10
+37.0 , North Carolina      , 171.0 , SURRY (171)                 , 10
+17.0 , Illinois            , 115.0 , MACON (115)                 , 10
+51.0 , Virginia            , 31.0  , CAMPBELL (31)               , 10
+13.0 , Georgia             , 39.0  , CAMDEN (39)                 , 10
+30.0 , Montana             , 3.0   , BIG HORN (3)                , 10
+25.0 , Massachusetts       , 3.0   , BERKSHIRE (3)               , 10
+53.0 , Washington          , 15.0  , COWLITZ (15)                , 10
+26.0 , Michigan            , 5.0   , ALLEGAN (5)                 , 10
+1.0  , Alabama             , 55.0  , ETOWAH (55)                 , 10
+13.0 , Georgia             , 299.0 , WARE (299)                  , 10
+35.0 , New Mexico          , 39.0  , RIO ARRIBA (39)             , 10
+51.0 , Virginia            , 650.0 , HAMPTON (CITY) (650)        , 10
+39.0 , Ohio                , 93.0  , LORAIN (93)                 , 10
+17.0 , Illinois            , 111.0 , MCHENRY (111)               , 10
+25.0 , Massachusetts       , 15.0  , HAMPSHIRE (15)              , 10
+53.0 , Washington          , 41.0  , LEWIS (41)                  , 10
+53.0 , Washington          , 25.0  , GRANT (25)                  , 10
+5.0  , Arkansas            , 45.0  , FAULKNER (45)               , 10
+48.0 , Texas               , 99.0  , CORYELL (99)                , 10
+51.0 , Virginia            , 770.0 , ROANOKE (770)               , 10
+26.0 , Michigan            , 139.0 , OTTAWA (139)                , 10
+26.0 , Michigan            , 147.0 , ST. CLAIR (147)             , 10
+23.0 , Maine               , 31.0  , YORK (31)                   , 10
+37.0 , North Carolina      , 31.0  , CARTERET (31)               , 9
+28.0 , Mississippi         , 113.0 , PIKE (113)                  , 9
+24.0 , Maryland            , 37.0  , ST. MARY`S (37)             , 9
+47.0 , Tennessee           , 43.0  , DICKSON (43)                , 9
+47.0 , Tennessee           , 13.0  , CAMPBELL (13)               , 9
+13.0 , Georgia             , 31.0  , BULLOCH (31)                , 9
+1.0  , Alabama             , 21.0  , CHILTON (21)                , 9
+13.0 , Georgia             , 297.0 , WALTON (297)                , 9
+37.0 , North Carolina      , 193.0 , WILKES (193)                , 9
+13.0 , Georgia             , 233.0 , POLK (233)                  , 9
+21.0 , Kentucky            , 101.0 , HENDERSON (101)             , 9
+48.0 , Texas               , 13.0  , ATASCOSA (13)               , 9
+21.0 , Kentucky            , 71.0  , FLOYD (71)                  , 9
+41.0 , Oregon              , 11.0  , COOS (11)                   , 9
+39.0 , Ohio                , 119.0 , MUSKINGUM (119)             , 9
+47.0 , Tennessee           , 147.0 , ROBERTSON (147)             , 9
+26.0 , Michigan            , 91.0  , LENAWEE (91)                , 9
+40.0 , Oklahoma            , 115.0 , OTTAWA (115)                , 9
+47.0 , Tennessee           , 119.0 , MAURY (119)                 , 9
+5.0  , Arkansas            , 31.0  , CRAIGHEAD (31)              , 9
+26.0 , Michigan            , 55.0  , GRAND TRAVERSE (55)         , 9
+13.0 , Georgia             , 47.0  , CATOOSA (47)                , 9
+13.0 , Georgia             , 113.0 , FAYETTE (113)               , 9
+35.0 , New Mexico          , 29.0  , LUNA (29)                   , 9
+42.0 , Pennsylvania        , 89.0  , MONROE (89)                 , 9
+46.0 , South Dakota        , 113.0 , SHANNON (113)               , 9
+18.0 , Indiana             , 19.0  , CLARK (19)                  , 9
+51.0 , Virginia            , 143.0 , PITTSYLVANIA (143)          , 9
+37.0 , North Carolina      , 93.0  , HOKE (93)                   , 9
+45.0 , South Carolina      , 27.0  , CLARENDON (27)              , 9
+29.0 , Missouri            , 145.0 , NEWTON (145)                , 9
+49.0 , Utah                , 45.0  , TOOELE (45)                 , 9
+55.0 , Wisconsin           , 17.0  , CHIPPEWA (17)               , 9
+5.0  , Arkansas            , 125.0 , SALINE (125)                , 9
+18.0 , Indiana             , 35.0  , DELAWARE (35)               , 9
+48.0 , Texas               , 469.0 , VICTORIA (469)              , 9
+29.0 , Missouri            , 37.0  , CASS (37)                   , 9
+1.0  , Alabama             , 31.0  , COFFEE (31)                 , 9
+32.0 , Nevada              , 510.0 , IND.CITY-CARSON CITY (510)  , 9
+37.0 , North Carolina      , 55.0  , DARE (55)                   , 9
+13.0 , Georgia             , 217.0 , NEWTON (217)                , 9
+29.0 , Missouri            , 105.0 , LACLEDE (105)               , 9
+54.0 , West Virginia       , 55.0  , MERCER (55)                 , 9
+51.0 , Virginia            , 85.0  , HANOVER (85)                , 9
+29.0 , Missouri            , 187.0 , ST FRANCOIS (187)           , 9
+30.0 , Montana             , 49.0  , LEWIS AND CLARK (49)        , 9
+40.0 , Oklahoma            , 101.0 , MUSKOGEE (101)              , 9
+36.0 , New York            , 69.0  , ONTARIO (69)                , 9
+1.0  , Alabama             , 43.0  , CULLMAN (43)                , 9
+37.0 , North Carolina      , 87.0  , HAYWOOD (87)                , 9
+37.0 , North Carolina      , 125.0 , MOORE (125)                 , 9
+29.0 , Missouri            , 213.0 , TANEY (213)                 , 9
+41.0 , Oregon              , 33.0  , JOSEPHINE (33)              , 8
+37.0 , North Carolina      , 23.0  , BURKE (23)                  , 8
+21.0 , Kentucky            , 59.0  , DAVIESS (59)                , 8
+4.0  , Arizona             , 9.0   , GRAHAM (9)                  , 8
+8.0  , Colorado            , 67.0  , LA PLATA (67)               , 8
+37.0 , North Carolina      , 163.0 , SAMPSON (163)               , 8
+55.0 , Wisconsin           , 73.0  , MARATHON (73)               , 8
+21.0 , Kentucky            , 47.0  , CHRISTIAN (47)              , 8
+36.0 , New York            , 15.0  , CHEMUNG (15)                , 8
+22.0 , Louisiana           , 47.0  , IBERVILLE (47)              , 8
+56.0 , Wyoming             , 13.0  , FREMONT (13)                , 8
+39.0 , Ohio                , 25.0  , CLERMONT (25)               , 8
+22.0 , Louisiana           , 61.0  , LINCOLN (61)                , 8
+17.0 , Illinois            , 93.0  , KENDALL (93)                , 8
+13.0 , Georgia             , 55.0  , CHATTOOGA (55)              , 8
+5.0  , Arkansas            , 33.0  , CRAWFORD (33)               , 8
+1.0  , Alabama             , 109.0 , PIKE (109)                  , 8
+41.0 , Oregon              , 9.0   , COLUMBIA (9)                , 8
+18.0 , Indiana             , 81.0  , JOHNSON (81)                , 8
+37.0 , North Carolina      , 105.0 , LEE (105)                   , 8
+26.0 , Michigan            , 121.0 , MUSKEGON (121)              , 8
+13.0 , Georgia             , 179.0 , LIBERTY (179)               , 8
+39.0 , Ohio                , 169.0 , WAYNE (169)                 , 8
+21.0 , Kentucky            , 227.0 , WARREN (227)                , 8
+18.0 , Indiana             , 105.0 , MONROE (105)                , 8
+51.0 , Virginia            , 770.0 , ROANOKE (CITY) (770)        , 8
+47.0 , Tennessee           , 179.0 , WASHINGTON (179)            , 8
+42.0 , Pennsylvania        , 51.0  , FAYETTE (51)                , 8
+37.0 , North Carolina      , 153.0 , RICHMOND (153)              , 8
+51.0 , Virginia            , 3.0   , ALBEMARLE (3)               , 8
+18.0 , Indiana             , 63.0  , HENDRICKS (63)              , 8
+17.0 , Illinois            , 77.0  , JACKSON (77)                , 8
+51.0 , Virginia            , 510.0 , ALEXANDRIA (510)            , 8
+33.0 , New Hampshire       , 1.0   , BELKNAP (1)                 , 8
+51.0 , Virginia            , 15.0  , AUGUSTA (15)                , 8
+37.0 , North Carolina      , 27.0  , CALDWELL (27)               , 8
+45.0 , South Carolina      , 25.0  , CHESTERFIELD (25)           , 8
+41.0 , Oregon              , 3.0   , BENTON (3)                  , 8
+26.0 , Michigan            , 87.0  , LAPEER (87)                 , 8
+29.0 , Missouri            , 109.0 , LAWRENCE (109)              , 8
+42.0 , Pennsylvania        , 13.0  , BLAIR (13)                  , 8
+23.0 , Maine               , 1.0   , ANDROSCOGGIN (1)            , 8
+36.0 , New York            , 37.0  , GENESEE (37)                , 8
+34.0 , New Jersey          , 33.0  , SALEM (33)                  , 8
+29.0 , Missouri            , 71.0  , FRANKLIN (71)               , 8
+48.0 , Texas               , 397.0 , ROCKWALL (397)              , 8
+37.0 , North Carolina      , 109.0 , LINCOLN (109)               , 8
+13.0 , Georgia             , 13.0  , BARROW (13)                 , 8
+37.0 , North Carolina      , 181.0 , VANCE (181)                 , 8
+28.0 , Mississippi         , 73.0  , LAMAR (73)                  , 8
+17.0 , Illinois            , 179.0 , TAZEWELL (179)              , 8
+32.0 , Nevada              , 1.0   , CHURCHILL (1)               , 8
+23.0 , Maine               , 9.0   , HANCOCK (9)                 , 8
+28.0 , Mississippi         , 95.0  , MONROE (95)                 , 8
+35.0 , New Mexico          , 57.0  , TORRANCE (57)               , 8
+42.0 , Pennsylvania        , 39.0  , CRAWFORD (39)               , 8
+12.0 , Florida             , 39.0  , GADSDEN (39)                , 8
+48.0 , Texas               , 485.0 , WICHITA (485)               , 8
+51.0 , Virginia            , 165.0 , ROCKINGHAM (165)            , 8
+34.0 , New Jersey          , 37.0  , SUSSEX (37)                 , 8
+22.0 , Louisiana           , 87.0  , ST. BERNARD (87)            , 8
+41.0 , Oregon              , 53.0  , POLK (53)                   , 8
+5.0  , Arkansas            , 85.0  , LONOKE (85)                 , 8
+53.0 , Washington          , 5.0   , BENTON (5)                  , 8
+13.0 , Georgia             , 277.0 , TIFT (277)                  , 8
+47.0 , Tennessee           , 63.0  , HAMBLEN (63)                , 8
+19.0 , Iowa                , 113.0 , LINN (113)                  , 8
+55.0 , Wisconsin           , 117.0 , SHEBOYGAN (117)             , 8
+40.0 , Oklahoma            , 121.0 , PITTSBURG (121)             , 7
+42.0 , Pennsylvania        , 19.0  , BUTLER (19)                 , 7
+24.0 , Maryland            , 1.0   , ALLEGANY (1)                , 7
+13.0 , Georgia             , 305.0 , WAYNE (305)                 , 7
+1.0  , Alabama             , 9.0   , BLOUNT (9)                  , 7
+48.0 , Texas               , 161.0 , FREESTONE (161)             , 7
+37.0 , North Carolina      , 17.0  , BLADEN (17)                 , 7
+35.0 , New Mexico          , 15.0  , EDDY (15)                   , 7
+44.0 , Rhode Island        , 3.0   , KENT (3)                    , 7
+37.0 , North Carolina      , 123.0 , MONTGOMERY (123)            , 7
+42.0 , Pennsylvania        , 85.0  , MERCER (85)                 , 7
+37.0 , North Carolina      , 37.0  , CHATHAM (37)                , 7
+51.0 , Virginia            , 510.0 , ALEXANDRIA (CITY) (510)     , 7
+41.0 , Oregon              , 7.0   , CLATSOP (7)                 , 7
+12.0 , Florida             , 29.0  , DIXIE (29)                  , 7
+39.0 , Ohio                , 103.0 , MEDINA (103)                , 7
+13.0 , Georgia             , 295.0 , WALKER (295)                , 7
+42.0 , Pennsylvania        , 1.0   , ADAMS (1)                   , 7
+35.0 , New Mexico          , 35.0  , OTERO (35)                  , 7
+39.0 , Ohio                , 29.0  , COLUMBIANA (29)             , 7
+30.0 , Montana             , 47.0  , LAKE (47)                   , 7
+21.0 , Kentucky            , 195.0 , PIKE (195)                  , 7
+18.0 , Indiana             , 29.0  , DEARBORN (29)               , 7
+40.0 , Oklahoma            , 145.0 , WAGONER (145)               , 7
+2.0  , Alaska              , 170.0 , MATANUSKA-SUSITNA (170)     , 7
+4.0  , Arizona             , 12.0  , LA PAZ (12)                 , 7
+48.0 , Texas               , 145.0 , FALLS (145)                 , 7
+55.0 , Wisconsin           , 127.0 , WALWORTH (127)              , 7
+13.0 , Georgia             , 285.0 , TROUP (285)                 , 7
+22.0 , Louisiana           , 43.0  , GRANT (43)                  , 7
+22.0 , Louisiana           , 93.0  , ST. JAMES (93)              , 7
+39.0 , Ohio                , 63.0  , HANCOCK (63)                , 7
+51.0 , Virginia            , 107.0 , LOUDOUN (107)               , 7
+24.0 , Maryland            , 45.0  , WICOMICO (45)               , 7
+51.0 , Virginia            , 47.0  , CULPEPER (47)               , 7
+18.0 , Indiana             , 53.0  , GRANT (53)                  , 7
+13.0 , Georgia             , 9.0   , BALDWIN (9)                 , 7
+32.0 , Nevada              , 19.0  , LYON (19)                   , 7
+22.0 , Louisiana           , 115.0 , VERNON (115)                , 7
+39.0 , Ohio                , 85.0  , LAKE (85)                   , 7
+18.0 , Indiana             , 57.0  , HAMILTON (57)               , 7
+48.0 , Texas               , 89.0  , COLORADO (89)               , 7
+39.0 , Ohio                , 145.0 , SCIOTO (145)                , 7
+48.0 , Texas               , 15.0  , AUSTIN (15)                 , 7
+28.0 , Mississippi         , 39.0  , GEORGE (39)                 , 7
+15.0 , Hawaii              , 7.0   , KAUAI (7)                   , 7
+33.0 , New Hampshire       , 17.0  , STRAFFORD (17)              , 7
+28.0 , Mississippi         , 123.0 , SCOTT (123)                 , 7
+1.0  , Alabama             , 115.0 , ST. CLAIR (115)             , 7
+39.0 , Ohio                , 173.0 , WOOD (173)                  , 7
+21.0 , Kentucky            , 29.0  , BULLITT (29)                , 7
+13.0 , Georgia             , 147.0 , HART (147)                  , 7
+16.0 , Idaho               , 83.0  , TWIN FALLS (83)             , 7
+27.0 , Minnesota           , 141.0 , SHERBURNE (141)             , 7
+48.0 , Texas               , 277.0 , LAMAR (277)                 , 7
+38.0 , North Dakota        , 17.0  , CASS (17)                   , 7
+48.0 , Texas               , 473.0 , WALLER (473)                , 7
+18.0 , Indiana             , 85.0  , KOSCIUSKO (85)              , 7
+48.0 , Texas               , 349.0 , NAVARRO (349)               , 7
+38.0 , North Dakota        , 15.0  , BURLEIGH (15)               , 7
+9.0  , Connecticut         , 13.0  , TOLLAND (13)                , 7
+9.0  , Connecticut         , 5.0   , LITCHFIELD (5)              , 7
+28.0 , Mississippi         , 3.0   , ALCORN (3)                  , 7
+19.0 , Iowa                , 13.0  , BLACK HAWK (13)             , 7
+42.0 , Pennsylvania        , 27.0  , CENTRE (27)                 , 7
+55.0 , Wisconsin           , 55.0  , JEFFERSON (55)              , 7
+39.0 , Ohio                , 143.0 , SANDUSKY (143)              , 7
+28.0 , Mississippi         , 51.0  , HOLMES (51)                 , 7
+37.0 , North Carolina      , 69.0  , FRANKLIN (69)               , 7
+47.0 , Tennessee           , 47.0  , FAYETTE (47)                , 7
+35.0 , New Mexico          , 9.0   , CURRY (9)                   , 7
+5.0  , Arkansas            , 59.0  , HOT SPRING (59)             , 7
+48.0 , Texas               , 1.0   , ANDERSON (1)                , 7
+21.0 , Kentucky            , 117.0 , KENTON (117)                , 7
+48.0 , Texas               , 427.0 , STARR (427)                 , 7
+42.0 , Pennsylvania        , 7.0   , BEAVER (7)                  , 7
+21.0 , Kentucky            , 173.0 , MONTGOMERY (173)            , 7
+36.0 , New York            , 117.0 , WAYNE (117)                 , 7
+39.0 , Ohio                , 89.0  , LICKING (89)                , 7
+47.0 , Tennessee           , 11.0  , BRADLEY (11)                , 7
+12.0 , Florida             , 89.0  , NASSAU (89)                 , 7
+36.0 , New York            , 113.0 , WARREN (113)                , 7
+29.0 , Missouri            , 21.0  , BUCHANAN (21)               , 7
+51.0 , Virginia            , 740.0 , PORTSMOUTH (CITY) (740)     , 7
+39.0 , Ohio                , 139.0 , RICHLAND (139)              , 7
+1.0  , Alabama             , 71.0  , JACKSON (71)                , 7
+21.0 , Kentucky            , 121.0 , KNOX (121)                  , 7
+48.0 , Texas               , 401.0 , RUSK (401)                  , 7
+48.0 , Texas               , 7.0   , ARANSAS (7)                 , 7
+28.0 , Mississippi         , 149.0 , WARREN (149)                , 7
+16.0 , Idaho               , 5.0   , BANNOCK (5)                 , 7
+28.0 , Mississippi         , 145.0 , UNION (145)                 , 7
+28.0 , Mississippi         , 71.0  , LAFAYETTE (71)              , 7
+48.0 , Texas               , 223.0 , HOPKINS (223)               , 7
+35.0 , New Mexico          , 55.0  , TAOS (55)                   , 6
+29.0 , Missouri            , 27.0  , CALLAWAY (27)               , 6
+37.0 , North Carolina      , 77.0  , GRANVILLE (77)              , 6
+47.0 , Tennessee           , 25.0  , CLAIBORNE (25)              , 6
+28.0 , Mississippi         , 143.0 , TUNICA (143)                , 6
+47.0 , Tennessee           , 9.0   , BLOUNT (9)                  , 6
+40.0 , Oklahoma            , 131.0 , ROGERS (131)                , 6
+47.0 , Tennessee           , 31.0  , COFFEE (31)                 , 6
+39.0 , Ohio                , 41.0  , DELAWARE (41)               , 6
+35.0 , New Mexico          , 53.0  , SOCORRO (53)                , 6
+28.0 , Mississippi         , 137.0 , TATE (137)                  , 6
+47.0 , Tennessee           , 35.0  , CUMBERLAND (35)             , 6
+27.0 , Minnesota           , 145.0 , STEARNS (145)               , 6
+47.0 , Tennessee           , 51.0  , FRANKLIN (51)               , 6
+47.0 , Tennessee           , 53.0  , GIBSON (53)                 , 6
+37.0 , North Carolina      , 139.0 , PASQUOTANK (139)            , 6
+26.0 , Michigan            , 105.0 , MASON (105)                 , 6
+26.0 , Michigan            , 117.0 , MONTCALM (117)              , 6
+29.0 , Missouri            , 187.0 , ST. FRANCOIS (187)          , 6
+39.0 , Ohio                , 5.0   , ASHLAND (5)                 , 6
+45.0 , South Carolina      , 43.0  , GEORGETOWN (43)             , 6
+47.0 , Tennessee           , 1.0   , ANDERSON (1)                , 6
+36.0 , New York            , 13.0  , CHAUTAUQUA (13)             , 6
+39.0 , Ohio                , 7.0   , ASHTABULA (7)               , 6
+26.0 , Michigan            , 155.0 , SHIAWASSEE (155)            , 6
+33.0 , New Hampshire       , 9.0   , GRAFTON (9)                 , 6
+36.0 , New York            , 79.0  , PUTNAM (79)                 , 6
+41.0 , Oregon              , 31.0  , JEFFERSON (31)              , 6
+45.0 , South Carolina      , 69.0  , MARLBORO (69)               , 6
+35.0 , New Mexico          , 6.0   , CIBOLA (6)                  , 6
+40.0 , Oklahoma            , 13.0  , BRYAN (13)                  , 6
+27.0 , Minnesota           , 35.0  , CROW WING (35)              , 6
+45.0 , South Carolina      , 71.0  , NEWBERRY (71)               , 6
+47.0 , Tennessee           , 155.0 , SEVIER (155)                , 6
+47.0 , Tennessee           , 141.0 , PUTNAM (141)                , 6
+36.0 , New York            , 51.0  , LIVINGSTON (51)             , 6
+36.0 , New York            , 21.0  , COLUMBIA (21)               , 6
+47.0 , Tennessee           , 107.0 , MCMINN (107)                , 6
+47.0 , Tennessee           , 105.0 , LOUDON (105)                , 6
+47.0 , Tennessee           , 103.0 , LINCOLN (103)               , 6
+27.0 , Minnesota           , 163.0 , WASHINGTON (163)            , 6
+37.0 , North Carolina      , 197.0 , YADKIN (197)                , 6
+40.0 , Oklahoma            , 81.0  , LINCOLN (81)                , 6
+21.0 , Kentucky            , 199.0 , PULASKI (199)               , 6
+13.0 , Georgia             , 71.0  , COLQUITT (71)               , 6
+21.0 , Kentucky            , 49.0  , CLARK (49)                  , 6
+13.0 , Georgia             , 81.0  , CRISP (81)                  , 6
+53.0 , Washington          , 27.0  , GRAYS HARBOR (27)           , 6
+13.0 , Georgia             , 29.0  , BRYAN (29)                  , 6
+13.0 , Georgia             , 11.0  , BANKS (11)                  , 6
+12.0 , Florida             , 79.0  , MADISON (79)                , 6
+12.0 , Florida             , 75.0  , LEVY (75)                   , 6
+12.0 , Florida             , 47.0  , HAMILTON (47)               , 6
+54.0 , West Virginia       , 5.0   , BOONE (5)                   , 6
+54.0 , West Virginia       , 25.0  , GREENBRIER (25)             , 6
+48.0 , Texas               , 241.0 , JASPER (241)                , 6
+21.0 , Kentucky            , 185.0 , OLDHAM (185)                , 6
+54.0 , West Virginia       , 61.0  , MONONGALIA (61)             , 6
+6.0  , California          , 109.0 , TUOLUMNE (109)              , 6
+6.0  , California          , 93.0  , SISKIYOU (93)               , 6
+54.0 , West Virginia       , 81.0  , RALEIGH (81)                , 6
+48.0 , Texas               , 227.0 , HOWARD (227)                , 6
+48.0 , Texas               , 221.0 , HOOD (221)                  , 6
+5.0  , Arkansas            , 111.0 , POINSETT (111)              , 6
+21.0 , Kentucky            , 145.0 , MCCRACKEN (145)             , 6
+5.0  , Arkansas            , 93.0  , MISSISSIPPI (93)            , 6
+20.0 , Kansas              , 161.0 , RILEY (161)                 , 6
+13.0 , Georgia             , 131.0 , GRADY (131)                 , 6
+13.0 , Georgia             , 143.0 , HARALSON (143)              , 6
+48.0 , Texas               , 321.0 , MATAGORDA (321)             , 6
+18.0 , Indiana             , 91.0  , LA PORTE (91)               , 6
+51.0 , Virginia            , 1.0   , ACCOMACK (1)                , 6
+18.0 , Indiana             , 67.0  , HOWARD (67)                 , 6
+18.0 , Indiana             , 43.0  , FLOYD (43)                  , 6
+48.0 , Texas               , 493.0 , WILSON (493)                , 6
+48.0 , Texas               , 487.0 , WILBARGER (487)             , 6
+48.0 , Texas               , 481.0 , WHARTON (481)               , 6
+17.0 , Illinois            , 183.0 , VERMILION (183)             , 6
+51.0 , Virginia            , 69.0  , FREDERICK (69)              , 6
+48.0 , Texas               , 459.0 , UPSHUR (459)                , 6
+48.0 , Texas               , 407.0 , SAN JACINTO (407)           , 6
+19.0 , Iowa                , 155.0 , POTTAWATTAMIE (155)         , 6
+48.0 , Texas               , 381.0 , RANDALL (381)               , 6
+16.0 , Idaho               , 55.0  , KOOTENAI (55)               , 6
+48.0 , Texas               , 371.0 , PECOS (371)                 , 6
+13.0 , Georgia             , 321.0 , WORTH (321)                 , 6
+51.0 , Virginia            , 550.0 , CHESAPEAKE(CITY) (550)      , 6
+13.0 , Georgia             , 275.0 , THOMAS (275)                , 6
+48.0 , Texas               , 331.0 , MILAM (331)                 , 6
+55.0 , Wisconsin           , 35.0  , EAU CLAIRE (35)             , 6
+50.0 , Vermont             , 21.0  , RUTLAND (21)                , 6
+1.0  , Alabama             , 33.0  , COLBERT (33)                , 6
+1.0  , Alabama             , 77.0  , LAUDERDALE (77)             , 6
+1.0  , Alabama             , 87.0  , MACON (87)                  , 6
+22.0 , Louisiana           , 89.0  , ST. CHARLES (89)            , 6
+1.0  , Alabama             , 79.0  , LAWRENCE (79)               , 6
+22.0 , Louisiana           , 7.0   , ASSUMPTION (7)              , 6
+1.0  , Alabama             , 93.0  , MARION (93)                 , 6
+1.0  , Alabama             , 127.0 , WALKER (127)                , 6
+1.0  , Alabama             , 29.0  , CLEBURNE (29)               , 6
+1.0  , Alabama             , 45.0  , DALE (45)                   , 6
+22.0 , Louisiana           , 101.0 , ST. MARY (101)              , 6
+1.0  , Alabama             , 49.0  , DEKALB (49)                 , 6
+22.0 , Louisiana           , 39.0  , EVANGELINE (39)             , 6
+55.0 , Wisconsin           , 139.0 , WINNEBAGO (139)             , 6
+20.0 , Kansas              , 45.0  , DOUGLAS (45)                , 5
+28.0 , Mississippi         , 93.0  , MARSHALL (93)               , 5
+13.0 , Georgia             , 279.0 , TOOMBS (279)                , 5
+28.0 , Mississippi         , 99.0  , NESHOBA (99)                , 5
+40.0 , Oklahoma            , 135.0 , SEQUOYAH (135)              , 5
+28.0 , Mississippi         , 105.0 , OKTIBBEHA (105)             , 5
+35.0 , New Mexico          , 47.0  , SAN MIGUEL (47)             , 5
+51.0 , Virginia            , 191.0 , WASHINGTON (191)            , 5
+51.0 , Virginia            , 187.0 , WARREN (187)                , 5
+56.0 , Wyoming             , 25.0  , NATRONA (25)                , 5
+19.0 , Iowa                , 193.0 , WOODBURY (193)              , 5
+28.0 , Mississippi         , 133.0 , SUNFLOWER (133)             , 5
+51.0 , Virginia            , 199.0 , YORK (199)                  , 5
+13.0 , Georgia             , 251.0 , SCREVEN (251)               , 5
+36.0 , New York            , 3.0   , ALLEGANY (3)                , 5
+39.0 , Ohio                , 57.0  , GREENE (57)                 , 5
+47.0 , Tennessee           , 79.0  , HENRY (79)                  , 5
+53.0 , Washington          , 21.0  , FRANKLIN (21)               , 5
+39.0 , Ohio                , 129.0 , PICKAWAY (129)              , 5
+47.0 , Tennessee           , 77.0  , HENDERSON (77)              , 5
+36.0 , New York            , 107.0 , TIOGA (107)                 , 5
+13.0 , Georgia             , 119.0 , FRANKLIN (119)              , 5
+25.0 , Massachusetts       , 11.0  , FRANKLIN (11)               , 5
+28.0 , Mississippi         , 29.0  , COPIAH (29)                 , 5
+51.0 , Virginia            , 740.0 , PORTSMOUTH (740)            , 5
+13.0 , Georgia             , 175.0 , LAURENS (175)               , 5
+34.0 , New Jersey          , 19.0  , HUNTERDON (19)              , 5
+28.0 , Mississippi         , 43.0  , GRENADA (43)                , 5
+28.0 , Mississippi         , 45.0  , HANCOCK (45)                , 5
+13.0 , Georgia             , 191.0 , MCINTOSH (191)              , 5
+13.0 , Georgia             , 195.0 , MADISON (195)               , 5
+48.0 , Texas               , 325.0 , MEDINA (325)                , 5
+22.0 , Louisiana           , 67.0  , MOREHOUSE (67)              , 5
+48.0 , Texas               , 335.0 , MITCHELL (335)              , 5
+36.0 , New York            , 11.0  , CAYUGA (11)                 , 5
+48.0 , Texas               , 341.0 , MOORE (341)                 , 5
+47.0 , Tennessee           , 29.0  , COCKE (29)                  , 5
+42.0 , Pennsylvania        , 63.0  , INDIANA (63)                , 5
+17.0 , Illinois            , 37.0  , DEKALB (37)                 , 5
+18.0 , Indiana             , 49.0  , FULTON (49)                 , 5
+44.0 , Rhode Island        , 9.0   , WASHINGTON (9)              , 5
+17.0 , Illinois            , 199.0 , WILLIAMSON (199)            , 5
+29.0 , Missouri            , 107.0 , LAFAYETTE (107)             , 5
+40.0 , Oklahoma            , 5.0   , ATOKA (5)                   , 5
+30.0 , Montana             , 31.0  , GALLATIN (31)               , 5
+51.0 , Virginia            , 23.0  , BOTETOURT (23)              , 5
+30.0 , Montana             , 13.0  , CASCADE (13)                , 5
+56.0 , Wyoming             , 37.0  , SWEETWATER (37)             , 5
+49.0 , Utah                , 5.0   , CACHE (5)                   , 5
+49.0 , Utah                , 19.0  , GRAND (19)                  , 5
+17.0 , Illinois            , 63.0  , GRUNDY (63)                 , 5
+40.0 , Oklahoma            , 19.0  , CARTER (19)                 , 5
+45.0 , South Carolina      , 61.0  , LEE (61)                    , 5
+45.0 , South Carolina      , 39.0  , FAIRFIELD (39)              , 5
+18.0 , Indiana             , 79.0  , JENNINGS (79)               , 5
+29.0 , Missouri            , 201.0 , SCOTT (201)                 , 5
+29.0 , Missouri            , 159.0 , PETTIS (159)                , 5
+18.0 , Indiana             , 87.0  , LAGRANGE (87)               , 5
+40.0 , Oklahoma            , 71.0  , KAY (71)                    , 5
+18.0 , Indiana             , 99.0  , MARSHALL (99)               , 5
+23.0 , Maine               , 3.0   , AROOSTOOK (3)               , 5
+51.0 , Virginia            , 67.0  , FRANKLIN (67)               , 5
+29.0 , Missouri            , 69.0  , DUNKLIN (69)                , 5
+29.0 , Missouri            , 53.0  , COOPER (53)                 , 5
+33.0 , New Hampshire       , 3.0   , CARROLL (3)                 , 5
+51.0 , Virginia            , 121.0 , MONTGOMERY (121)            , 5
+22.0 , Louisiana           , 117.0 , WASHINGTON (117)            , 5
+17.0 , Illinois            , 81.0  , JEFFERSON (81)              , 5
+32.0 , Nevada              , 23.0  , NYE (23)                    , 5
+17.0 , Illinois            , 99.0  , LASALLE (99)                , 5
+51.0 , Virginia            , 95.0  , JAMES CITY (95)             , 5
+51.0 , Virginia            , 93.0  , ISLE OF WIGHT (93)          , 5
+51.0 , Virginia            , 89.0  , HENRY (89)                  , 5
+48.0 , Texas               , 451.0 , TOM GREEN (451)             , 5
+17.0 , Illinois            , 135.0 , MONTGOMERY (135)            , 5
+19.0 , Iowa                , 103.0 , JOHNSON (103)               , 5
+39.0 , Ohio                , 167.0 , WASHINGTON (167)            , 5
+31.0 , Nebraska            , 153.0 , SARPY (153)                 , 5
+51.0 , Virginia            , 83.0  , HALIFAX (83)                , 5
+42.0 , Pennsylvania        , 97.0  , NORTHUMBERLAND (97)         , 5
+48.0 , Texas               , 465.0 , VAL VERDE (465)             , 5
+19.0 , Iowa                , 61.0  , DUBUQUE (61)                , 5
+51.0 , Virginia            , 75.0  , GOOCHLAND (75)              , 5
+36.0 , New York            , 115.0 , WASHINGTON (115)            , 5
+47.0 , Tennessee           , 59.0  , GREENE (59)                 , 5
+13.0 , Georgia             , 75.0  , COOK (75)                   , 5
+9.0  , Connecticut         , 7.0   , MIDDLESEX (7)               , 5
+48.0 , Texas               , 199.0 , HARDIN (199)                , 5
+55.0 , Wisconsin           , 71.0  , MANITOWOC (71)              , 5
+48.0 , Texas               , 217.0 , HILL (217)                  , 5
+21.0 , Kentucky            , 125.0 , LAUREL (125)                , 5
+55.0 , Wisconsin           , 21.0  , COLUMBIA (21)               , 5
+21.0 , Kentucky            , 113.0 , JESSAMINE (113)             , 5
+54.0 , West Virginia       , 107.0 , WOOD (107)                  , 5
+13.0 , Georgia             , 73.0  , COLUMBIA (73)               , 5
+6.0  , California          , 57.0  , NEVADA (57)                 , 5
+6.0  , California          , 69.0  , SAN BENITO (69)             , 5
+27.0 , Minnesota           , 9.0   , BENTON (9)                  , 5
+47.0 , Tennessee           , 187.0 , WILLIAMSON (187)            , 5
+48.0 , Texas               , 163.0 , FRIO (163)                  , 5
+41.0 , Oregon              , 71.0  , YAMHILL (71)                , 5
+21.0 , Kentucky            , 73.0  , FRANKLIN (73)               , 5
+21.0 , Kentucky            , 35.0  , CALLOWAY (35)               , 5
+22.0 , Louisiana           , 13.0  , BIENVILLE (13)              , 5
+5.0  , Arkansas            , 67.0  , JACKSON (67)                , 5
+48.0 , Texas               , 189.0 , HALE (189)                  , 5
+5.0  , Arkansas            , 63.0  , INDEPENDENCE (63)           , 5
+48.0 , Texas               , 177.0 , GONZALES (177)              , 5
+26.0 , Michigan            , 45.0  , EATON (45)                  , 5
+39.0 , Ohio                , 55.0  , GEAUGA (55)                 , 5
+39.0 , Ohio                , 45.0  , FAIRFIELD (45)              , 5
+39.0 , Ohio                , 43.0  , ERIE (43)                   , 5
+55.0 , Wisconsin           , 111.0 , SAUK (111)                  , 5
+26.0 , Michigan            , 73.0  , ISABELLA (73)               , 5
+21.0 , Kentucky            , 209.0 , SCOTT (209)                 , 5
+4.0  , Arizona             , 23.0  , SANTA CRUZ (23)             , 5
+26.0 , Michigan            , 107.0 , MECOSTA (107)               , 5
+39.0 , Ohio                , 9.0   , ATHENS (9)                  , 5
+21.0 , Kentucky            , 193.0 , PERRY (193)                 , 5
+2.0  , Alaska              , 90.0  , FAIRBANKS NORTH STAR (90)   , 5
+38.0 , North Dakota        , 101.0 , WARD (101)                  , 5
+41.0 , Oregon              , 15.0  , CURRY (15)                  , 5
+26.0 , Michigan            , 103.0 , MARQUETTE (103)             , 5
+5.0  , Arkansas            , 55.0  , GREENE (55)                 , 5
+8.0  , Colorado            , 87.0  , MORGAN (87)                 , 5
+48.0 , Texas               , 97.0  , COOKE (97)                  , 5
+40.0 , Oklahoma            , 107.0 , OKFUSKEE (107)              , 5
+27.0 , Minnesota           , 115.0 , PINE (115)                  , 5
+42.0 , Pennsylvania        , 15.0  , BRADFORD (15)               , 5
+48.0 , Texas               , 265.0 , KERR (265)                  , 5
+53.0 , Washington          , 47.0  , OKANOGAN (47)               , 5
+27.0 , Minnesota           , 109.0 , OLMSTED (109)               , 5
+40.0 , Oklahoma            , 99.0  , MURRAY (99)                 , 5
+12.0 , Florida             , 123.0 , TAYLOR (123)                , 5
+12.0 , Florida             , 133.0 , WASHINGTON (133)            , 5
+22.0 , Louisiana           , 29.0  , CONCORDIA (29)              , 5
+9.0  , Connecticut         , 15.0  , WINDHAM (15)                , 5
+45.0 , South Carolina      , 49.0  , HAMPTON (49)                , 5
+27.0 , Minnesota           , 61.0  , ITASCA (61)                 , 5
+42.0 , Pennsylvania        , 21.0  , CAMBRIA (21)                , 5
+40.0 , Oklahoma            , 79.0  , LE FLORE (79)               , 4
+55.0 , Wisconsin           , 87.0  , OUTAGAMIE (87)              , 4
+45.0 , South Carolina      , 5.0   , ALLENDALE (5)               , 4
+51.0 , Virginia            , 820.0 , WAYNSBORO (CITY) (820)      , 4
+40.0 , Oklahoma            , 89.0  , MCCURTAIN (89)              , 4
+30.0 , Montana             , 93.0  , SILVER BOW (93)             , 4
+13.0 , Georgia             , 273.0 , TERRELL (273)               , 4
+31.0 , Nebraska            , 19.0  , BUFFALO (19)                , 4
+5.0  , Arkansas            , 47.0  , FRANKLIN (47)               , 4
+31.0 , Nebraska            , 43.0  , DAKOTA (43)                 , 4
+13.0 , Georgia             , 145.0 , HARRIS (145)                , 4
+42.0 , Pennsylvania        , 127.0 , WAYNE (127)                 , 4
+42.0 , Pennsylvania        , 35.0  , CLINTON (35)                , 4
+42.0 , Pennsylvania        , 115.0 , SUSQUEHANNA (115)           , 4
+31.0 , Nebraska            , 79.0  , HALL (79)                   , 4
+42.0 , Pennsylvania        , 111.0 , SOMERSET (111)              , 4
+18.0 , Indiana             , 11.0  , BOONE (11)                  , 4
+39.0 , Ohio                , 15.0  , BROWN (15)                  , 4
+45.0 , South Carolina      , 17.0  , CALHOUN (17)                , 4
+40.0 , Oklahoma            , 21.0  , CHEROKEE (21)               , 4
+39.0 , Ohio                , 51.0  , FULTON (51)                 , 4
+55.0 , Wisconsin           , 135.0 , WAUPACA (135)               , 4
+39.0 , Ohio                , 47.0  , FAYETTE (47)                , 4
+13.0 , Georgia             , 93.0  , DOOLY (93)                  , 4
+13.0 , Georgia             , 69.0  , COFFEE (69)                 , 4
+2.0  , Alaska              , 122.0 , KENAI PENINSULA (122)       , 4
+45.0 , South Carolina      , 37.0  , EDGEFIELD (37)              , 4
+18.0 , Indiana             , 73.0  , JASPER (73)                 , 4
+55.0 , Wisconsin           , 131.0 , WASHINGTON (131)            , 4
+36.0 , New York            , 89.0  , ST LAWRENCE (89)            , 4
+40.0 , Oklahoma            , 147.0 , WASHINGTON (147)            , 4
+39.0 , Ohio                , 127.0 , PERRY (127)                 , 4
+13.0 , Georgia             , 103.0 , EFFINGHAM (103)             , 4
+36.0 , New York            , 101.0 , STEUBEN (101)               , 4
+13.0 , Georgia             , 35.0  , BUTTS (35)                  , 4
+51.0 , Virginia            , 33.0  , CAROLINE (33)               , 4
+37.0 , North Carolina      , 33.0  , CASWELL (33)                , 4
+53.0 , Washington          , 29.0  , ISLAND (29)                 , 4
+51.0 , Virginia            , 73.0  , GLOUCESTER (73)             , 4
+51.0 , Virginia            , 79.0  , GREENE (79)                 , 4
+53.0 , Washington          , 37.0  , KITTITAS (37)               , 4
+35.0 , New Mexico          , 7.0   , COLFAX (7)                  , 4
+1.0  , Alabama             , 119.0 , SUMTER (119)                , 4
+51.0 , Virginia            , 680.0 , LYNCHBURG (CITY) (680)      , 4
+17.0 , Illinois            , 7.0   , BOONE (7)                   , 4
+16.0 , Idaho               , 69.0  , NEZ PERCE (69)              , 4
+51.0 , Virginia            , 680.0 , LYNCHBURG (680)             , 4
+51.0 , Virginia            , 660.0 , HARRISONBURG (660)          , 4
+1.0  , Alabama             , 99.0  , MONROE (99)                 , 4
+16.0 , Idaho               , 17.0  , BONNER (17)                 , 4
+12.0 , Florida             , 3.0   , BAKER (3)                   , 4
+6.0  , California          , 21.0  , GLENN (21)                  , 4
+54.0 , West Virginia       , 45.0  , LOGAN (45)                  , 4
+8.0  , Colorado            , 45.0  , GARFIELD (45)               , 4
+35.0 , New Mexico          , 17.0  , GRANT (17)                  , 4
+1.0  , Alabama             , 85.0  , LOWNDES (85)                , 4
+13.0 , Georgia             , 293.0 , UPSON (293)                 , 4
+8.0  , Colorado            , 83.0  , MONTEZUMA (83)              , 4
+13.0 , Georgia             , 287.0 , TURNER (287)                , 4
+13.0 , Georgia             , 261.0 , SUMTER (261)                , 4
+6.0  , California          , 35.0  , LASSEN (35)                 , 4
+33.0 , New Hampshire       , 19.0  , SULLIVAN (19)               , 4
+24.0 , Maryland            , 9.0   , CALVERT (9)                 , 4
+40.0 , Oklahoma            , 87.0  , MCCLAIN (87)                , 4
+13.0 , Georgia             , 177.0 , LEE (177)                   , 4
+1.0  , Alabama             , 53.0  , ESCAMBIA (53)               , 4
+5.0  , Arkansas            , 75.0  , LAWRENCE (75)               , 4
+39.0 , Ohio                , 73.0  , HOCKING (73)                , 4
+5.0  , Arkansas            , 107.0 , PHILLIPS (107)              , 4
+56.0 , Wyoming             , 7.0   , CARBON (7)                  , 4
+51.0 , Virginia            , 730.0 , PETERSBURG (730)            , 4
+31.0 , Nebraska            , 159.0 , SEWARD (159)                , 4
+39.0 , Ohio                , 77.0  , HURON (77)                  , 4
+6.0  , California          , 5.0   , AMADOR (5)                  , 4
+5.0  , Arkansas            , 115.0 , POPE (115)                  , 4
+42.0 , Pennsylvania        , 73.0  , LAWRENCE (73)               , 4
+37.0 , North Carolina      , 39.0  , CHEROKEE (39)               , 4
+39.0 , Ohio                , 157.0 , TUSCARAWAS (157)            , 4
+36.0 , New York            , 53.0  , MADISON (53)                , 4
+37.0 , North Carolina      , 169.0 , STOKES (169)                , 4
+5.0  , Arkansas            , 139.0 , UNION (139)                 , 4
+1.0  , Alabama             , 123.0 , TALLAPOOSA (123)            , 4
+41.0 , Oregon              , 57.0  , TILLAMOOK (57)              , 4
+42.0 , Pennsylvania        , 99.0  , PERRY (99)                  , 4
+40.0 , Oklahoma            , 49.0  , GARVIN (49)                 , 4
+21.0 , Kentucky            , 9.0   , BARREN (9)                  , 4
+46.0 , South Dakota        , 102.0 , OGLALA (102)                , 4
+48.0 , Texas               , 475.0 , WARD (475)                  , 4
+28.0 , Mississippi         , 91.0  , MARION (91)                 , 4
+46.0 , South Dakota        , 83.0  , LINCOLN (83)                , 4
+21.0 , Kentucky            , 37.0  , CAMPBELL (37)               , 4
+28.0 , Mississippi         , 85.0  , LINCOLN (85)                , 4
+48.0 , Texas               , 55.0  , CALDWELL (55)               , 4
+46.0 , South Dakota        , 47.0  , FALL RIVER (47)             , 4
+48.0 , Texas               , 259.0 , KENDALL (259)               , 4
+48.0 , Texas               , 477.0 , WASHINGTON (477)            , 4
+28.0 , Mississippi         , 79.0  , LEAKE (79)                  , 4
+20.0 , Kansas              , 61.0  , GEARY (61)                  , 4
+22.0 , Louisiana           , 9.0   , AVOYELLES (9)               , 4
+48.0 , Texas               , 147.0 , FANNIN (147)                , 4
+22.0 , Louisiana           , 31.0  , DE SOTO (31)                , 4
+27.0 , Minnesota           , 41.0  , DOUGLAS (41)                , 4
+26.0 , Michigan            , 67.0  , IONIA (67)                  , 4
+48.0 , Texas               , 47.0  , BROOKS (47)                 , 4
+21.0 , Kentucky            , 85.0  , GRAYSON (85)                , 4
+21.0 , Kentucky            , 107.0 , HOPKINS (107)               , 4
+21.0 , Kentucky            , 147.0 , MCCREARY (147)              , 4
+28.0 , Mississippi         , 127.0 , SIMPSON (127)               , 4
+26.0 , Michigan            , 165.0 , WEXFORD (165)               , 4
+28.0 , Mississippi         , 157.0 , WILKINSON (157)             , 4
+48.0 , Texas               , 419.0 , SHELBY (419)                , 4
+48.0 , Texas               , 421.0 , SHERMAN (421)               , 4
+20.0 , Kansas              , 41.0  , DICKINSON (41)              , 4
+21.0 , Kentucky            , 81.0  , GRANT (81)                  , 4
+20.0 , Kansas              , 15.0  , BUTLER (15)                 , 4
+26.0 , Michigan            , 93.0  , LIVINGSTON (93)             , 4
+47.0 , Tennessee           , 177.0 , WARREN (177)                , 4
+47.0 , Tennessee           , 167.0 , TIPTON (167)                , 4
+21.0 , Kentucky            , 41.0  , CARROLL (41)                , 4
+21.0 , Kentucky            , 13.0  , BELL (13)                   , 4
+48.0 , Texas               , 387.0 , RED RIVER (387)             , 4
+22.0 , Louisiana           , 37.0  , EAST FELICIANA (37)         , 4
+49.0 , Utah                , 3.0   , BOX ELDER (3)               , 4
+47.0 , Tennessee           , 55.0  , GILES (55)                  , 4
+48.0 , Texas               , 289.0 , LEON (289)                  , 4
+49.0 , Utah                , 43.0  , SUMMIT (43)                 , 4
+20.0 , Kansas              , 169.0 , SALINE (169)                , 4
+24.0 , Maryland            , 35.0  , QUEEN ANNE`S (35)           , 4
+49.0 , Utah                , 37.0  , SAN JUAN (37)               , 4
+47.0 , Tennessee           , 75.0  , HAYWOOD (75)                , 4
+22.0 , Louisiana           , 119.0 , WEBSTER (119)               , 4
+48.0 , Texas               , 315.0 , MARION (315)                , 4
+22.0 , Louisiana           , 113.0 , VERMILION (113)             , 4
+29.0 , Missouri            , 169.0 , PULASKI (169)               , 4
+20.0 , Kansas              , 191.0 , SUMNER (191)                , 4
+20.0 , Kansas              , 103.0 , LEAVENWORTH (103)           , 4
+48.0 , Texas               , 273.0 , KLEBERG (273)               , 4
+48.0 , Texas               , 143.0 , ERATH (143)                 , 4
+29.0 , Missouri            , 113.0 , LINCOLN (113)               , 4
+48.0 , Texas               , 495.0 , WINKLER (495)               , 4
+28.0 , Mississippi         , 31.0  , COVINGTON (31)              , 4
+28.0 , Mississippi         , 27.0  , COAHOMA (27)                , 4
+6.0  , California          , 11.0  , COLUSA (11)                 , 3
+21.0 , Kentucky            , 115.0 , JOHNSON (115)               , 3
+5.0  , Arkansas            , 123.0 , ST FRANCIS (123)            , 3
+54.0 , West Virginia       , 79.0  , PUTNAM (79)                 , 3
+48.0 , Texas               , 233.0 , HUTCHINSON (233)            , 3
+28.0 , Mississippi         , 1.0   , ADAMS (1)                   , 3
+37.0 , North Carolina      , 167.0 , STANLY (167)                , 3
+20.0 , Kansas              , 155.0 , RENO (155)                  , 3
+21.0 , Kentucky            , 83.0  , GRAVES (83)                 , 3
+41.0 , Oregon              , 55.0  , SHERMAN (55)                , 3
+55.0 , Wisconsin           , 5.0   , BARRON (5)                  , 3
+26.0 , Michigan            , 157.0 , TUSCOLA (157)               , 3
+53.0 , Washington          , 9.0   , CLALLAM (9)                 , 3
+47.0 , Tennessee           , 69.0  , HARDEMAN (69)               , 3
+6.0  , California          , 27.0  , INYO (27)                   , 3
+27.0 , Minnesota           , 171.0 , WRIGHT (171)                , 3
+54.0 , West Virginia       , 99.0  , WAYNE (99)                  , 3
+21.0 , Kentucky            , 95.0  , HARLAN (95)                 , 3
+6.0  , California          , 15.0  , DEL NORTE (15)              , 3
+36.0 , New York            , 99.0  , SENECA (99)                 , 3
+54.0 , West Virginia       , 33.0  , HARRISON (33)               , 3
+54.0 , West Virginia       , 67.0  , NICHOLAS (67)               , 3
+21.0 , Kentucky            , 3.0   , ALLEN (3)                   , 3
+27.0 , Minnesota           , 111.0 , OTTER TAIL (111)            , 3
+12.0 , Florida             , 129.0 , WAKULLA (129)               , 3
+48.0 , Texas               , 267.0 , KIMBLE (267)                , 3
+47.0 , Tennessee           , 123.0 , MONROE (123)                , 3
+47.0 , Tennessee           , 131.0 , OBION (131)                 , 3
+37.0 , North Carolina      , 53.0  , CURRITUCK (53)              , 3
+21.0 , Kentucky            , 21.0  , BOYLE (21)                  , 3
+12.0 , Florida             , 41.0  , GILCHRIST (41)              , 3
+12.0 , Florida             , 13.0  , CALHOUN (13)                , 3
+13.0 , Georgia             , 43.0  , CANDLER (43)                , 3
+48.0 , Texas               , 219.0 , HOCKLEY (219)               , 3
+37.0 , North Carolina      , 15.0  , BERTIE (15)                 , 3
+37.0 , North Carolina      , 111.0 , MCDOWELL (111)              , 3
+27.0 , Minnesota           , 59.0  , ISANTI (59)                 , 3
+42.0 , Pennsylvania        , 9.0   , BEDFORD (9)                 , 3
+47.0 , Tennessee           , 151.0 , SCOTT (151)                 , 3
+48.0 , Texas               , 283.0 , LA SALLE (283)              , 3
+8.0  , Colorado            , 75.0  , LOGAN (75)                  , 3
+37.0 , North Carolina      , 7.0   , ANSON (7)                   , 3
+50.0 , Vermont             , 15.0  , LAMOILLE (15)               , 3
+54.0 , West Virginia       , 19.0  , FAYETTE (19)                , 3
+27.0 , Minnesota           , 137.0 , ST LOUIS (137)              , 3
+37.0 , North Carolina      , 91.0  , HERTFORD (91)               , 3
+37.0 , North Carolina      , 99.0  , JACKSON (99)                , 3
+37.0 , North Carolina      , 65.0  , EDGECOMBE (65)              , 3
+5.0  , Arkansas            , 71.0  , JOHNSON (71)                , 3
+48.0 , Texas               , 25.0  , BEE (25)                    , 3
+39.0 , Ohio                , 107.0 , MERCER (107)                , 3
+48.0 , Texas               , 133.0 , EASTLAND (133)              , 3
+22.0 , Louisiana           , 65.0  , MADISON (65)                , 3
+1.0  , Alabama             , 59.0  , FRANKLIN (59)               , 3
+22.0 , Louisiana           , 41.0  , FRANKLIN (41)               , 3
+40.0 , Oklahoma            , 97.0  , MAYES (97)                  , 3
+1.0  , Alabama             , 61.0  , GENEVA (61)                 , 3
+40.0 , Oklahoma            , 103.0 , NOBLE (103)                 , 3
+1.0  , Alabama             , 91.0  , MARENGO (91)                , 3
+55.0 , Wisconsin           , 141.0 , WOOD (141)                  , 3
+26.0 , Michigan            , 15.0  , BARRY (15)                  , 3
+40.0 , Oklahoma            , 113.0 , OSAGE (113)                 , 3
+56.0 , Wyoming             , 9.0   , CONVERSE (9)                , 3
+21.0 , Kentucky            , 235.0 , WHITLEY (235)               , 3
+26.0 , Michigan            , 27.0  , CASS (27)                   , 3
+21.0 , Kentucky            , 219.0 , TODD (219)                  , 3
+48.0 , Texas               , 59.0  , CALLAHAN (59)               , 3
+48.0 , Texas               , 123.0 , DE WITT (123)               , 3
+22.0 , Louisiana           , 91.0  , ST. HELENA (91)             , 3
+39.0 , Ohio                , 147.0 , SENECA (147)                , 3
+39.0 , Ohio                , 159.0 , UNION (159)                 , 3
+40.0 , Oklahoma            , 47.0  , GARFIELD (47)               , 3
+40.0 , Oklahoma            , 69.0  , JOHNSTON (69)               , 3
+1.0  , Alabama             , 5.0   , BARBOUR (5)                 , 3
+23.0 , Maine               , 27.0  , WALDO (27)                  , 3
+1.0  , Alabama             , 11.0  , BULLOCK (11)                , 3
+56.0 , Wyoming             , 41.0  , UINTA (41)                  , 3
+40.0 , Oklahoma            , 23.0  , CHOCTAW (23)                , 3
+48.0 , Texas               , 107.0 , CROSBY (107)                , 3
+1.0  , Alabama             , 17.0  , CHAMBERS (17)               , 3
+40.0 , Oklahoma            , 15.0  , CADDO (15)                  , 3
+48.0 , Texas               , 109.0 , CULBERSON (109)             , 3
+23.0 , Maine               , 15.0  , LINCOLN (15)                , 3
+1.0  , Alabama             , 25.0  , CLARKE (25)                 , 3
+23.0 , Maine               , 13.0  , KNOX (13)                   , 3
+1.0  , Alabama             , 35.0  , CONECUH (35)                , 3
+40.0 , Oklahoma            , 123.0 , PONTOTOC (123)              , 3
+40.0 , Oklahoma            , 133.0 , SEMINOLE (133)              , 3
+37.0 , North Carolina      , 185.0 , WARREN (185)                , 3
+21.0 , Kentucky            , 161.0 , MASON (161)                 , 3
+48.0 , Texas               , 31.0  , BLANCO (31)                 , 3
+38.0 , North Dakota        , 77.0  , RICHLAND (77)               , 3
+21.0 , Kentucky            , 183.0 , OHIO (183)                  , 3
+21.0 , Kentucky            , 179.0 , NELSON (179)                , 3
+26.0 , Michigan            , 111.0 , MIDLAND (111)               , 3
+38.0 , North Dakota        , 35.0  , GRAND FORKS (35)            , 3
+36.0 , New York            , 77.0  , OTSEGO (77)                 , 3
+21.0 , Kentucky            , 155.0 , MARION (155)                , 3
+26.0 , Michigan            , 35.0  , CLARE (35)                  , 3
+38.0 , North Dakota        , 5.0   , BENSON (5)                  , 3
+5.0  , Arkansas            , 81.0  , LITTLE RIVER (81)           , 3
+41.0 , Oregon              , 45.0  , MALHEUR (45)                , 3
+55.0 , Wisconsin           , 39.0  , FOND DU LAC (39)            , 3
+26.0 , Michigan            , 127.0 , OCEANA (127)                , 3
+37.0 , North Carolina      , 189.0 , WATAUGA (189)               , 3
+55.0 , Wisconsin           , 29.0  , DOOR (29)                   , 3
+5.0  , Arkansas            , 37.0  , CROSS (37)                  , 3
+55.0 , Wisconsin           , 85.0  , ONEIDA (85)                 , 3
+48.0 , Texas               , 185.0 , GRIMES (185)                , 3
+5.0  , Arkansas            , 15.0  , CARROLL (15)                , 3
+26.0 , Michigan            , 37.0  , CLINTON (37)                , 3
+48.0 , Texas               , 53.0  , BURNET (53)                 , 3
+48.0 , Texas               , 51.0  , BURLESON (51)               , 3
+21.0 , Kentucky            , 213.0 , SIMPSON (213)               , 3
+26.0 , Michigan            , 57.0  , GRATIOT (57)                , 3
+26.0 , Michigan            , 59.0  , HILLSDALE (59)              , 3
+48.0 , Texas               , 49.0  , BROWN (49)                  , 3
+21.0 , Kentucky            , 211.0 , SHELBY (211)                , 3
+55.0 , Wisconsin           , 109.0 , ST CROIX (109)              , 3
+21.0 , Kentucky            , 205.0 , ROWAN (205)                 , 3
+39.0 , Ohio                , 21.0  , CHAMPAIGN (21)              , 3
+41.0 , Oregon              , 1.0   , BAKER (1)                   , 3
+5.0  , Arkansas            , 5.0   , BAXTER (5)                  , 3
+40.0 , Oklahoma            , 51.0  , GRADY (51)                  , 3
+5.0  , Arkansas            , 9.0   , BOONE (9)                   , 3
+13.0 , Georgia             , 149.0 , HEARD (149)                 , 3
+50.0 , Vermont             , 11.0  , FRANKLIN (11)               , 3
+13.0 , Georgia             , 157.0 , JACKSON (157)               , 3
+28.0 , Mississippi         , 115.0 , PONTOTOC (115)              , 3
+51.0 , Virginia            , 61.0  , FAUQUIER (61)               , 3
+17.0 , Illinois            , 11.0  , BUREAU (11)                 , 3
+19.0 , Iowa                , 49.0  , DALLAS (49)                 , 3
+17.0 , Illinois            , 195.0 , WHITESIDE (195)             , 3
+17.0 , Illinois            , 1.0   , ADAMS (1)                   , 3
+19.0 , Iowa                , 33.0  , CERRO GORDO (33)            , 3
+51.0 , Virginia            , 173.0 , SMYTH (173)                 , 3
+28.0 , Mississippi         , 121.0 , RANKIN (121)                , 3
+17.0 , Illinois            , 203.0 , WOODFORD (203)              , 3
+16.0 , Idaho               , 53.0  , JEROME (53)                 , 3
+51.0 , Virginia            , 183.0 , SUSSEX (183)                , 3
+51.0 , Virginia            , 43.0  , CLARKE (43)                 , 3
+51.0 , Virginia            , 195.0 , WISE (195)                  , 3
+51.0 , Virginia            , 161.0 , ROANOKE (161)               , 3
+45.0 , South Carolina      , 87.0  , UNION (87)                  , 3
+18.0 , Indiana             , 21.0  , CLAY (21)                   , 3
+28.0 , Mississippi         , 111.0 , PERRY (111)                 , 3
+51.0 , Virginia            , 197.0 , WYTHE (197)                 , 3
+30.0 , Montana             , 35.0  , GLACIER (35)                , 3
+28.0 , Mississippi         , 107.0 , PANOLA (107)                , 3
+51.0 , Virginia            , 520.0 , BRISTOL (CITY) (520)        , 3
+18.0 , Indiana             , 27.0  , DAVIESS (27)                , 3
+48.0 , Texas               , 497.0 , WISE (497)                  , 3
+48.0 , Texas               , 499.0 , WOOD (499)                  , 3
+13.0 , Georgia             , 301.0 , WARREN (301)                , 3
+28.0 , Mississippi         , 97.0  , MONTGOMERY (97)             , 3
+51.0 , Virginia            , 163.0 , ROCKBRIDGE (163)            , 3
+51.0 , Virginia            , 149.0 , PRINCE GEORGE (149)         , 3
+28.0 , Mississippi         , 87.0  , LOWNDES (87)                , 3
+19.0 , Iowa                , 127.0 , MARSHALL (127)              , 3
+51.0 , Virginia            , 81.0  , GREENSVILLE (81)            , 3
+31.0 , Nebraska            , 119.0 , MADISON (119)               , 3
+29.0 , Missouri            , 31.0  , CAPE GIRARDEAU (31)         , 3
+31.0 , Nebraska            , 111.0 , LINCOLN (111)               , 3
+29.0 , Missouri            , 29.0  , CAMDEN (29)                 , 3
+19.0 , Iowa                , 111.0 , LEE (111)                   , 3
+48.0 , Texas               , 449.0 , TITUS (449)                 , 3
+29.0 , Missouri            , 51.0  , COLE (51)                   , 3
+31.0 , Nebraska            , 81.0  , HAMILTON (81)               , 3
+42.0 , Pennsylvania        , 81.0  , LYCOMING (81)               , 3
+17.0 , Illinois            , 127.0 , MASSAC (127)                , 3
+17.0 , Illinois            , 117.0 , MACOUPIN (117)              , 3
+47.0 , Tennessee           , 7.0   , BLEDSOE (7)                 , 3
+17.0 , Illinois            , 49.0  , EFFINGHAM (49)              , 3
+32.0 , Nevada              , 7.0   , ELKO (7)                    , 3
+28.0 , Mississippi         , 163.0 , YAZOO (163)                 , 3
+51.0 , Virginia            , 109.0 , LOUISA (109)                , 3
+17.0 , Illinois            , 157.0 , RANDOLPH (157)              , 3
+42.0 , Pennsylvania        , 123.0 , WARREN (123)                , 3
+19.0 , Iowa                , 57.0  , DES MOINES (57)             , 3
+47.0 , Tennessee           , 19.0  , CARTER (19)                 , 3
+51.0 , Virginia            , 127.0 , NEW KENT (127)              , 3
+48.0 , Texas               , 389.0 , REEVES (389)                , 3
+17.0 , Illinois            , 177.0 , STEPHENSON (177)            , 3
+17.0 , Illinois            , 55.0  , FRANKLIN (55)               , 3
+29.0 , Missouri            , 83.0  , HENRY (83)                  , 3
+18.0 , Indiana             , 41.0  , FAYETTE (41)                , 3
+48.0 , Texas               , 353.0 , NOLAN (353)                 , 3
+51.0 , Virginia            , 19.0  , BEDFORD (19)                , 3
+13.0 , Georgia             , 193.0 , MACON (193)                 , 3
+13.0 , Georgia             , 227.0 , PICKENS (227)               , 3
+36.0 , New York            , 25.0  , DELAWARE (25)               , 3
+28.0 , Mississippi         , 65.0  , JEFFERSON DAVIS (65)        , 3
+50.0 , Vermont             , 23.0  , WASHINGTON (23)             , 3
+49.0 , Utah                , 13.0  , DUCHESNE (13)               , 3
+36.0 , New York            , 35.0  , FULTON (35)                 , 3
+13.0 , Georgia             , 207.0 , MONROE (207)                , 3
+36.0 , New York            , 39.0  , GREENE (39)                 , 3
+36.0 , New York            , 43.0  , HERKIMER (43)               , 3
+18.0 , Indiana             , 143.0 , SCOTT (143)                 , 3
+13.0 , Georgia             , 201.0 , MILLER (201)                , 3
+18.0 , Indiana             , 133.0 , PUTNAM (133)                , 3
+18.0 , Indiana             , 83.0  , KNOX (83)                   , 3
+36.0 , New York            , 17.0  , CHENANGO (17)               , 3
+20.0 , Kansas              , 111.0 , LYON (111)                  , 3
+42.0 , Pennsylvania        , 37.0  , COLUMBIA (37)               , 3
+13.0 , Georgia             , 189.0 , MCDUFFIE (189)              , 3
+13.0 , Georgia             , 183.0 , LONG (183)                  , 3
+29.0 , Missouri            , 161.0 , PHELPS (161)                , 3
+18.0 , Indiana             , 93.0  , LAWRENCE (93)               , 3
+50.0 , Vermont             , 1.0   , ADDISON (1)                 , 3
+29.0 , Missouri            , 186.0 , STE GENEVIEVE (186)         , 3
+28.0 , Mississippi         , 41.0  , GREENE (41)                 , 3
+18.0 , Indiana             , 107.0 , MONTGOMERY (107)            , 3
+20.0 , Kansas              , 125.0 , MONTGOMERY (125)            , 3
+29.0 , Missouri            , 181.0 , RIPLEY (181)                , 3
+29.0 , Missouri            , 221.0 , WASHINGTON (221)            , 3
+18.0 , Indiana             , 145.0 , SHELBY (145)                , 3
+35.0 , New Mexico          , 51.0  , SIERRA (51)                 , 3
+28.0 , Mississippi         , 83.0  , LEFLORE (83)                , 3
+13.0 , Georgia             , 229.0 , PIERCE (229)                , 3
+47.0 , Tennessee           , 45.0  , DYER (45)                   , 3
+51.0 , Virginia            , 590.0 , DANVILLE(CITY) (590)        , 3
+51.0 , Virginia            , 9.0   , AMHERST (9)                 , 3
+13.0 , Georgia             , 241.0 , RABUN (241)                 , 3
+13.0 , Georgia             , 271.0 , TELFAIR (271)               , 3
+51.0 , Virginia            , 650.0 , HAMPTON (650)               , 3
+20.0 , Kansas              , 59.0  , FRANKLIN (59)               , 3
+51.0 , Virginia            , 600.0 , FAIRFAX (600)               , 3
+48.0 , Texas               , 333.0 , MILLS (333)                 , 3
+29.0 , Missouri            , 225.0 , WEBSTER (225)               , 3
+35.0 , New Mexico          , 41.0  , ROOSEVELT (41)              , 3
+42.0 , Pennsylvania        , 103.0 , PIKE (103)                  , 2
+40.0 , Oklahoma            , 139.0 , TEXAS (139)                 , 2
+42.0 , Pennsylvania        , 121.0 , VENANGO (121)               , 2
+46.0 , South Dakota        , 71.0  , JACKSON (71)                , 2
+55.0 , Wisconsin           , 115.0 , SHAWANO (115)               , 2
+40.0 , Oklahoma            , 91.0  , MCINTOSH (91)               , 2
+51.0 , Virginia            , 37.0  , CHARLOTTE (37)              , 2
+46.0 , South Dakota        , 81.0  , LAWRENCE (81)               , 2
+48.0 , Texas               , 489.0 , WILLACY (489)               , 2
+40.0 , Oklahoma            , 67.0  , JEFFERSON (67)              , 2
+56.0 , Wyoming             , 23.0  , LINCOLN (23)                , 2
+40.0 , Oklahoma            , 85.0  , LOVE (85)                   , 2
+50.0 , Vermont             , 17.0  , ORANGE (17)                 , 2
+48.0 , Texas               , 105.0 , CROCKETT (105)              , 2
+49.0 , Utah                , 51.0  , WASATCH (51)                , 2
+48.0 , Texas               , 173.0 , GLASSCOCK (173)             , 2
+48.0 , Texas               , 43.0  , BREWSTER (43)               , 2
+51.0 , Virginia            , 77.0  , GRAYSON (77)                , 2
+48.0 , Texas               , 83.0  , COLEMAN (83)                , 2
+56.0 , Wyoming             , 31.0  , PLATTE (31)                 , 2
+40.0 , Oklahoma            , 95.0  , MARSHALL (95)               , 2
+48.0 , Texas               , 165.0 , GAINES (165)                , 2
+48.0 , Texas               , 483.0 , WHEELER (483)               , 2
+48.0 , Texas               , 75.0  , CHILDRESS (75)              , 2
+48.0 , Texas               , 117.0 , DEAF SMITH (117)            , 2
+48.0 , Texas               , 149.0 , FAYETTE (149)               , 2
+40.0 , Oklahoma            , 111.0 , OKMULGEE (111)              , 2
+50.0 , Vermont             , 27.0  , WINDSOR (27)                , 2
+40.0 , Oklahoma            , 83.0  , LOGAN (83)                  , 2
+48.0 , Texas               , 67.0  , CASS (67)                   , 2
+46.0 , South Dakota        , 17.0  , BUFFALO (17)                , 2
+44.0 , Rhode Island        , 5.0   , NEWPORT (5)                 , 2
+48.0 , Texas               , 63.0  , CAMP (63)                   , 2
+46.0 , South Dakota        , 29.0  , CODINGTON (29)              , 2
+40.0 , Oklahoma            , 75.0  , KIOWA (75)                  , 2
+40.0 , Oklahoma            , 117.0 , PAWNEE (117)                , 2
+51.0 , Virginia            , 65.0  , FLUVANNA (65)               , 2
+49.0 , Utah                , 27.0  , MILLARD (27)                , 2
+48.0 , Texas               , 111.0 , DALLAM (111)                , 2
+49.0 , Utah                , 21.0  , IRON (21)                   , 2
+46.0 , South Dakota        , 23.0  , CHARLES MIX (23)            , 2
+42.0 , Pennsylvania        , 131.0 , WYOMING (131)               , 2
+56.0 , Wyoming             , 33.0  , SHERIDAN (33)               , 2
+56.0 , Wyoming             , 1.0   , ALBANY (1)                  , 2
+48.0 , Texas               , 463.0 , UVALDE (463)                , 2
+48.0 , Texas               , 395.0 , ROBERTSON (395)             , 2
+46.0 , South Dakota        , 109.0 , ROBERTS (109)               , 2
+47.0 , Tennessee           , 115.0 , MARION (115)                , 2
+48.0 , Texas               , 337.0 , MONTAGUE (337)              , 2
+47.0 , Tennessee           , 129.0 , MORGAN (129)                , 2
+51.0 , Virginia            , 630.0 , FREDERICKSBURG (630)        , 2
+53.0 , Washington          , 51.0  , PEND OREILLE (51)           , 2
+51.0 , Virginia            , 600.0 , FAIRFAX (CITY) (600)        , 2
+48.0 , Texas               , 261.0 , KENEDY (261)                , 2
+53.0 , Washington          , 75.0  , WHITMAN (75)                , 2
+47.0 , Tennessee           , 153.0 , SEQUATCHIE (153)            , 2
+42.0 , Pennsylvania        , 5.0   , ARMSTRONG (5)               , 2
+48.0 , Texas               , 351.0 , NEWTON (351)                , 2
+51.0 , Virginia            , 540.0 , CHARLOTTESVILLE(CITY) (540) , 2
+51.0 , Virginia            , 540.0 , CHARLOTTESVILLE (540)       , 2
+54.0 , West Virginia       , 37.0  , JEFFERSON (37)              , 2
+54.0 , West Virginia       , 41.0  , LEWIS (41)                  , 2
+48.0 , Texas               , 255.0 , KARNES (255)                , 2
+54.0 , West Virginia       , 47.0  , MCDOWELL (47)               , 2
+54.0 , West Virginia       , 53.0  , MASON (53)                  , 2
+47.0 , Tennessee           , 117.0 , MARSHALL (117)              , 2
+53.0 , Washington          , 31.0  , JEFFERSON (31)              , 2
+47.0 , Tennessee           , 171.0 , UNICOI (171)                , 2
+47.0 , Tennessee           , 111.0 , MACON (111)                 , 2
+48.0 , Texas               , 299.0 , LLANO (299)                 , 2
+48.0 , Texas               , 313.0 , MADISON (313)               , 2
+48.0 , Texas               , 297.0 , LIVE OAK (297)              , 2
+48.0 , Texas               , 293.0 , LIMESTONE (293)             , 2
+53.0 , Washington          , 1.0   , ADAMS (1)                   , 2
+47.0 , Tennessee           , 71.0  , HARDIN (71)                 , 2
+53.0 , Washington          , 7.0   , CHELAN (7)                  , 2
+42.0 , Pennsylvania        , 25.0  , CARBON (25)                 , 2
+51.0 , Virginia            , 730.0 , PETERSBURG (CITY) (730)     , 2
+47.0 , Tennessee           , 73.0  , HAWKINS (73)                , 2
+53.0 , Washington          , 17.0  , DOUGLAS (17)                , 2
+47.0 , Tennessee           , 81.0  , HICKMAN (81)                , 2
+47.0 , Tennessee           , 89.0  , JEFFERSON (89)              , 2
+48.0 , Texas               , 287.0 , LEE (287)                   , 2
+51.0 , Virginia            , 690.0 , MARTINSVILLE (690)          , 2
+51.0 , Virginia            , 683.0 , MANASSAS (CITY) (683)       , 2
+47.0 , Tennessee           , 49.0  , FENTRESS (49)               , 2
+54.0 , West Virginia       , 59.0  , MINGO (59)                  , 2
+54.0 , West Virginia       , 69.0  , OHIO (69)                   , 2
+40.0 , Oklahoma            , 149.0 , WASHITA (149)               , 2
+51.0 , Virginia            , 131.0 , NORTHAMPTON (131)           , 2
+51.0 , Virginia            , 800.0 , SUFFOLK (CITY) (800)        , 2
+48.0 , Texas               , 399.0 , RUNNELS (399)               , 2
+47.0 , Tennessee           , 15.0  , CANNON (15)                 , 2
+51.0 , Virginia            , 119.0 , MIDDLESEX (119)             , 2
+41.0 , Oregon              , 37.0  , LAKE (37)                   , 2
+48.0 , Texas               , 193.0 , HAMILTON (193)              , 2
+51.0 , Virginia            , 99.0  , KING GEORGE (99)            , 2
+55.0 , Wisconsin           , 81.0  , MONROE (81)                 , 2
+55.0 , Wisconsin           , 83.0  , OCONTO (83)                 , 2
+41.0 , Oregon              , 13.0  , CROOK (13)                  , 2
+55.0 , Wisconsin           , 93.0  , PIERCE (93)                 , 2
+42.0 , Pennsylvania        , 83.0  , MCKEAN (83)                 , 2
+55.0 , Wisconsin           , 95.0  , POLK (95)                   , 2
+42.0 , Pennsylvania        , 87.0  , MIFFLIN (87)                , 2
+48.0 , Texas               , 179.0 , GRAY (179)                  , 2
+55.0 , Wisconsin           , 103.0 , RICHLAND (103)              , 2
+55.0 , Wisconsin           , 107.0 , RUSK (107)                  , 2
+42.0 , Pennsylvania        , 61.0  , HUNTINGDON (61)             , 2
+55.0 , Wisconsin           , 31.0  , DOUGLAS (31)                , 2
+48.0 , Texas               , 365.0 , PANOLA (365)                , 2
+51.0 , Virginia            , 137.0 , ORANGE (137)                , 2
+51.0 , Virginia            , 185.0 , TAZEWELL (185)              , 2
+48.0 , Texas               , 3.0   , ANDREWS (3)                 , 2
+47.0 , Tennessee           , 33.0  , CROCKETT (33)               , 2
+51.0 , Virginia            , 171.0 , SHENANDOAH (171)            , 2
+51.0 , Virginia            , 169.0 , SCOTT (169)                 , 2
+54.0 , West Virginia       , 83.0  , RANDOLPH (83)               , 2
+48.0 , Texas               , 229.0 , HUDSPETH (229)              , 2
+51.0 , Virginia            , 167.0 , RUSSELL (167)               , 2
+48.0 , Texas               , 383.0 , REAGAN (383)                , 2
+48.0 , Texas               , 225.0 , HOUSTON (225)               , 2
+55.0 , Wisconsin           , 15.0  , CALUMET (15)                , 2
+51.0 , Virginia            , 155.0 , PULASKI (155)               , 2
+55.0 , Wisconsin           , 19.0  , CLARK (19)                  , 2
+48.0 , Texas               , 9.0   , ARCHER (9)                  , 2
+51.0 , Virginia            , 145.0 , POWHATAN (145)              , 2
+51.0 , Virginia            , 139.0 , PAGE (139)                  , 2
+47.0 , Tennessee           , 21.0  , CHEATHAM (21)               , 2
+47.0 , Tennessee           , 99.0  , LAWRENCE (99)               , 2
+1.0  , Alabama             , 1.0   , AUTAUGA (1)                 , 2
+29.0 , Missouri            , 207.0 , STODDARD (207)              , 2
+29.0 , Missouri            , 185.0 , ST. CLAIR (185)             , 2
+27.0 , Minnesota           , 143.0 , SIBLEY (143)                , 2
+16.0 , Idaho               , 13.0  , BLAINE (13)                 , 2
+13.0 , Georgia             , 311.0 , WHITE (311)                 , 2
+13.0 , Georgia             , 307.0 , WEBSTER (307)               , 2
+13.0 , Georgia             , 303.0 , WASHINGTON (303)            , 2
+13.0 , Georgia             , 289.0 , TWIGGS (289)                , 2
+27.0 , Minnesota           , 169.0 , WINONA (169)                , 2
+28.0 , Mississippi         , 17.0  , CHICKASAW (17)              , 2
+28.0 , Mississippi         , 19.0  , CHOCTAW (19)                , 2
+13.0 , Georgia             , 267.0 , TATTNALL (267)              , 2
+13.0 , Georgia             , 257.0 , STEPHENS (257)              , 2
+13.0 , Georgia             , 239.0 , QUITMAN (239)               , 2
+28.0 , Mississippi         , 53.0  , HUMPHREYS (53)              , 2
+28.0 , Mississippi         , 57.0  , ITAWAMBA (57)               , 2
+28.0 , Mississippi         , 61.0  , JASPER (61)                 , 2
+13.0 , Georgia             , 237.0 , PUTNAM (237)                , 2
+13.0 , Georgia             , 231.0 , PIKE (231)                  , 2
+27.0 , Minnesota           , 139.0 , SCOTT (139)                 , 2
+27.0 , Minnesota           , 137.0 , ST. LOUIS (137)             , 2
+16.0 , Idaho               , 47.0  , GOODING (47)                , 2
+17.0 , Illinois            , 33.0  , CRAWFORD (33)               , 2
+17.0 , Illinois            , 73.0  , HENRY (73)                  , 2
+17.0 , Illinois            , 71.0  , HENDERSON (71)              , 2
+27.0 , Minnesota           , 5.0   , BECKER (5)                  , 2
+27.0 , Minnesota           , 7.0   , BELTRAMI (7)                , 2
+17.0 , Illinois            , 51.0  , FAYETTE (51)                , 2
+27.0 , Minnesota           , 15.0  , BROWN (15)                  , 2
+27.0 , Minnesota           , 19.0  , CARVER (19)                 , 2
+27.0 , Minnesota           , 21.0  , CASS (21)                   , 2
+27.0 , Minnesota           , 99.0  , MOWER (99)                  , 2
+17.0 , Illinois            , 25.0  , CLAY (25)                   , 2
+17.0 , Illinois            , 21.0  , CHRISTIAN (21)              , 2
+17.0 , Illinois            , 3.0   , ALEXANDER (3)               , 2
+27.0 , Minnesota           , 65.0  , KANABEC (65)                , 2
+16.0 , Idaho               , 79.0  , SHOSHONE (79)               , 2
+27.0 , Minnesota           , 95.0  , MILLE LACS (95)             , 2
+27.0 , Minnesota           , 97.0  , MORRISON (97)               , 2
+28.0 , Mississippi         , 77.0  , LAWRENCE (77)               , 2
+28.0 , Mississippi         , 119.0 , QUITMAN (119)               , 2
+13.0 , Georgia             , 213.0 , MURRAY (213)                , 2
+29.0 , Missouri            , 131.0 , MILLER (131)                , 2
+13.0 , Georgia             , 83.0  , DADE (83)                   , 2
+13.0 , Georgia             , 33.0  , BURKE (33)                  , 2
+13.0 , Georgia             , 27.0  , BROOKS (27)                 , 2
+13.0 , Georgia             , 25.0  , BRANTLEY (25)               , 2
+29.0 , Missouri            , 123.0 , MADISON (123)               , 2
+29.0 , Missouri            , 125.0 , MARIES (125)                , 2
+29.0 , Missouri            , 127.0 , MARION (127)                , 2
+13.0 , Georgia             , 5.0   , BACON (5)                   , 2
+29.0 , Missouri            , 85.0  , HICKORY (85)                , 2
+13.0 , Georgia             , 3.0   , ATKINSON (3)                , 2
+29.0 , Missouri            , 141.0 , MORGAN (141)                , 2
+13.0 , Georgia             , 1.0   , APPLING (1)                 , 2
+12.0 , Florida             , 65.0  , JEFFERSON (65)              , 2
+29.0 , Missouri            , 155.0 , PEMISCOT (155)              , 2
+12.0 , Florida             , 43.0  , GLADES (43)                 , 2
+29.0 , Missouri            , 173.0 , RALLS (173)                 , 2
+13.0 , Georgia             , 85.0  , DAWSON (85)                 , 2
+13.0 , Georgia             , 87.0  , DECATUR (87)                , 2
+28.0 , Mississippi         , 135.0 , TALLAHATCHIE (135)          , 2
+13.0 , Georgia             , 161.0 , JEFF DAVIS (161)            , 2
+13.0 , Georgia             , 211.0 , MORGAN (211)                , 2
+13.0 , Georgia             , 205.0 , MITCHELL (205)              , 2
+13.0 , Georgia             , 199.0 , MERIWETHER (199)            , 2
+28.0 , Mississippi         , 153.0 , WAYNE (153)                 , 2
+29.0 , Missouri            , 9.0   , BARRY (9)                   , 2
+29.0 , Missouri            , 13.0  , BATES (13)                  , 2
+13.0 , Georgia             , 163.0 , JEFFERSON (163)             , 2
+29.0 , Missouri            , 43.0  , CHRISTIAN (43)              , 2
+13.0 , Georgia             , 109.0 , EVANS (109)                 , 2
+13.0 , Georgia             , 141.0 , HANCOCK (141)               , 2
+13.0 , Georgia             , 137.0 , HABERSHAM (137)             , 2
+13.0 , Georgia             , 133.0 , GREENE (133)                , 2
+29.0 , Missouri            , 55.0  , CRAWFORD (55)               , 2
+29.0 , Missouri            , 59.0  , DALLAS (59)                 , 2
+29.0 , Missouri            , 61.0  , DAVIESS (61)                , 2
+29.0 , Missouri            , 65.0  , DENT (65)                   , 2
+26.0 , Michigan            , 143.0 , ROSCOMMON (143)             , 2
+26.0 , Michigan            , 135.0 , OSCODA (135)                , 2
+26.0 , Michigan            , 129.0 , OGEMAW (129)                , 2
+18.0 , Indiana             , 123.0 , PERRY (123)                 , 2
+21.0 , Kentucky            , 17.0  , BOURBON (17)                , 2
+21.0 , Kentucky            , 25.0  , BREATHITT (25)              , 2
+21.0 , Kentucky            , 27.0  , BRECKINRIDGE (27)           , 2
+21.0 , Kentucky            , 43.0  , CARTER (43)                 , 2
+21.0 , Kentucky            , 51.0  , CLAY (51)                   , 2
+21.0 , Kentucky            , 53.0  , CLINTON (53)                , 2
+18.0 , Indiana             , 147.0 , SPENCER (147)               , 2
+21.0 , Kentucky            , 103.0 , HENRY (103)                 , 2
+18.0 , Indiana             , 151.0 , STEUBEN (151)               , 2
+18.0 , Indiana             , 113.0 , NOBLE (113)                 , 2
+18.0 , Indiana             , 109.0 , MORGAN (109)                , 2
+21.0 , Kentucky            , 135.0 , LEWIS (135)                 , 2
+21.0 , Kentucky            , 137.0 , LINCOLN (137)               , 2
+18.0 , Indiana             , 77.0  , JEFFERSON (77)              , 2
+21.0 , Kentucky            , 167.0 , MERCER (167)                , 2
+21.0 , Kentucky            , 177.0 , MUHLENBERG (177)            , 2
+21.0 , Kentucky            , 5.0   , ANDERSON (5)                , 2
+18.0 , Indiana             , 159.0 , TIPTON (159)                , 2
+18.0 , Indiana             , 33.0  , DEKALB (33)                 , 2
+19.0 , Iowa                , 53.0  , DECATUR (53)                , 2
+19.0 , Iowa                , 139.0 , MUSCATINE (139)             , 2
+19.0 , Iowa                , 135.0 , MONROE (135)                , 2
+19.0 , Iowa                , 167.0 , SIOUX (167)                 , 2
+19.0 , Iowa                , 169.0 , STORY (169)                 , 2
+19.0 , Iowa                , 117.0 , LUCAS (117)                 , 2
+19.0 , Iowa                , 97.0  , JACKSON (97)                , 2
+19.0 , Iowa                , 59.0  , DICKINSON (59)              , 2
+20.0 , Kansas              , 37.0  , CRAWFORD (37)               , 2
+18.0 , Indiana             , 175.0 , WASHINGTON (175)            , 2
+20.0 , Kansas              , 55.0  , FINNEY (55)                 , 2
+20.0 , Kansas              , 57.0  , FORD (57)                   , 2
+20.0 , Kansas              , 67.0  , GRANT (67)                  , 2
+19.0 , Iowa                , 45.0  , CLINTON (45)                , 2
+20.0 , Kansas              , 79.0  , HARVEY (79)                 , 2
+19.0 , Iowa                , 31.0  , CEDAR (31)                  , 2
+18.0 , Indiana             , 179.0 , WELLS (179)                 , 2
+18.0 , Indiana             , 59.0  , HANCOCK (59)                , 2
+21.0 , Kentucky            , 221.0 , TRIGG (221)                 , 2
+26.0 , Michigan            , 123.0 , NEWAYGO (123)               , 2
+26.0 , Michigan            , 29.0  , CHARLEVOIX (29)             , 2
+17.0 , Illinois            , 141.0 , OGLE (141)                  , 2
+17.0 , Illinois            , 139.0 , MOULTRIE (139)              , 2
+26.0 , Michigan            , 9.0   , ANTRIM (9)                  , 2
+26.0 , Michigan            , 11.0  , ARENAC (11)                 , 2
+26.0 , Michigan            , 13.0  , BARAGA (13)                 , 2
+17.0 , Illinois            , 133.0 , MONROE (133)                , 2
+17.0 , Illinois            , 121.0 , MARION (121)                , 2
+17.0 , Illinois            , 105.0 , LIVINGSTON (105)            , 2
+24.0 , Maryland            , 11.0  , CAROLINE (11)               , 2
+26.0 , Michigan            , 33.0  , CHIPPEWA (33)               , 2
+26.0 , Michigan            , 41.0  , DELTA (41)                  , 2
+26.0 , Michigan            , 47.0  , EMMET (47)                  , 2
+26.0 , Michigan            , 63.0  , HURON (63)                  , 2
+26.0 , Michigan            , 69.0  , IOSCO (69)                  , 2
+17.0 , Illinois            , 103.0 , LEE (103)                   , 2
+17.0 , Illinois            , 95.0  , KNOX (95)                   , 2
+17.0 , Illinois            , 153.0 , PULASKI (153)               , 2
+23.0 , Maine               , 29.0  , WASHINGTON (29)             , 2
+21.0 , Kentucky            , 237.0 , WOLFE (237)                 , 2
+22.0 , Louisiana           , 77.0  , POINTE COUPEE (77)          , 2
+21.0 , Kentucky            , 239.0 , WOODFORD (239)              , 2
+22.0 , Louisiana           , 3.0   , ALLEN (3)                   , 2
+18.0 , Indiana             , 31.0  , DECATUR (31)                , 2
+22.0 , Louisiana           , 25.0  , CATAHOULA (25)              , 2
+22.0 , Louisiana           , 49.0  , JACKSON (49)                , 2
+22.0 , Louisiana           , 59.0  , LA SALLE (59)               , 2
+22.0 , Louisiana           , 75.0  , PLAQUEMINES (75)            , 2
+18.0 , Indiana             , 23.0  , CLINTON (23)                , 2
+23.0 , Maine               , 25.0  , SOMERSET (25)               , 2
+18.0 , Indiana             , 1.0   , ADAMS (1)                   , 2
+22.0 , Louisiana           , 85.0  , SABINE (85)                 , 2
+22.0 , Louisiana           , 127.0 , WINN (127)                  , 2
+17.0 , Illinois            , 189.0 , WASHINGTON (189)            , 2
+23.0 , Maine               , 17.0  , OXFORD (17)                 , 2
+17.0 , Illinois            , 173.0 , SHELBY (173)                , 2
+23.0 , Maine               , 23.0  , SAGADAHOC (23)              , 2
+29.0 , Missouri            , 175.0 , RANDOLPH (175)              , 2
+19.0 , Iowa                , 137.0 , MONTGOMERY (137)            , 2
+5.0  , Arkansas            , 23.0  , CLEBURNE (23)               , 2
+37.0 , North Carolina      , 43.0  , CLAY (43)                   , 2
+39.0 , Ohio                , 13.0  , BELMONT (13)                , 2
+6.0  , California          , 9.0   , CALAVERAS (9)               , 2
+31.0 , Nebraska            , 141.0 , PLATTE (141)                , 2
+31.0 , Nebraska            , 101.0 , KEITH (101)                 , 2
+37.0 , North Carolina      , 5.0   , ALLEGHANY (5)               , 2
+37.0 , North Carolina      , 9.0   , ASHE (9)                    , 2
+37.0 , North Carolina      , 13.0  , BEAUFORT (13)               , 2
+6.0  , California          , 105.0 , TRINITY (105)               , 2
+8.0  , Colorado            , 3.0   , ALAMOSA (3)                 , 2
+37.0 , North Carolina      , 59.0  , DAVIE (59)                  , 2
+39.0 , Ohio                , 101.0 , MARION (101)                , 2
+2.0  , Alaska              , 261.0 , VALDEZ-CORDOVA (261)        , 2
+8.0  , Colorado            , 14.0  , BROOMFIELD (14)             , 2
+8.0  , Colorado            , 19.0  , CLEAR CREEK (19)            , 2
+1.0  , Alabama             , 51.0  , ELMORE (51)                 , 2
+5.0  , Arkansas            , 1.0   , ARKANSAS (1)                , 2
+38.0 , North Dakota        , 79.0  , ROLETTE (79)                , 2
+5.0  , Arkansas            , 77.0  , LEE (77)                    , 2
+39.0 , Ohio                , 117.0 , MORROW (117)                , 2
+37.0 , North Carolina      , 79.0  , GREENE (79)                 , 2
+39.0 , Ohio                , 109.0 , MIAMI (109)                 , 2
+31.0 , Nebraska            , 157.0 , SCOTTS BLUFF (157)          , 2
+37.0 , North Carolina      , 113.0 , MACON (113)                 , 2
+5.0  , Arkansas            , 103.0 , OUACHITA (103)              , 2
+39.0 , Ohio                , 53.0  , GALLIA (53)                 , 2
+35.0 , New Mexico          , 28.0  , LOS ALAMOS (28)             , 2
+39.0 , Ohio                , 59.0  , GUERNSEY (59)               , 2
+5.0  , Arkansas            , 123.0 , ST. FRANCIS (123)           , 2
+36.0 , New York            , 9.0   , CATTARAUGUS (9)             , 2
+2.0  , Alaska              , 60.0  , BRISTOL BAY (60)            , 2
+33.0 , New Hampshire       , 7.0   , COOS (7)                    , 2
+39.0 , Ohio                , 39.0  , DEFIANCE (39)               , 2
+2.0  , Alaska              , 110.0 , JUNEAU CITY AND BOR (110)   , 2
+5.0  , Arkansas            , 99.0  , NEVADA (99)                 , 2
+36.0 , New York            , 97.0  , SCHUYLER (97)               , 2
+5.0  , Arkansas            , 89.0  , MARION (89)                 , 2
+32.0 , Nevada              , 13.0  , HUMBOLDT (13)               , 2
+5.0  , Arkansas            , 87.0  , MADISON (87)                , 2
+39.0 , Ohio                , 75.0  , HOLMES (75)                 , 2
+36.0 , New York            , 95.0  , SCHOHARIE (95)              , 2
+39.0 , Ohio                , 87.0  , LAWRENCE (87)               , 2
+31.0 , Nebraska            , 185.0 , YORK (185)                  , 2
+39.0 , Ohio                , 91.0  , LOGAN (91)                  , 2
+39.0 , Ohio                , 27.0  , CLINTON (27)                , 2
+37.0 , North Carolina      , 103.0 , JONES (103)                 , 2
+2.0  , Alaska              , 110.0 , JUNEAU (110)                , 2
+5.0  , Arkansas            , 53.0  , GRANT (53)                  , 2
+38.0 , North Dakota        , 59.0  , MORTON (59)                 , 2
+5.0  , Arkansas            , 13.0  , CALHOUN (13)                , 2
+40.0 , Oklahoma            , 35.0  , CRAIG (35)                  , 2
+37.0 , North Carolina      , 131.0 , NORTHAMPTON (131)           , 2
+30.0 , Montana             , 73.0  , PONDERA (73)                , 2
+8.0  , Colorado            , 97.0  , PITKIN (97)                 , 2
+40.0 , Oklahoma            , 1.0   , ADAIR (1)                   , 2
+37.0 , North Carolina      , 145.0 , PERSON (145)                , 2
+5.0  , Arkansas            , 57.0  , HEMPSTEAD (57)              , 2
+8.0  , Colorado            , 37.0  , EAGLE (37)                  , 2
+8.0  , Colorado            , 71.0  , LAS ANIMAS (71)             , 2
+1.0  , Alabama             , 23.0  , CHOCTAW (23)                , 2
+30.0 , Montana             , 53.0  , LINCOLN (53)                , 2
+29.0 , Missouri            , 229.0 , WRIGHT (229)                , 2
+1.0  , Alabama             , 13.0  , BUTLER (13)                 , 2
+37.0 , North Carolina      , 199.0 , YANCEY (199)                , 2
+1.0  , Alabama             , 37.0  , COOSA (37)                  , 2
+30.0 , Montana             , 9.0   , CARBON (9)                  , 2
+39.0 , Ohio                , 149.0 , SHELBY (149)                , 2
+8.0  , Colorado            , 49.0  , GRAND (49)                  , 2
+31.0 , Nebraska            , 53.0  , DODGE (53)                  , 2
+31.0 , Nebraska            , 47.0  , DAWSON (47)                 , 2
+37.0 , North Carolina      , 117.0 , MARTIN (117)                , 2
+8.0  , Colorado            , 43.0  , FREMONT (43)                , 2
+31.0 , Nebraska            , 39.0  , CUMING (39)                 , 2
+40.0 , Oklahoma            , 41.0  , DELAWARE (41)               , 2
+39.0 , Ohio                , 135.0 , PREBLE (135)                , 2
+29.0 , Missouri            , 209.0 , STONE (209)                 , 2
+1.0  , Alabama             , 39.0  , COVINGTON (39)              , 2
+30.0 , Montana             , 95.0  , STILLWATER (95)             , 2
+39.0 , Ohio                , 131.0 , PIKE (131)                  , 2
+30.0 , Montana             , 81.0  , RAVALLI (81)                , 2
+40.0 , Oklahoma            , 39.0  , CUSTER (39)                 , 2
+38.0 , North Dakota        , 53.0  , MCKENZIE (53)               , 2
+51.0 , Virginia            , 11.0  , APPOMATTOX (11)             , 1
+18.0 , Indiana             , 69.0  , HUNTINGTON (69)             , 1
+2.0  , Alaska              , 130.0 , KETCHIKAN GATEWAY (130)     , 1
+18.0 , Indiana             , 55.0  , GREENE (55)                 , 1
+18.0 , Indiana             , 45.0  , FOUNTAIN (45)               , 1
+55.0 , Wisconsin           , 97.0  , PORTAGE (97)                , 1
+17.0 , Illinois            , 187.0 , WARREN (187)                , 1
+18.0 , Indiana             , 65.0  , HENRY (65)                  , 1
+18.0 , Indiana             , 61.0  , HARRISON (61)               , 1
+18.0 , Indiana             , 17.0  , CASS (17)                   , 1
+18.0 , Indiana             , 37.0  , DUBOIS (37)                 , 1
+51.0 , Virginia            , 49.0  , CUMBERLAND (49)             , 1
+4.0  , Arizona             , 998.0 , Not Reported                , 1
+18.0 , Indiana             , 75.0  , JAY (75)                    , 1
+5.0  , Arkansas            , 3.0   , ASHLEY (3)                  , 1
+55.0 , Wisconsin           , 113.0 , SAWYER (113)                , 1
+51.0 , Virginia            , 35.0  , CARROLL (35)                , 1
+2.0  , Alaska              , 240.0 , SOUTHEAST FAIRBANKS (240)   , 1
+17.0 , Illinois            , 193.0 , WHITE (193)                 , 1
+2.0  , Alaska              , 188.0 , NORTHWEST ARCTIC (188)      , 1
+51.0 , Virginia            , 25.0  , BRUNSWICK (25)              , 1
+5.0  , Arkansas            , 11.0  , BRADLEY (11)                , 1
+55.0 , Wisconsin           , 119.0 , TAYLOR (119)                , 1
+2.0  , Alaska              , 150.0 , KODIAK ISLAND (150)         , 1
+51.0 , Virginia            , 53.0  , DINWIDDIE (53)              , 1
+17.0 , Illinois            , 191.0 , WAYNE (191)                 , 1
+55.0 , Wisconsin           , 99.0  , PRICE (99)                  , 1
+51.0 , Virginia            , 27.0  , BUCHANAN (27)               , 1
+2.0  , Alaska              , 290.0 , YUKON-KOYUKUK (290)         , 1
+53.0 , Washington          , 65.0  , STEVENS (65)                , 1
+50.0 , Vermont             , 25.0  , WINDHAM (25)                , 1
+19.0 , Iowa                , 71.0  , FREMONT (71)                , 1
+48.0 , Texas               , 505.0 , ZAPATA (505)                , 1
+1.0  , Alabama             , 57.0  , FAYETTE (57)                , 1
+18.0 , Indiana             , 177.0 , WAYNE (177)                 , 1
+19.0 , Iowa                , 1.0   , ADAIR (1)                   , 1
+19.0 , Iowa                , 17.0  , BREMER (17)                 , 1
+19.0 , Iowa                , 19.0  , BUCHANAN (19)               , 1
+19.0 , Iowa                , 37.0  , CHICKASAW (37)              , 1
+19.0 , Iowa                , 43.0  , CLAYTON (43)                , 1
+1.0  , Alabama             , 41.0  , CRENSHAW (41)               , 1
+56.0 , Wyoming             , 27.0  , NIOBRARA (27)               , 1
+19.0 , Iowa                , 51.0  , DAVIS (51)                  , 1
+56.0 , Wyoming             , 29.0  , PARK (29)                   , 1
+19.0 , Iowa                , 65.0  , FAYETTE (65)                , 1
+19.0 , Iowa                , 73.0  , GREENE (73)                 , 1
+18.0 , Indiana             , 103.0 , MIAMI (103)                 , 1
+19.0 , Iowa                , 79.0  , HAMILTON (79)               , 1
+19.0 , Iowa                , 85.0  , HARRISON (85)               , 1
+19.0 , Iowa                , 91.0  , HUMBOLDT (91)               , 1
+19.0 , Iowa                , 95.0  , IOWA (95)                   , 1
+48.0 , Texas               , 457.0 , TYLER (457)                 , 1
+48.0 , Texas               , 455.0 , TRINITY (455)               , 1
+19.0 , Iowa                , 115.0 , LOUISA (115)                , 1
+48.0 , Texas               , 445.0 , TERRY (445)                 , 1
+48.0 , Texas               , 443.0 , TERRELL (443)               , 1
+19.0 , Iowa                , 119.0 , LYON (119)                  , 1
+19.0 , Iowa                , 121.0 , MADISON (121)               , 1
+48.0 , Texas               , 435.0 , SUTTON (435)                , 1
+48.0 , Texas               , 429.0 , STEPHENS (429)              , 1
+48.0 , Texas               , 507.0 , ZAVALA (507)                , 1
+18.0 , Indiana             , 173.0 , WARRICK (173)               , 1
+18.0 , Indiana             , 169.0 , WABASH (169)                , 1
+49.0 , Utah                , 7.0   , CARBON (7)                  , 1
+50.0 , Vermont             , 19.0  , ORLEANS (19)                , 1
+55.0 , Wisconsin           , 137.0 , WAUSHARA (137)              , 1
+18.0 , Indiana             , 111.0 , NEWTON (111)                , 1
+18.0 , Indiana             , 115.0 , OHIO (115)                  , 1
+2.0  , Alaska              , 50.0  , BETHEL (50)                 , 1
+50.0 , Vermont             , 5.0   , CALEDONIA (5)               , 1
+18.0 , Indiana             , 121.0 , PARKE (121)                 , 1
+2.0  , Alaska              , 13.0  , ALEUTIANS EAST (13)         , 1
+18.0 , Indiana             , 125.0 , PIKE (125)                  , 1
+18.0 , Indiana             , 131.0 , PULASKI (131)               , 1
+18.0 , Indiana             , 137.0 , RIPLEY (137)                , 1
+49.0 , Utah                , 47.0  , UINTAH (47)                 , 1
+18.0 , Indiana             , 139.0 , RUSH (139)                  , 1
+56.0 , Wyoming             , 5.0   , CAMPBELL (5)                , 1
+5.0  , Arkansas            , 19.0  , CLARK (19)                  , 1
+1.0  , Alabama             , 133.0 , WINSTON (133)               , 1
+1.0  , Alabama             , 111.0 , RANDOLPH (111)              , 1
+18.0 , Indiana             , 149.0 , STARKE (149)                , 1
+1.0  , Alabama             , 63.0  , GREENE (63)                 , 1
+18.0 , Indiana             , 153.0 , SULLIVAN (153)              , 1
+49.0 , Utah                , 25.0  , KANE (25)                   , 1
+49.0 , Utah                , 23.0  , JUAB (23)                   , 1
+18.0 , Indiana             , 155.0 , SWITZERLAND (155)           , 1
+56.0 , Wyoming             , 19.0  , JOHNSON (19)                , 1
+49.0 , Utah                , 15.0  , EMERY (15)                  , 1
+18.0 , Indiana             , 161.0 , UNION (161)                 , 1
+18.0 , Indiana             , 165.0 , VERMILLION (165)            , 1
+49.0 , Utah                , 39.0  , SANPETE (39)                , 1
+51.0 , Virginia            , 97.0  , KING AND QUEEN (97)         , 1
+55.0 , Wisconsin           , 89.0  , OZAUKEE (89)                , 1
+54.0 , West Virginia       , 77.0  , PRESTON (77)                , 1
+51.0 , Virginia            , 750.0 , RADFORD (750)               , 1
+13.0 , Georgia             , 171.0 , LAMAR (171)                 , 1
+13.0 , Georgia             , 173.0 , LANIER (173)                , 1
+8.0  , Colorado            , 29.0  , DELTA (29)                  , 1
+51.0 , Virginia            , 735.0 , POQUOSON (735)              , 1
+8.0  , Colorado            , 27.0  , CUSTER (27)                 , 1
+13.0 , Georgia             , 181.0 , LINCOLN (181)               , 1
+13.0 , Georgia             , 187.0 , LUMPKIN (187)               , 1
+13.0 , Georgia             , 197.0 , MARION (197)                , 1
+54.0 , West Virginia       , 65.0  , MORGAN (65)                 , 1
+13.0 , Georgia             , 209.0 , MONTGOMERY (209)            , 1
+8.0  , Colorado            , 7.0   , ARCHULETA (7)               , 1
+51.0 , Virginia            , 685.0 , MANASSAS PARK (CITY) (685)  , 1
+51.0 , Virginia            , 683.0 , MANASSAS (683)              , 1
+17.0 , Illinois            , 159.0 , RICHLAND (159)              , 1
+13.0 , Georgia             , 219.0 , OCONEE (219)                , 1
+13.0 , Georgia             , 221.0 , OGLETHORPE (221)            , 1
+48.0 , Texas               , 425.0 , SOMERVELL (425)             , 1
+6.0  , California          , 51.0  , MONO (51)                   , 1
+54.0 , West Virginia       , 91.0  , TAYLOR (91)                 , 1
+54.0 , West Virginia       , 93.0  , TUCKER (93)                 , 1
+54.0 , West Virginia       , 95.0  , TYLER (95)                  , 1
+51.0 , Virginia            , 630.0 , FREDERICKSBURG (CITY) (630) , 1
+13.0 , Georgia             , 253.0 , SEMINOLE (253)              , 1
+13.0 , Georgia             , 263.0 , TALBOT (263)                , 1
+54.0 , West Virginia       , 97.0  , UPSHUR (97)                 , 1
+5.0  , Arkansas            , 149.0 , YELL (149)                  , 1
+51.0 , Virginia            , 580.0 , COVINGTON (580)             , 1
+13.0 , Georgia             , 167.0 , JOHNSON (167)               , 1
+13.0 , Georgia             , 165.0 , JENKINS (165)               , 1
+13.0 , Georgia             , 155.0 , IRWIN (155)                 , 1
+54.0 , West Virginia       , 43.0  , LINCOLN (43)                , 1
+12.0 , Florida             , 37.0  , FRANKLIN (37)               , 1
+53.0 , Washington          , 71.0  , WALLA WALLA (71)            , 1
+8.0  , Colorado            , 109.0 , SAGUACHE (109)              , 1
+12.0 , Florida             , 45.0  , GULF (45)                   , 1
+8.0  , Colorado            , 105.0 , RIO GRANDE (105)            , 1
+12.0 , Florida             , 59.0  , HOLMES (59)                 , 1
+12.0 , Florida             , 67.0  , LAFAYETTE (67)              , 1
+54.0 , West Virginia       , 1.0   , BARBOUR (1)                 , 1
+8.0  , Colorado            , 89.0  , OTERO (89)                  , 1
+8.0  , Colorado            , 85.0  , MONTROSE (85)               , 1
+54.0 , West Virginia       , 9.0   , BROOKE (9)                  , 1
+8.0  , Colorado            , 79.0  , MINERAL (79)                , 1
+13.0 , Georgia             , 23.0  , BLECKLEY (23)               , 1
+8.0  , Colorado            , 73.0  , LINCOLN (73)                , 1
+54.0 , West Virginia       , 27.0  , HAMPSHIRE (27)              , 1
+13.0 , Georgia             , 49.0  , CHARLTON (49)               , 1
+54.0 , West Virginia       , 31.0  , HARDY (31)                  , 1
+8.0  , Colorado            , 63.0  , KIT CARSON (63)             , 1
+53.0 , Washington          , 19.0  , FERRY (19)                  , 1
+54.0 , West Virginia       , 35.0  , JACKSON (35)                , 1
+13.0 , Georgia             , 91.0  , DODGE (91)                  , 1
+13.0 , Georgia             , 101.0 , ECHOLS (101)                , 1
+13.0 , Georgia             , 105.0 , ELBERT (105)                , 1
+13.0 , Georgia             , 107.0 , EMANUEL (107)               , 1
+8.0  , Colorado            , 55.0  , HUERFANO (55)               , 1
+13.0 , Georgia             , 123.0 , GILMER (123)                , 1
+8.0  , Colorado            , 51.0  , GUNNISON (51)               , 1
+51.0 , Virginia            , 570.0 , COLONIAL HEIGHTS(CITY) (570), 1
+5.0  , Arkansas            , 141.0 , VAN BUREN (141)             , 1
+51.0 , Virginia            , 570.0 , COLONIAL HEIGHTS (570)      , 1
+17.0 , Illinois            , 27.0  , CLINTON (27)                , 1
+17.0 , Illinois            , 41.0  , DOUGLAS (41)                , 1
+17.0 , Illinois            , 45.0  , EDGAR (45)                  , 1
+51.0 , Virginia            , 135.0 , NOTTOWAY (135)              , 1
+55.0 , Wisconsin           , 41.0  , FOREST (41)                 , 1
+17.0 , Illinois            , 61.0  , GREENE (61)                 , 1
+55.0 , Wisconsin           , 49.0  , IOWA (49)                   , 1
+51.0 , Virginia            , 125.0 , NELSON (125)                , 1
+17.0 , Illinois            , 83.0  , JERSEY (83)                 , 1
+51.0 , Virginia            , 117.0 , MECKLENBURG (117)           , 1
+17.0 , Illinois            , 87.0  , JOHNSON (87)                , 1
+5.0  , Arkansas            , 79.0  , LINCOLN (79)                , 1
+51.0 , Virginia            , 103.0 , LANCASTER (103)             , 1
+51.0 , Virginia            , 101.0 , KING WILLIAM (101)          , 1
+17.0 , Illinois            , 101.0 , LAWRENCE (101)              , 1
+8.0  , Colorado            , 117.0 , SUMMIT (117)                , 1
+55.0 , Wisconsin           , 63.0  , LA CROSSE (63)              , 1
+55.0 , Wisconsin           , 69.0  , LINCOLN (69)                , 1
+51.0 , Virginia            , 91.0  , HIGHLAND (91)               , 1
+5.0  , Arkansas            , 73.0  , LAFAYETTE (73)              , 1
+17.0 , Illinois            , 109.0 , MCDONOUGH (109)             , 1
+5.0  , Arkansas            , 65.0  , IZARD (65)                  , 1
+17.0 , Illinois            , 137.0 , MORGAN (137)                , 1
+5.0  , Arkansas            , 43.0  , DREW (43)                   , 1
+17.0 , Illinois            , 145.0 , PERRY (145)                 , 1
+17.0 , Illinois            , 147.0 , PIATT (147)                 , 1
+5.0  , Arkansas            , 27.0  , COLUMBIA (27)               , 1
+51.0 , Virginia            , 71.0  , GILES (71)                  , 1
+17.0 , Illinois            , 35.0  , CUMBERLAND (35)             , 1
+55.0 , Wisconsin           , 27.0  , DODGE (27)                  , 1
+13.0 , Georgia             , 281.0 , TOWNS (281)                 , 1
+51.0 , Virginia            , 157.0 , RAPPAHANNOCK (157)          , 1
+13.0 , Georgia             , 283.0 , TREUTLEN (283)              , 1
+55.0 , Wisconsin           , 1.0   , ADAMS (1)                   , 1
+5.0  , Arkansas            , 137.0 , STONE (137)                 , 1
+51.0 , Virginia            , 520.0 , BRISTOL (520)               , 1
+55.0 , Wisconsin           , 7.0   , BAYFIELD (7)                , 1
+16.0 , Idaho               , 3.0   , ADAMS (3)                   , 1
+5.0  , Arkansas            , 133.0 , SEVIER (133)                , 1
+16.0 , Idaho               , 15.0  , BOISE (15)                  , 1
+55.0 , Wisconsin           , 11.0  , BUFFALO (11)                , 1
+55.0 , Wisconsin           , 13.0  , BURNETT (13)                , 1
+16.0 , Idaho               , 31.0  , CASSIA (31)                 , 1
+51.0 , Virginia            , 193.0 , WESTMORELAND (193)          , 1
+16.0 , Idaho               , 39.0  , ELMORE (39)                 , 1
+5.0  , Arkansas            , 127.0 , SCOTT (127)                 , 1
+16.0 , Idaho               , 49.0  , IDAHO (49)                  , 1
+5.0  , Arkansas            , 121.0 , RANDOLPH (121)              , 1
+16.0 , Idaho               , 51.0  , JEFFERSON (51)              , 1
+16.0 , Idaho               , 65.0  , MADISON (65)                , 1
+16.0 , Idaho               , 67.0  , MINIDOKA (67)               , 1
+51.0 , Virginia            , 175.0 , SOUTHAMPTON (175)           , 1
+16.0 , Idaho               , 71.0  , ONEIDA (71)                 , 1
+5.0  , Arkansas            , 117.0 , PRAIRIE (117)               , 1
+16.0 , Idaho               , 85.0  , VALLEY (85)                 , 1
+55.0 , Wisconsin           , 23.0  , CRAWFORD (23)               , 1
+17.0 , Illinois            , 15.0  , CARROLL (15)                , 1
+5.0  , Arkansas            , 113.0 , POLK (113)                  , 1
+17.0 , Illinois            , 23.0  , CLARK (23)                  , 1
+51.0 , Virginia            , 670.0 , HOPEWELL (CITY) (670)       , 1
+40.0 , Oklahoma            , 59.0  , HARPER (59)                 , 1
+19.0 , Iowa                , 143.0 , OSCEOLA (143)               , 1
+29.0 , Missouri            , 179.0 , REYNOLDS (179)              , 1
+30.0 , Montana             , 5.0   , BLAINE (5)                  , 1
+29.0 , Missouri            , 227.0 , WORTH (227)                 , 1
+29.0 , Missouri            , 223.0 , WAYNE (223)                 , 1
+29.0 , Missouri            , 219.0 , WARREN (219)                , 1
+29.0 , Missouri            , 215.0 , TEXAS (215)                 , 1
+29.0 , Missouri            , 195.0 , SALINE (195)                , 1
+29.0 , Missouri            , 186.0 , STE. GENEVIEVE (186)        , 1
+29.0 , Missouri            , 163.0 , PIKE (163)                  , 1
+30.0 , Montana             , 21.0  , DAWSON (21)                 , 1
+29.0 , Missouri            , 157.0 , PERRY (157)                 , 1
+29.0 , Missouri            , 149.0 , OREGON (149)                , 1
+29.0 , Missouri            , 147.0 , NODAWAY (147)               , 1
+29.0 , Missouri            , 143.0 , NEW MADRID (143)            , 1
+45.0 , South Carolina      , 65.0  , MCCORMICK (65)              , 1
+29.0 , Missouri            , 139.0 , MONTGOMERY (139)            , 1
+29.0 , Missouri            , 137.0 , MONROE (137)                , 1
+30.0 , Montana             , 7.0   , BROADWATER (7)              , 1
+30.0 , Montana             , 23.0  , DEER LODGE (23)             , 1
+29.0 , Missouri            , 119.0 , MCDONALD (119)              , 1
+31.0 , Nebraska            , 13.0  , BOX BUTTE (13)              , 1
+31.0 , Nebraska            , 83.0  , HARLAN (83)                 , 1
+31.0 , Nebraska            , 59.0  , FILLMORE (59)               , 1
+42.0 , Pennsylvania        , 117.0 , TIOGA (117)                 , 1
+42.0 , Pennsylvania        , 119.0 , UNION (119)                 , 1
+31.0 , Nebraska            , 57.0  , DUNDY (57)                  , 1
+31.0 , Nebraska            , 45.0  , DAWES (45)                  , 1
+31.0 , Nebraska            , 25.0  , CASS (25)                   , 1
+31.0 , Nebraska            , 1.0   , ADAMS (1)                   , 1
+30.0 , Montana             , 41.0  , HILL (41)                   , 1
+30.0 , Montana             , 77.0  , POWELL (77)                 , 1
+45.0 , South Carolina      , 1.0   , ABBEVILLE (1)               , 1
+30.0 , Montana             , 71.0  , PHILLIPS (71)               , 1
+30.0 , Montana             , 61.0  , MINERAL (61)                , 1
+45.0 , South Carolina      , 9.0   , BAMBERG (9)                 , 1
+45.0 , South Carolina      , 11.0  , BARNWELL (11)               , 1
+30.0 , Montana             , 57.0  , MADISON (57)                , 1
+45.0 , South Carolina      , 81.0  , SALUDA (81)                 , 1
+29.0 , Missouri            , 111.0 , LEWIS (111)                 , 1
+31.0 , Nebraska            , 87.0  , HITCHCOCK (87)              , 1
+28.0 , Mississippi         , 141.0 , TISHOMINGO (141)            , 1
+46.0 , South Dakota        , 123.0 , TRIPP (123)                 , 1
+46.0 , South Dakota        , 127.0 , UNION (127)                 , 1
+47.0 , Tennessee           , 3.0   , BEDFORD (3)                 , 1
+29.0 , Missouri            , 3.0   , ANDREW (3)                  , 1
+28.0 , Mississippi         , 161.0 , YALOBUSHA (161)             , 1
+28.0 , Mississippi         , 159.0 , WINSTON (159)               , 1
+28.0 , Mississippi         , 147.0 , WALTHALL (147)              , 1
+47.0 , Tennessee           , 23.0  , CHESTER (23)                , 1
+46.0 , South Dakota        , 115.0 , SPINK (115)                 , 1
+28.0 , Mississippi         , 139.0 , TIPPAH (139)                , 1
+28.0 , Mississippi         , 131.0 , STONE (131)                 , 1
+28.0 , Mississippi         , 125.0 , SHARKEY (125)               , 1
+28.0 , Mississippi         , 117.0 , PRENTISS (117)              , 1
+47.0 , Tennessee           , 39.0  , DECATUR (39)                , 1
+47.0 , Tennessee           , 41.0  , DEKALB (41)                 , 1
+28.0 , Mississippi         , 103.0 , NOXUBEE (103)               , 1
+46.0 , South Dakota        , 121.0 , TODD (121)                  , 1
+29.0 , Missouri            , 15.0  , BENTON (15)                 , 1
+29.0 , Missouri            , 101.0 , JOHNSON (101)               , 1
+46.0 , South Dakota        , 33.0  , CUSTER (33)                 , 1
+29.0 , Missouri            , 91.0  , HOWELL (91)                 , 1
+29.0 , Missouri            , 89.0  , HOWARD (89)                 , 1
+46.0 , South Dakota        , 13.0  , BROWN (13)                  , 1
+46.0 , South Dakota        , 19.0  , BUTTE (19)                  , 1
+29.0 , Missouri            , 81.0  , HARRISON (81)               , 1
+46.0 , South Dakota        , 27.0  , CLAY (27)                   , 1
+29.0 , Missouri            , 67.0  , DOUGLAS (67)                , 1
+46.0 , South Dakota        , 37.0  , DAY (37)                    , 1
+29.0 , Missouri            , 33.0  , CARROLL (33)                , 1
+46.0 , South Dakota        , 41.0  , DEWEY (41)                  , 1
+46.0 , South Dakota        , 69.0  , HYDE (69)                   , 1
+46.0 , South Dakota        , 91.0  , MARSHALL (91)               , 1
+46.0 , South Dakota        , 93.0  , MEADE (93)                  , 1
+29.0 , Missouri            , 49.0  , CLINTON (49)                , 1
+46.0 , South Dakota        , 101.0 , MOODY (101)                 , 1
+29.0 , Missouri            , 39.0  , CEDAR (39)                  , 1
+42.0 , Pennsylvania        , 109.0 , SNYDER (109)                , 1
+42.0 , Pennsylvania        , 105.0 , POTTER (105)                , 1
+48.0 , Texas               , 415.0 , SCURRY (415)                , 1
+38.0 , North Dakota        , 93.0  , STUTSMAN (93)               , 1
+39.0 , Ohio                , 31.0  , COSHOCTON (31)              , 1
+40.0 , Oklahoma            , 151.0 , WOODS (151)                 , 1
+40.0 , Oklahoma            , 153.0 , WOODWARD (153)              , 1
+39.0 , Ohio                , 11.0  , AUGLAIZE (11)               , 1
+39.0 , Ohio                , 1.0   , ADAMS (1)                   , 1
+38.0 , North Dakota        , 105.0 , WILLIAMS (105)              , 1
+38.0 , North Dakota        , 95.0  , TOWNER (95)                 , 1
+38.0 , North Dakota        , 89.0  , STARK (89)                  , 1
+40.0 , Oklahoma            , 141.0 , TILLMAN (141)               , 1
+38.0 , North Dakota        , 81.0  , SARGENT (81)                , 1
+38.0 , North Dakota        , 71.0  , RAMSEY (71)                 , 1
+41.0 , Oregon              , 25.0  , HARNEY (25)                 , 1
+41.0 , Oregon              , 27.0  , HOOD RIVER (27)             , 1
+38.0 , North Dakota        , 67.0  , PEMBINA (67)                , 1
+38.0 , North Dakota        , 61.0  , MOUNTRAIL (61)              , 1
+38.0 , North Dakota        , 49.0  , MCHENRY (49)                , 1
+39.0 , Ohio                , 37.0  , DARKE (37)                  , 1
+39.0 , Ohio                , 65.0  , HARDIN (65)                 , 1
+41.0 , Oregon              , 41.0  , LINCOLN (41)                , 1
+39.0 , Ohio                , 115.0 , MORGAN (115)                , 1
+39.0 , Ohio                , 175.0 , WYANDOT (175)               , 1
+39.0 , Ohio                , 171.0 , WILLIAMS (171)              , 1
+39.0 , Ohio                , 161.0 , VAN WERT (161)              , 1
+39.0 , Ohio                , 125.0 , PAULDING (125)              , 1
+40.0 , Oklahoma            , 93.0  , MAJOR (93)                  , 1
+39.0 , Ohio                , 123.0 , OTTAWA (123)                , 1
+39.0 , Ohio                , 121.0 , NOBLE (121)                 , 1
+39.0 , Ohio                , 111.0 , MONROE (111)                , 1
+39.0 , Ohio                , 67.0  , HARRISON (67)               , 1
+40.0 , Oklahoma            , 105.0 , NOWATA (105)                , 1
+39.0 , Ohio                , 97.0  , MADISON (97)                , 1
+39.0 , Ohio                , 83.0  , KNOX (83)                   , 1
+39.0 , Ohio                , 81.0  , JEFFERSON (81)              , 1
+39.0 , Ohio                , 71.0  , HIGHLAND (71)               , 1
+39.0 , Ohio                , 69.0  , HENRY (69)                  , 1
+40.0 , Oklahoma            , 127.0 , PUSHMATAHA (127)            , 1
+38.0 , North Dakota        , 25.0  , DUNN (25)                   , 1
+38.0 , North Dakota        , 3.0   , BARNES (3)                  , 1
+31.0 , Nebraska            , 97.0  , JOHNSON (97)                , 1
+32.0 , Nevada              , 5.0   , DOUGLAS (5)                 , 1
+42.0 , Pennsylvania        , 59.0  , GREENE (59)                 , 1
+33.0 , New Hampshire       , 5.0   , CHESHIRE (5)                , 1
+42.0 , Pennsylvania        , 65.0  , JEFFERSON (65)              , 1
+42.0 , Pennsylvania        , 67.0  , JUNIATA (67)                , 1
+32.0 , Nevada              , 29.0  , STOREY (29)                 , 1
+32.0 , Nevada              , 15.0  , LANDER (15)                 , 1
+32.0 , Nevada              , 9.0   , ESMERALDA (9)               , 1
+31.0 , Nebraska            , 173.0 , THURSTON (173)              , 1
+35.0 , New Mexico          , 23.0  , HIDALGO (23)                , 1
+31.0 , Nebraska            , 161.0 , SHERIDAN (161)              , 1
+31.0 , Nebraska            , 155.0 , SAUNDERS (155)              , 1
+31.0 , Nebraska            , 151.0 , SALINE (151)                , 1
+31.0 , Nebraska            , 145.0 , RED WILLOW (145)            , 1
+42.0 , Pennsylvania        , 93.0  , MONTOUR (93)                , 1
+31.0 , Nebraska            , 139.0 , PIERCE (139)                , 1
+31.0 , Nebraska            , 99.0  , KEARNEY (99)                , 1
+35.0 , New Mexico          , 3.0   , CATRON (3)                  , 1
+35.0 , New Mexico          , 37.0  , QUAY (37)                   , 1
+37.0 , North Carolina      , 187.0 , WASHINGTON (187)            , 1
+37.0 , North Carolina      , 73.0  , GATES (73)                  , 1
+37.0 , North Carolina      , 175.0 , TRANSYLVANIA (175)          , 1
+37.0 , North Carolina      , 173.0 , SWAIN (173)                 , 1
+37.0 , North Carolina      , 149.0 , POLK (149)                  , 1
+41.0 , Oregon              , 63.0  , WALLOWA (63)                , 1
+41.0 , Oregon              , 65.0  , WASCO (65)                  , 1
+37.0 , North Carolina      , 115.0 , MADISON (115)               , 1
+37.0 , North Carolina      , 75.0  , GRAHAM (75)                 , 1
+37.0 , North Carolina      , 3.0   , ALEXANDER (3)               , 1
+36.0 , New York            , 31.0  , ESSEX (31)                  , 1
+42.0 , Pennsylvania        , 23.0  , CAMERON (23)                , 1
+36.0 , New York            , 89.0  , ST. LAWRENCE (89)           , 1
+42.0 , Pennsylvania        , 31.0  , CLARION (31)                , 1
+42.0 , Pennsylvania        , 33.0  , CLEARFIELD (33)             , 1
+36.0 , New York            , 73.0  , ORLEANS (73)                , 1
+36.0 , New York            , 57.0  , MONTGOMERY (57)             , 1
+36.0 , New York            , 33.0  , FRANKLIN (33)               , 1
+28.0 , Mississippi         , 69.0  , KEMPER (69)                 , 1
+28.0 , Mississippi         , 63.0  , JEFFERSON (63)              , 1
+47.0 , Tennessee           , 57.0  , GRAINGER (57)               , 1
+21.0 , Kentucky            , 75.0  , FULTON (75)                 , 1
+21.0 , Kentucky            , 109.0 , JACKSON (109)               , 1
+21.0 , Kentucky            , 99.0  , HART (99)                   , 1
+21.0 , Kentucky            , 97.0  , HARRISON (97)               , 1
+40.0 , Oklahoma            , 65.0  , JACKSON (65)                , 1
+21.0 , Kentucky            , 77.0  , GALLATIN (77)               , 1
+48.0 , Texas               , 235.0 , IRION (235)                 , 1
+48.0 , Texas               , 239.0 , JACKSON (239)               , 1
+21.0 , Kentucky            , 65.0  , ESTILL (65)                 , 1
+21.0 , Kentucky            , 123.0 , LARUE (123)                 , 1
+21.0 , Kentucky            , 63.0  , ELLIOTT (63)                , 1
+48.0 , Texas               , 253.0 , JONES (253)                 , 1
+21.0 , Kentucky            , 19.0  , BOYD (19)                   , 1
+21.0 , Kentucky            , 1.0   , ADAIR (1)                   , 1
+48.0 , Texas               , 279.0 , LAMB (279)                  , 1
+48.0 , Texas               , 281.0 , LAMPASAS (281)              , 1
+20.0 , Kansas              , 181.0 , SHERMAN (181)               , 1
+21.0 , Kentucky            , 119.0 , KNOTT (119)                 , 1
+21.0 , Kentucky            , 127.0 , LAWRENCE (127)              , 1
+20.0 , Kansas              , 175.0 , SEWARD (175)                , 1
+21.0 , Kentucky            , 189.0 , OWSLEY (189)                , 1
+22.0 , Louisiana           , 11.0  , BEAUREGARD (11)             , 1
+48.0 , Texas               , 169.0 , GARZA (169)                 , 1
+21.0 , Kentucky            , 217.0 , TAYLOR (217)                , 1
+48.0 , Texas               , 175.0 , GOLIAD (175)                , 1
+21.0 , Kentucky            , 207.0 , RUSSELL (207)               , 1
+21.0 , Kentucky            , 203.0 , ROCKCASTLE (203)            , 1
+21.0 , Kentucky            , 197.0 , POWELL (197)                , 1
+21.0 , Kentucky            , 187.0 , OWEN (187)                  , 1
+21.0 , Kentucky            , 133.0 , LETCHER (133)               , 1
+48.0 , Texas               , 191.0 , HALL (191)                  , 1
+21.0 , Kentucky            , 165.0 , MENIFEE (165)               , 1
+48.0 , Texas               , 197.0 , HARDEMAN (197)              , 1
+21.0 , Kentucky            , 163.0 , MEADE (163)                 , 1
+21.0 , Kentucky            , 157.0 , MARSHALL (157)              , 1
+21.0 , Kentucky            , 143.0 , LYON (143)                  , 1
+48.0 , Texas               , 207.0 , HASKELL (207)               , 1
+48.0 , Texas               , 285.0 , LAVACA (285)                , 1
+20.0 , Kansas              , 163.0 , ROOKS (163)                 , 1
+28.0 , Mississippi         , 37.0  , FRANKLIN (37)               , 1
+19.0 , Iowa                , 191.0 , WINNESHIEK (191)            , 1
+20.0 , Kansas              , 29.0  , CLOUD (29)                  , 1
+20.0 , Kansas              , 27.0  , CLAY (27)                   , 1
+20.0 , Kansas              , 21.0  , CHEROKEE (21)               , 1
+20.0 , Kansas              , 13.0  , BROWN (13)                  , 1
+20.0 , Kansas              , 11.0  , BOURBON (11)                , 1
+48.0 , Texas               , 379.0 , RAINS (379)                 , 1
+20.0 , Kansas              , 1.0   , ALLEN (1)                   , 1
+48.0 , Texas               , 385.0 , REAL (385)                  , 1
+48.0 , Texas               , 359.0 , OLDHAM (359)                , 1
+19.0 , Iowa                , 185.0 , WAYNE (185)                 , 1
+19.0 , Iowa                , 183.0 , WASHINGTON (183)            , 1
+48.0 , Texas               , 391.0 , REFUGIO (391)               , 1
+19.0 , Iowa                , 181.0 , WARREN (181)                , 1
+19.0 , Iowa                , 179.0 , WAPELLO (179)               , 1
+19.0 , Iowa                , 149.0 , PLYMOUTH (149)              , 1
+19.0 , Iowa                , 145.0 , PAGE (145)                  , 1
+20.0 , Kansas              , 33.0  , COMANCHE (33)               , 1
+20.0 , Kansas              , 35.0  , COWLEY (35)                 , 1
+20.0 , Kansas              , 151.0 , PRATT (151)                 , 1
+20.0 , Kansas              , 121.0 , MIAMI (121)                 , 1
+20.0 , Kansas              , 149.0 , POTTAWATOMIE (149)          , 1
+20.0 , Kansas              , 147.0 , PHILLIPS (147)              , 1
+20.0 , Kansas              , 139.0 , OSAGE (139)                 , 1
+20.0 , Kansas              , 137.0 , NORTON (137)                , 1
+48.0 , Texas               , 307.0 , MCCULLOCH (307)             , 1
+20.0 , Kansas              , 135.0 , NESS (135)                  , 1
+20.0 , Kansas              , 127.0 , MORRIS (127)                , 1
+20.0 , Kansas              , 113.0 , MCPHERSON (113)             , 1
+20.0 , Kansas              , 69.0  , GRAY (69)                   , 1
+20.0 , Kansas              , 101.0 , LANE (101)                  , 1
+20.0 , Kansas              , 99.0  , LABETTE (99)                , 1
+20.0 , Kansas              , 97.0  , KIOWA (97)                  , 1
+20.0 , Kansas              , 95.0  , KINGMAN (95)                , 1
+20.0 , Kansas              , 89.0  , JEWELL (89)                 , 1
+20.0 , Kansas              , 85.0  , JACKSON (85)                , 1
+20.0 , Kansas              , 77.0  , HARPER (77)                 , 1
+22.0 , Louisiana           , 21.0  , CALDWELL (21)               , 1
+22.0 , Louisiana           , 81.0  , RED RIVER (81)              , 1
+22.0 , Louisiana           , 83.0  , RICHLAND (83)               , 1
+27.0 , Minnesota           , 67.0  , KANDIYOHI (67)              , 1
+27.0 , Minnesota           , 113.0 , PENNINGTON (113)            , 1
+27.0 , Minnesota           , 103.0 , NICOLLET (103)              , 1
+27.0 , Minnesota           , 83.0  , LYON (83)                   , 1
+47.0 , Tennessee           , 133.0 , OVERTON (133)               , 1
+47.0 , Tennessee           , 139.0 , POLK (139)                  , 1
+27.0 , Minnesota           , 71.0  , KOOCHICHING (71)            , 1
+47.0 , Tennessee           , 145.0 , ROANE (145)                 , 1
+27.0 , Minnesota           , 57.0  , HUBBARD (57)                , 1
+27.0 , Minnesota           , 131.0 , RICE (131)                  , 1
+27.0 , Minnesota           , 55.0  , HOUSTON (55)                , 1
+27.0 , Minnesota           , 49.0  , GOODHUE (49)                , 1
+27.0 , Minnesota           , 33.0  , COTTONWOOD (33)             , 1
+47.0 , Tennessee           , 159.0 , SMITH (159)                 , 1
+47.0 , Tennessee           , 161.0 , STEWART (161)               , 1
+27.0 , Minnesota           , 29.0  , CLEARWATER (29)             , 1
+27.0 , Minnesota           , 25.0  , CHISAGO (25)                , 1
+27.0 , Minnesota           , 121.0 , POPE (121)                  , 1
+47.0 , Tennessee           , 109.0 , MCNAIRY (109)               , 1
+48.0 , Texas               , 131.0 , DUVAL (131)                 , 1
+47.0 , Tennessee           , 83.0  , HOUSTON (83)                , 1
+28.0 , Mississippi         , 25.0  , CLAY (25)                   , 1
+28.0 , Mississippi         , 23.0  , CLARKE (23)                 , 1
+47.0 , Tennessee           , 67.0  , HANCOCK (67)                , 1
+28.0 , Mississippi         , 21.0  , CLAIBORNE (21)              , 1
+28.0 , Mississippi         , 13.0  , CALHOUN (13)                , 1
+28.0 , Mississippi         , 9.0   , BENTON (9)                  , 1
+27.0 , Minnesota           , 165.0 , WATONWAN (165)              , 1
+47.0 , Tennessee           , 85.0  , HUMPHREYS (85)              , 1
+27.0 , Minnesota           , 147.0 , STEELE (147)                , 1
+47.0 , Tennessee           , 87.0  , JACKSON (87)                , 1
+27.0 , Minnesota           , 157.0 , WABASHA (157)               , 1
+47.0 , Tennessee           , 91.0  , JOHNSON (91)                , 1
+27.0 , Minnesota           , 155.0 , TRAVERSE (155)              , 1
+47.0 , Tennessee           , 95.0  , LAKE (95)                   , 1
+27.0 , Minnesota           , 149.0 , STEVENS (149)               , 1
+47.0 , Tennessee           , 101.0 , LEWIS (101)                 , 1
+47.0 , Tennessee           , 169.0 , TROUSDALE (169)             , 1
+27.0 , Minnesota           , 13.0  , BLUE EARTH (13)             , 1
+47.0 , Tennessee           , 181.0 , WAYNE (181)                 , 1
+24.0 , Maryland            , 19.0  , DORCHESTER (19)             , 1
+26.0 , Michigan            , 19.0  , BENZIE (19)                 , 1
+48.0 , Texas               , 77.0  , CLAY (77)                   , 1
+48.0 , Texas               , 79.0  , COCHRAN (79)                , 1
+48.0 , Texas               , 81.0  , COKE (81)                   , 1
+26.0 , Michigan            , 1.0   , ALCONA (1)                  , 1
+24.0 , Maryland            , 41.0  , TALBOT (41)                 , 1
+24.0 , Maryland            , 39.0  , SOMERSET (39)               , 1
+48.0 , Texas               , 93.0  , COMANCHE (93)               , 1
+47.0 , Tennessee           , 183.0 , WEAKLEY (183)               , 1
+23.0 , Maine               , 21.0  , PISCATAQUIS (21)            , 1
+23.0 , Maine               , 7.0   , FRANKLIN (7)                , 1
+48.0 , Texas               , 115.0 , DAWSON (115)                , 1
+48.0 , Texas               , 119.0 , DELTA (119)                 , 1
+22.0 , Louisiana           , 125.0 , WEST FELICIANA (125)        , 1
+48.0 , Texas               , 127.0 , DIMMIT (127)                , 1
+48.0 , Texas               , 129.0 , DONLEY (129)                , 1
+48.0 , Texas               , 65.0  , CARSON (65)                 , 1
+26.0 , Michigan            , 23.0  , BRANCH (23)                 , 1
+26.0 , Michigan            , 31.0  , CHEBOYGAN (31)              , 1
+48.0 , Texas               , 57.0  , CALHOUN (57)                , 1
+47.0 , Tennessee           , 185.0 , WHITE (185)                 , 1
+27.0 , Minnesota           , 11.0  , BIG STONE (11)              , 1
+27.0 , Minnesota           , 1.0   , AITKIN (1)                  , 1
+26.0 , Michigan            , 151.0 , SANILAC (151)               , 1
+26.0 , Michigan            , 149.0 , ST. JOSEPH (149)            , 1
+26.0 , Michigan            , 149.0 , ST JOSEPH (149)             , 1
+26.0 , Michigan            , 141.0 , PRESQUE ISLE (141)          , 1
+48.0 , Texas               , 23.0  , BAYLOR (23)                 , 1
+26.0 , Michigan            , 133.0 , OSCEOLA (133)               , 1
+26.0 , Michigan            , 97.0  , MACKINAC (97)               , 1
+26.0 , Michigan            , 89.0  , LEELANAU (89)               , 1
+26.0 , Michigan            , 85.0  , LAKE (85)                   , 1
+26.0 , Michigan            , 79.0  , KALKASKA (79)               , 1
+26.0 , Michigan            , 71.0  , IRON (71)                   , 1
+48.0 , Texas               , 45.0  , BRISCOE (45)                , 1
+21.0 , Kentucky            , 91.0  , HANCOCK (91)                , 1

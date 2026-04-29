@@ -1,0 +1,70 @@
+Property-Damage-Only Vehicle Crashes With Pedestrian Fatality
+FARS 2018-2023, all states
+======================================================================
+Total pedestrian rows in dataset       : 44,178
+  Fatal pedestrians                    : 41,641
+  Of those, with DEFORMED reported     : 41,641
+  Of those, vehicle had Minor/No damage: 10,732
+  Hypothesis subset (also: occupants uninjured): 10,288
+
+Among hypothesis subset (n = 10,288):
+----------------------------------------------------------------------
+Light condition:
+  Dark - Lighted                                       3,639  (35.4%)
+  Dark - Not Lighted                                   3,124  (30.4%)
+  Daylight                                             2,922  (28.4%)
+  Dusk                                                   237  (2.3%)
+  Dawn                                                   175  (1.7%)
+  Dark - Unknown Lighting                                108  (1.0%)
+  nan                                                     55  (0.5%)
+  Other                                                   13  (0.1%)
+
+Intersection type:
+  Not an Intersection                                  7,152  (69.5%)
+  Four-Way Intersection                                2,096  (20.4%)
+  T-Intersection                                         885  (8.6%)
+  nan                                                     55  (0.5%)
+  Y-Intersection                                          40  (0.4%)
+  Not Reported                                            32  (0.3%)
+  Five Point, or More                                     19  (0.2%)
+  Traffic Circle                                           4  (0.0%)
+
+Weather:
+  Clear                                                7,690  (74.7%)
+  Cloudy                                               1,249  (12.1%)
+  Rain                                                   784  (7.6%)
+  Not Reported                                           320  (3.1%)
+  Fog, Smog, Smoke                                        83  (0.8%)
+  nan                                                     55  (0.5%)
+  Snow                                                    54  (0.5%)
+  Reported as Unknown                                     18  (0.2%)
+
+Striking vehicle body type:
+  Light Pickup                                         2,480  (24.1%)
+  4-door sedan, hardtop                                2,288  (22.2%)
+  Compact Utility (Utility Vehicle Categories "Small   1,506  (14.6%)
+  Large utility (ANSI D16.1 Utility Vehicle Categori     729  (7.1%)
+  Truck-tractor (Cab only, or with any number of tra     659  (6.4%)
+  Station Wagon (excluding van and truck based)          409  (4.0%)
+  Unknown body type                                      255  (2.5%)
+  Minivan (Chrysler Town and Country, Caravan, Grand     255  (2.5%)
+  2-door sedan,hardtop,coupe                             233  (2.3%)
+  Single-unit straight truck or Cab-Chassis (GVWR gr     218  (2.1%)
+
+Pedestrian sex:
+  Male                                                 6,767  (65.8%)
+  Female                                               3,484  (33.9%)
+  Not Reported                                            34  (0.3%)
+  Reported as Unknown                                      3  (0.0%)
+
+Age group:
+  adult                                                6,855  (66.6%)
+  senior                                               2,750  (26.7%)
+  child                                                  599  (5.8%)
+  nan                                                     84  (0.8%)
+
+Travel speed (TRAV_SP, mph): n=3,944  median=35  mean=35.5  <=25mph=1,091  <=35mph=2,004  >40mph=1,406
+
+Posted speed limit (VSPD_LIM, mph): n=9,921  median=40  mean=40.4  <=25mph=1,738  <=35mph=4,549  >40mph=4,112
+
+Driver distraction (any non-zero code): 261 of 10,288  (2.5%)

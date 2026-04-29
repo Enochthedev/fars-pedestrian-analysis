@@ -1,0 +1,44 @@
+# ---- Claude Code local state ----
+.claude/
+
+# ---- Python ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- Raw FARS data (publicly available from NHTSA) ----
+# Don't commit: ~2 GB of CSVs, regenerable via download from
+# https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS
+fars_data/
+
+# ---- Derived data (regenerable by re-running the pipeline) ----
+data/processed/
+*.parquet
+
+# ---- Large CSV outputs (sent to advisor separately) ----
+# Keep the small rankings/summary CSVs; skip the big tables.
+outputs/accident_table.csv
+outputs/person_table.csv
+outputs/vehicle_table.csv
+outputs/california_pedestrian_crashes.csv
+outputs/property_damage_analysis.csv
+outputs/property_damage_hypothesis.csv
+
+# ---- Deliverable zip (regeneratable) ----
+fars_pedestrian_deliverable.zip
+
+# ---- OS / editor junk ----
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

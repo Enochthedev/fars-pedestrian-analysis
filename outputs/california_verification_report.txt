@@ -1,0 +1,31 @@
+California Pedestrian Fatality Pattern Verification (FARS 2018-2023)
+======================================================================
+Total CA pedestrian person-rows: 6,835
+Fatal CA pedestrian person-rows: 6,496
+
+Hypothesis vs observed (of fatal CA pedestrians):
+----------------------------------------------------------------------
+  1. Lighting (dark)               expected 77%         observed 79.1%
+  2. Non-intersection              expected 74%         observed 71.2%
+  3. SUV / Light truck share       expected n/a (see note)  observed 47.6%
+  4. Speed limit > 40 mph          expected spike       observed 47.2%
+  4b. Travel speed > 40 mph        expected spike       observed 56.5%
+  5. Male                          expected 70%         observed 70.7%
+
+Sample sizes (fatal CA peds with the field reported):
+  lighting          n=6,482
+  intersection      n=6,496
+  vehicle body type n=5,577
+  posted speed      n=6,420
+  travel speed      n=3,426
+  sex               n=6,478
+
+Notes:
+  - 'Dark' = LGT_COND in {Dark-NotLighted, Dark-Lighted, Dark-Unknown}.
+  - 'Non-intersection' = TYP_INT == 1 (Not an Intersection).
+  - 'SUV/Light truck' = BODY_TYP in the SUV+Pickup+Van+LargeTruck groups.
+    FARS has no non-fatal baseline, so we report the SHARE of fatal
+    pedestrians struck by large vehicles, NOT an '81% increase in
+    lethality' (that would require CRSS non-fatal data).
+  - Travel speed (TRAV_SP) is only reported in ~30-40% of FARS records;
+    posted speed limit (VSPD_LIM) has much better coverage.

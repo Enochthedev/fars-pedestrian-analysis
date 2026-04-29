@@ -1,0 +1,23 @@
+XGBoost pedestrian-fatality classifier
+=======================================
+Training rows : 33,133
+Test rows     : 11,045
+Features      : ['HOUR', 'is_night', 'VSPD_LIM', 'high_speed_road', 'is_urban', 'no_crosswalk', 'large_vehicle', 'AGE', 'SEX', 'TRAV_SP', 'WEATHER']
+
+Test AUC      : 0.7749
+Test accuracy : 0.7577
+
+Confusion matrix (rows=truth, cols=pred):
+[[ 409  225]
+ [2451 7960]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+   non-fatal       0.14      0.65      0.23       634
+       fatal       0.97      0.76      0.86     10411
+
+    accuracy                           0.76     11045
+   macro avg       0.56      0.70      0.55     11045
+weighted avg       0.92      0.76      0.82     11045
+
