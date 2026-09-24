@@ -20,6 +20,7 @@ those ST_CASEs so the downstream merge has a clean join space.
 from __future__ import annotations
 
 from pathlib import Path
+
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent

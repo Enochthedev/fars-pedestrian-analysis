@@ -24,6 +24,7 @@ Engineered features for the ML model:
 from __future__ import annotations
 
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 
@@ -36,13 +37,13 @@ PROC = ROOT / "data" / "processed"
 # Pickup: 30-39
 # Van: 20-22, 28-29
 # Large truck: 60-79
-LARGE_VEHICLE_BODY_TYPES = set(
-    list(range(14, 20))    # SUVs
-    + [24, 25]
-    + list(range(30, 40))  # pickups
-    + [20, 21, 22, 28, 29] # vans
-    + list(range(60, 80))  # large/heavy trucks
-)
+LARGE_VEHICLE_BODY_TYPES = {
+    *range(14, 20),         # SUVs
+    24, 25,
+    *range(30, 40),         # pickups
+    20, 21, 22, 28, 29,     # vans
+    *range(60, 80),         # large/heavy trucks
+}
 
 
 def nullify(s: pd.Series, bad_values: set[int]) -> pd.Series:
