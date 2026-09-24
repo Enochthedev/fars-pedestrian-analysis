@@ -11,6 +11,7 @@ A reproducible pipeline that loads the **NHTSA Fatality Analysis Reporting Syste
 | `outputs/rankings_city.csv` | Cities ranked by pedestrian fatality count |
 | `outputs/pattern_summary.csv` | Univariate fatality-rate lifts for night/speed/crosswalk/etc. |
 | `outputs/model_metrics.txt` | XGBoost classifier AUC, confusion matrix, report |
+| `outputs/property_damage_report.txt` | Crashes lethal to the pedestrian where the vehicle took minor or no damage and no occupant was hurt |
 | `outputs/figures/` | PNG figures: rankings, SHAP, feature importance, CA breakdowns |
 | `outputs/california_verification_report.txt` | CA-only verification of the 5 hypothesis patterns |
 
@@ -38,6 +39,7 @@ python src/04_clean.py       # decode FARS sentinels, engineer features
 python src/05_rankings.py    # state/county/city rankings
 python src/06_model.py       # XGBoost + SHAP
 python src/07_california.py  # California-specific cohort and verification
+python src/08_property_damage_analysis.py   # lethal-but-low-damage collisions
 ```
 
 ### macOS + XGBoost note
@@ -64,6 +66,7 @@ Each stage reads parquet from the previous stage and writes its own, so you can 
 | 5 | `05_rankings.py` | `cleaned_analysis.parquet` | `outputs/rankings_*.csv`, figures |
 | 6 | `06_model.py` | `cleaned_analysis.parquet` | `outputs/model_metrics.txt`, SHAP figures |
 | 7 | `07_california.py` | `cleaned_analysis.parquet` | `outputs/california_pedestrian_crashes.csv`, verification report, CA figures |
+| 8 | `08_property_damage_analysis.py` | `cleaned_analysis.parquet` | `outputs/property_damage_*.csv/.txt`, `outputs/figures/pd_*.png` |
 
 ## Two important caveats for anyone using this output
 
@@ -75,7 +78,7 @@ Each stage reads parquet from the previous stage and writes its own, so you can 
 
 ```
 .
-├── src/                    # pipeline scripts (stages 1-7)
+├── src/                    # pipeline scripts (stages 1-8)
 ├── fars_data/              # raw FARS CSVs (not committed)
 ├── data/processed/         # intermediate parquet (not committed)
 ├── outputs/                # results: CSVs + figures
@@ -85,6 +88,15 @@ Each stage reads parquet from the previous stage and writes its own, so you can 
 ├── README.md               # this file
 └── HOW_TO.md               # end-user manual for the thesis owner
 ```
+
+## Checks
+
+```bash
+ruff check src          # lint (ruff.toml holds the rule set)
+python -m compileall src
+```
+
+CI runs both on every pull request. The pipeline itself needs the FARS download, so nothing beyond that can run unattended.
 
 ## License / data source
 
