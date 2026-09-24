@@ -32,9 +32,9 @@ Notes
 from __future__ import annotations
 
 from pathlib import Path
-import numpy as np
-import pandas as pd
+
 import matplotlib.pyplot as plt
+import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 PROC = ROOT / "data" / "processed"
@@ -206,7 +206,7 @@ def main() -> None:
     # ---- Visualizations -------------------------------------------------
     # (a) Light condition bar chart
     lgt = fatal["LGT_CONDNAME"].value_counts().head(6)
-    fig, ax = plt.subplots(figsize=(8, 4.5))
+    _fig, ax = plt.subplots(figsize=(8, 4.5))
     ax.barh(lgt.index[::-1], lgt.values[::-1], color="midnightblue")
     ax.set_xlabel("CA fatal pedestrian crashes 2018-2023")
     ax.set_title("California pedestrian fatalities by light condition")
@@ -216,7 +216,7 @@ def main() -> None:
 
     # (b) Intersection type bar chart
     ti = fatal["TYP_INTNAME"].value_counts().head(6)
-    fig, ax = plt.subplots(figsize=(8, 4.5))
+    _fig, ax = plt.subplots(figsize=(8, 4.5))
     ax.barh(ti.index[::-1], ti.values[::-1], color="darkgreen")
     ax.set_xlabel("CA fatal pedestrian crashes 2018-2023")
     ax.set_title("California pedestrian fatalities by intersection type")
@@ -228,7 +228,7 @@ def main() -> None:
     bt = fatal["BODY_TYPNAME"].value_counts().head(10)
     # Truncate long FARS labels
     bt.index = [str(x)[:45] + ("..." if len(str(x)) > 45 else "") for x in bt.index]
-    fig, ax = plt.subplots(figsize=(10, 5))
+    _fig, ax = plt.subplots(figsize=(10, 5))
     ax.barh(bt.index[::-1], bt.values[::-1], color="indianred")
     ax.set_xlabel("CA fatal pedestrian crashes 2018-2023")
     ax.set_title("California: striking vehicle body type")
@@ -239,7 +239,7 @@ def main() -> None:
     # (d) Posted speed limit histogram
     sp = fatal["VSPD_LIM"].dropna()
     sp = sp[(sp >= 5) & (sp <= 80)]  # drop obvious junk
-    fig, ax = plt.subplots(figsize=(8, 4.5))
+    _fig, ax = plt.subplots(figsize=(8, 4.5))
     ax.hist(sp, bins=range(5, 85, 5), color="slategray", edgecolor="black")
     ax.axvline(40, color="red", linestyle="--", label="40 mph")
     ax.set_xlabel("Posted speed limit (mph)")
@@ -253,9 +253,9 @@ def main() -> None:
     # (e) Hour-of-day timeline
     hr = fatal["HOUR"].dropna().astype(int)
     hr = hr[hr < 24].value_counts().sort_index()
-    fig, ax = plt.subplots(figsize=(9, 4.5))
+    _fig, ax = plt.subplots(figsize=(9, 4.5))
     ax.bar(hr.index, hr.values, color="darkorange")
-    ax.set_xticks(range(0, 24))
+    ax.set_xticks(range(24))
     ax.set_xlabel("Hour of day")
     ax.set_ylabel("CA fatal ped crashes")
     ax.set_title("California pedestrian fatalities by hour of day (2018-2023)")
@@ -265,7 +265,7 @@ def main() -> None:
 
     # (f) Year trend
     yr = fatal.groupby("FARS_YEAR").size()
-    fig, ax = plt.subplots(figsize=(8, 4.5))
+    _fig, ax = plt.subplots(figsize=(8, 4.5))
     ax.plot(yr.index, yr.values, marker="o", linewidth=2, color="crimson")
     ax.set_xlabel("Year")
     ax.set_ylabel("Fatal pedestrian crashes")

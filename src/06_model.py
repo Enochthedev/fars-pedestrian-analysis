@@ -34,20 +34,18 @@ Outputs:
 from __future__ import annotations
 
 from pathlib import Path
-import numpy as np
-import pandas as pd
-import matplotlib.pyplot as plt
 
-from sklearn.model_selection import train_test_split
+import matplotlib.pyplot as plt
+import pandas as pd
+import shap
+import xgboost as xgb
 from sklearn.metrics import (
-    roc_auc_score,
     accuracy_score,
     classification_report,
     confusion_matrix,
+    roc_auc_score,
 )
-
-import xgboost as xgb
-import shap
+from sklearn.model_selection import train_test_split
 
 ROOT = Path(__file__).resolve().parent.parent
 PROC = ROOT / "data" / "processed"
@@ -81,7 +79,7 @@ def main() -> None:
     if missing:
         print(f"  [WARN] Missing features: {missing}")
 
-    data = df[feats + [TARGET]].copy()
+    data = df[[*feats, TARGET]].copy()
     # Coerce Int64 nullable to float so XGBoost handles NaN natively
     for c in feats:
         data[c] = pd.to_numeric(data[c], errors="coerce").astype(float)
@@ -153,7 +151,7 @@ def main() -> None:
     print("\nXGBoost gain importance:")
     print(importance.to_string(index=False))
 
-    fig, ax = plt.subplots(figsize=(8, 5))
+    _fig, ax = plt.subplots(figsize=(8, 5))
     ax.barh(importance["feature"][::-1], importance["gain_importance"][::-1], color="teal")
     ax.set_xlabel("Gain importance")
     ax.set_title("XGBoost feature importance — pedestrian fatality")

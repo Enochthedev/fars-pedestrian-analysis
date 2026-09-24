@@ -38,15 +38,13 @@ question for "low-speed lethality."
 from __future__ import annotations
 
 from pathlib import Path
-import numpy as np
-import pandas as pd
+
 import matplotlib.pyplot as plt
-
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import roc_auc_score, classification_report
-
-import xgboost as xgb
+import pandas as pd
 import shap
+import xgboost as xgb
+from sklearn.metrics import classification_report, roc_auc_score
+from sklearn.model_selection import train_test_split
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "fars_data"
@@ -196,7 +194,7 @@ def main() -> None:
         & (ped["low_vehicle_damage"] == 1)
         & (ped["occupants_uninjured"] == 1)
     ].copy()
-    print(f"\n=== HYPOTHESIS SUBSET ===")
+    print("\n=== HYPOTHESIS SUBSET ===")
     print(f"  Pedestrian fatal + low vehicle damage + occupants uninjured:"
           f" {len(hyp):,} crashes")
 
@@ -224,7 +222,7 @@ def main() -> None:
         f"  Of those, vehicle had Minor/No damage: {int(((ped['is_fatal']==1) & (ped['low_vehicle_damage']==1)).sum()):,}",
         f"  Hypothesis subset (also: occupants uninjured): {len(hyp):,}",
         "",
-        "Among hypothesis subset (n = {0:,}):".format(len(hyp)),
+        f"Among hypothesis subset (n = {len(hyp):,}):",
         "-" * 70,
         pct_table(hyp, "LGT_CONDNAME", "Light condition"),
         pct_table(hyp, "TYP_INTNAME", "Intersection type"),
@@ -273,7 +271,7 @@ def main() -> None:
         # Light condition
         lgt = hyp["LGT_CONDNAME"].value_counts().head(6)
         if len(lgt):
-            fig, ax = plt.subplots(figsize=(8, 4.5))
+            _fig, ax = plt.subplots(figsize=(8, 4.5))
             ax.barh(lgt.index[::-1], lgt.values[::-1], color="midnightblue")
             ax.set_xlabel("Hypothesis-subset crashes")
             ax.set_title("Lighting (low-damage vehicle, ped fatal)")
@@ -285,7 +283,7 @@ def main() -> None:
         bt = hyp["BODY_TYPNAME"].value_counts().head(8)
         bt.index = [str(x)[:42] for x in bt.index]
         if len(bt):
-            fig, ax = plt.subplots(figsize=(10, 5))
+            _fig, ax = plt.subplots(figsize=(10, 5))
             ax.barh(bt.index[::-1], bt.values[::-1], color="indianred")
             ax.set_xlabel("Hypothesis-subset crashes")
             ax.set_title("Striking vehicle body type (low-damage, ped fatal)")
@@ -296,7 +294,7 @@ def main() -> None:
         # Intersection type
         ti = hyp["TYP_INTNAME"].value_counts().head(6)
         if len(ti):
-            fig, ax = plt.subplots(figsize=(8, 4.5))
+            _fig, ax = plt.subplots(figsize=(8, 4.5))
             ax.barh(ti.index[::-1], ti.values[::-1], color="darkgreen")
             ax.set_xlabel("Hypothesis-subset crashes")
             ax.set_title("Intersection type (low-damage, ped fatal)")
@@ -309,7 +307,7 @@ def main() -> None:
             sp = hyp["VSPD_LIM"].dropna()
             sp = sp[(sp >= 5) & (sp <= 80)]
             if len(sp):
-                fig, ax = plt.subplots(figsize=(8, 4.5))
+                _fig, ax = plt.subplots(figsize=(8, 4.5))
                 ax.hist(sp, bins=range(5, 85, 5),
                         color="slategray", edgecolor="black")
                 ax.axvline(40, color="red", linestyle="--", label="40 mph")
@@ -334,7 +332,7 @@ def main() -> None:
         "driver_distracted", "TYP_INT",
     ]
     feats = [c for c in feats if c in fatal.columns]
-    data = fatal[feats + ["low_vehicle_damage"]].dropna(subset=["low_vehicle_damage"]).copy()
+    data = fatal[[*feats, "low_vehicle_damage"]].dropna(subset=["low_vehicle_damage"]).copy()
     for c in feats:
         data[c] = pd.to_numeric(data[c], errors="coerce").astype(float)
     print(f"  modeling rows: {len(data):,}")
@@ -375,7 +373,7 @@ def main() -> None:
         print("Feature importance:")
         print(imp.to_string(index=False))
 
-        fig, ax = plt.subplots(figsize=(8, 5))
+        _fig, ax = plt.subplots(figsize=(8, 5))
         ax.barh(imp["feature"][::-1], imp["gain_importance"][::-1],
                 color="purple")
         ax.set_xlabel("XGBoost gain importance")

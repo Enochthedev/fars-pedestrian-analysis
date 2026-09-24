@@ -20,8 +20,9 @@ ranking so small-county noise doesn't dominate.
 from __future__ import annotations
 
 from pathlib import Path
-import pandas as pd
+
 import matplotlib.pyplot as plt
+import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 PROC = ROOT / "data" / "processed"
@@ -124,7 +125,7 @@ def main() -> None:
     print(by_rate[["STATENAME", "ped_fatalities", "rate_per_100k_per_year", "rank_by_count"]].to_string(index=False))
 
     # Plot state bar chart
-    fig, ax = plt.subplots(figsize=(10, 8))
+    _fig, ax = plt.subplots(figsize=(10, 8))
     top15 = state.head(15).iloc[::-1]
     ax.barh(top15["STATENAME"], top15["ped_fatalities"], color="steelblue")
     ax.set_xlabel("Pedestrian fatalities 2018–2023")
@@ -133,7 +134,7 @@ def main() -> None:
     plt.savefig(FIG / "state_ranking_count.png", dpi=120)
     plt.close()
 
-    fig, ax = plt.subplots(figsize=(10, 8))
+    _fig, ax = plt.subplots(figsize=(10, 8))
     top15 = state.sort_values("rate_per_100k_per_year", ascending=False).head(15).iloc[::-1]
     ax.barh(top15["STATENAME"], top15["rate_per_100k_per_year"], color="indianred")
     ax.set_xlabel("Ped fatalities per 100k residents per year")
